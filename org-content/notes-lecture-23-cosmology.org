@@ -408,6 +408,71 @@ pull baryonic mass creating galaxies and stars and SMBH in them) and
 the radiative feedback the provide through SMBH and stars: the epoch
 of reionization ends the cosmic dark ages.
 
-Today most of the Universe is in the form of ionized hydrogen.
+*** Structure formation
+The quantum fluctuations of the early Universe, stretched by inflation
+leave an imprint on the CMB. Some overdense regions grow by
+gravitational attraction, creating gigantic dark matter halos that
+pulls in matter that forms galaxies.
+
+In the Universe there is in some sense an ongoing competition between
+gravity, which pulls matter together and /decouples it from the Hubble
+flow/, and the expansion caused by the big bang.
+
+Note how the parts of a galaxy do not grow farther apart in time
+because of the Universe's expansion, gravity keeps them together!
+
+** Possible futures
+
+So observationally we have a "flat" universe that is expanding. How
+will it evolve in the future depends on the competition between
+gravity and the expansion, which is regulated by the density of matter
+and energy through Einstein's equations.
+
+There are 4 possibilities:
+- Gravity ultimately wins, pulling back all matter together and
+  causing a big "crunch". One could imagine "bouncing cosmologies"
+  with big bang, followed by expansion, collapse, and big crunch, and
+  big bang again and so on.
+- Critical balance: gravity does not win, but its infinite range slows
+  down the expansion rate until it effectively expands at a zero rate.
+- Coasting Universe: if gravity is too strong to effectively slow the
+  expansion, it could continue at the present rate
+- Accelerating Universe: if there is a physical phenomenon that acts
+  like a repulsive force, the expansion of the Universe could be
+  accelerating! This would continue until patches of the Universe are
+  causally disconnected (light cannot travel in between), in a big rip
+  of the Universe.
+
+#+CAPTION: Schematic representation of the average distance between galaxies vs. time for four hypothetical cosmologies.
+[[file:images/cosmic_future.png]]
+
+Even if we align these models to produce the correct average distance
+between galaxies today, they predict different ages of the Universe
+and different futures! By using light traveling at a finite speed $c$
+we probe the past, and can try to rule out some of these models.
 
 * Dark Energy
+By using the [[file:notes-lecture-18-high-mass-stars.org::*SN Ia][type Ia SNe]], we can check the distance of galaxies, and
+using the redshift we can measure their velocity. This is one of the
+rungs in the "distance ladder", but has revealed that /not only/ $v\propto D$,
+but $v(t) = H(t) D$ with $H(t)$ constant in /all spatial directions/ but
+/evolving in time/: this implies that the Universe's expansion is
+/accelerating/ (2011 Nobel prize in physics, including Brian Schmidt who
+was an undergraduate in this department!). The Hubble constant /evolves/
+in time!
+
+The /cause/ of this acceleration is still unknown: much like dark matter
+is a place holder for physics that appears like there is extra
+gravitational mass, dark energy is the place holder for the physics of
+the accelerated expansion of the Universe. The simplest "fix" to our
+theory is considering that there is a component of energy, usually
+indicated with $\Lambda$ that acts as an extra "push" to the expansion of
+the Universe, accelerating it.
+
+$\Lambda$ contributes about 70% of the total energy density of the Universe,
+as a place holder for what we don't understand!
+
+* Summary of the Universe's composition
+
+#+CAPTION: Composition of the Universe, what we can see and know is a very small portion of what we infer exists!
+[[file:images/composition_universe.png]]
