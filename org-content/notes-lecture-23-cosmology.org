@@ -8,14 +8,11 @@
 
 * TODO Assign homework!
 
-*Top Hat*: Hubble law & Cosmological principle, raisin cake
-
-* Walk through scales?
-- Origin of matter?
-
 * Evidence for an expanding Universe
 
 ** Backward extrapolation of Hubble law: an /evolving/ Universe?
+
+*Top Hat*: Hubble law & Cosmological principle
 
 ** Cosmic microwave background
 
@@ -33,7 +30,9 @@ of the Universe" -- we will see better why in this lecture.
 
 This signal was discovered /serendipituously/ as a non-removable noise
 source in radio-communication experiments at Bell lab and was awarded
-the [[https://www.nobelprize.org/prizes/physics/1978/summary/][1978 Noble prize in physics]].
+the [[https://www.nobelprize.org/prizes/physics/1978/summary/][1978 Noble prize in physics]] (and the 1/3 of the [[https://www.nobelprize.org/prizes/physics/2019/summary/][Nobel prize in
+physics]] to J. Peebles for, among other things, the theoretical
+prediction of the CMB)
 
 #+CAPTION: The "Horn Antenna" at Bell Labs, which discovered serendipitously the CMB.
 [[./images/File_Bell_Labs_Horn_Antenna_Crawford_Hill_NJ.jpg]]
