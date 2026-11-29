@@ -374,13 +374,40 @@ canceled out by photodisintegration of nuclei, but as the Universe
 expands and cools the photons (a thermal distribution!) become less
 energetic.
 
-This big-bang nucleosynthesis lasts from \sim 10^{-3} s to 10 min post
-big bang.
+This big-bang nucleosynthesis lasts from \sim 10^{-3} s to 10 min post big
+bang. At this point photons stop destroying nuclei, and the cooling
+makes thermonuclear reactions stop too: what is left
+is left, about 75% H and 25% He.
 
 *** Cosmic microwave background
-/Photosphere of the baby Universe/
-Photon-matter decoupling
+At this point though, photons still scatter and bump onto nuclei and
+electrons: they are coupled to matter and cannot "escape" and travel
+far. But we know that matter-light interactions depend on $T$: as the
+expansion continues and the Universe cools, photons start escaping!
+This occurs because electrons start binding to nuclei, which removes
+the most efficient particle at blocking photons (free electrons), in
+the /recombination/.
 
+The temperature of the Universe at this point is still 3000 K, but the
+Universe has 380 000 years already! This /is/ the CMB: however the
+temperature of the CMB today is /only/ about 2.3 K, since the Universe
+continues to expand, the photons have to spend energy and become
+"colder" as they travel!
 
+It is in this sense that the CMB is a first /picture/ of the Universe!
+
+*** Cosmic "dark ages"
+We now have photons traveling close-to-freely (if we neglect local
+inhomogeneities of matter), and atomic matter that is opaque, the
+cosmic dark ages!
+
+This end with the "epoch of reionization" by redshift $z\sim6$ because of
+the formation of galaxies (Quantum fluctuations caused overdensities
+of DM which collapse gravitationally in halos, and gravitationally
+pull baryonic mass creating galaxies and stars and SMBH in them) and
+the radiative feedback the provide through SMBH and stars: the epoch
+of reionization ends the cosmic dark ages.
+
+Today most of the Universe is in the form of ionized hydrogen.
 
 * Dark Energy
