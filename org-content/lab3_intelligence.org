@@ -126,18 +126,14 @@ incorrect sentence and how many before a factually incorrect sentence.
 Give each training set a short label (e.g., "page 13 book", "lecture
 notes on =X="):
 
-|------------------+-------------------------+-----------------------------|
-| Training set     | # until non-grammatical | # until factually incorrect |
-|------------------+-------------------------+-----------------------------|
-| {{{blank{5cm}}}} | {{{blank{10pt}}}}       | {{{blank{10pt}}}}           |
-|------------------+-------------------------+-----------------------------|
-| {{{blank{5cm}}}} | {{{blank{10pt}}}}       | {{{blank{10pt}}}}           |
-|------------------+-------------------------+-----------------------------|
-| {{{blank{5cm}}}} | {{{blank{10pt}}}}       | {{{blank{10pt}}}}           |
-|------------------+-------------------------+-----------------------------|
+- Training set {{{blank{5cm}}}}, N_{until non-grammatical} =
+  {{{blank{10pt}}}}, N_{until factually incorrect} = {{{blank{10pt}}}}
+- Training set {{{blank{5cm}}}}, N_{until non-grammatical} =
+  {{{blank{10pt}}}}, N_{until factually incorrect} = {{{blank{10pt}}}}
+- Training set {{{blank{5cm}}}}, N_{until non-grammatical} =
+  {{{blank{10pt}}}}, N_{until factually incorrect} = {{{blank{10pt}}}}
 
-
-Notice that all of them can produce grammatically correct sentences,
+Notice that most of them can produce grammatically correct sentences,
 but the model has no independent way of verifying if the new sentences
 it creates are factually correct.
 
