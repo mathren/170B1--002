@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- 2026-11-29 Sun 14:36 -->
+<!-- 2026-11-29 Sun 15:33 -->
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>ASTR170 - Lab 3 intelligence</title>
@@ -104,6 +104,10 @@
 <div class="outline-text-2" id="text-org-element-1">
 <p>
 <b>Collaborators</b> (if any): 
+</p>
+
+<p>
+This assignment will be due next Wednesday at the beginning of the lecture.
 </p>
 </div>
 </div>
@@ -250,23 +254,52 @@ is set to 0.0?
 </p>
 
 <p>
-Now experiment with the other training text samples (you can
-copy-paste from the notes, book, etc. and re-train). Notice that all
-of them can produce grammatically correct sentences, but the model has
-no independent way of verifying if the new sentences it creates are
-factually correct.
+Now experiment with the other training text samples. You can try to
+copy-paste from the notes (accessible from <a href="./schedule.html">the schedule</a>),the pdf of
+the book or use some of the minimal training sets provided. Each
+change in the text provided requires you to click <code>Train model</code> again.
+The larger the training set, the longer it takes to train the model.
 </p>
 
 <p>
-As a group, updating the training set and playing with the
-temperature, try to:
+Try generating sentences, for each training set, count how many
+sentences you need to generate before obtaining a grammatically
+incorrect sentence and how many before a factually incorrect sentence:
 </p>
-<ol class="org-ol">
-<li>create a combination that</li>
-</ol>
+
+<table>
 
 
+<colgroup>
+<col  class="org-left">
 
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Training set</th>
+<th scope="col" class="org-left"># until non-grammatical</th>
+<th scope="col" class="org-left"># until factually incorrect</th>
+</tr>
+</thead>
+</table>
+
+<ul class="org-ul">
+<li>Training set: , Number before non-grammatical sentence</li>
+</ul>
+<p>
+
+
+</p>
+
+
+<p>
+Notice that all of them can produce grammatically correct sentences,
+but the model has no independent way of verifying if the new sentences
+it creates are factually correct.
+</p>
 
 <p>
 The above exercise illustrates a key limitation of LLMs: they are
@@ -327,11 +360,19 @@ on the questions explored in this activity?</li>
 
 
 </p>
-
-<p>
-This assignment will be due next Wednesday at the beginning of the lecture.
-</p>
 </div>
+</div>
+</div>
+<div id="outline-container-final-note" class="outline-2">
+<h2 id="final-note"><a href="#final-note">Final note</a></h2>
+<div class="outline-text-2" id="text-org-element-7">
+<p>
+This was developed with the use of LLMs, which as of today are also
+capable of running <i>agents</i> that can execute programs (how to is
+explained in the documentation of the programs which are part of the
+training sets). This expands the capabilities of generative AI models,
+for which chatbots become a front-end interface.
+</p>
 </div>
 </div>
 </div>

@@ -12,7 +12,9 @@
 
 * ⚠️ Your name {{{blank(0.3\textwidth)}}} and student ID{{{blank(0.3\textwidth)}}}
 
-  *Collaborators* (if any): {{{blank(0.5\textwidth)}}}
+*Collaborators* (if any): {{{blank(0.5\textwidth)}}}
+
+This assignment will be due next Wednesday at the beginning of the lecture.
 
 * Lab 3: AI and LLMs
 
@@ -112,18 +114,31 @@ is set to 0.0?
 
 {{{blank(\textwidth)}}}
 
-Now experiment with the other training text samples (you can
-copy-paste from the notes, book, etc. and re-train). Notice that all
-of them can produce grammatically correct sentences, but the model has
-no independent way of verifying if the new sentences it creates are
-factually correct.
+Now experiment with the other training text samples. You can try to
+copy-paste from the notes (accessible from [[./schedule.org][the schedule]]),the pdf of
+the book or use some of the minimal training sets provided. Each
+change in the text provided requires you to click =Train model= again.
+The larger the training set, the longer it takes to train the model.
 
-As a group, updating the training set and playing with the
-temperature, try to:
-1. create a combination that
+Try generating sentences, for each training set, count how many
+sentences you need to generate before obtaining a grammatically
+incorrect sentence and how many before a factually incorrect sentence:
+
+|--------------+-------------------------+-----------------------------|
+| Training set | # until non-grammatical | # until factually incorrect |
+|--------------+-------------------------+-----------------------------|
+|--------------+-------------------------+-----------------------------|
+|--------------+-------------------------+-----------------------------|
+|--------------+-------------------------+-----------------------------|
+
+- Training set: {{{blank(120pt)}}}, Number before non-grammatical sentence {{{blank(50pt)}}}
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
 
 
-
+Notice that all of them can produce grammatically correct sentences,
+but the model has no independent way of verifying if the new sentences
+it creates are factually correct.
 
 The above exercise illustrates a key limitation of LLMs: they are
 entirely /dependent on the quality of the input training data/. Current
@@ -166,4 +181,10 @@ Should they?
 {{{blank(\textwidth)}}}
 {{{blank(\textwidth)}}}
 
-This assignment will be due next Wednesday at the beginning of the lecture.
+* Final note
+
+This was developed with the use of LLMs, which as of today are also
+capable of running /agents/ that can execute programs (how to is
+explained in the documentation of the programs which are part of the
+training sets). This expands the capabilities of generative AI models,
+for which chatbots become a front-end interface.
