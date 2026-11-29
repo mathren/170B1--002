@@ -35,7 +35,8 @@ physics]] to J. Peebles for, among other things, the theoretical
 prediction of the CMB)
 
 #+CAPTION: The "Horn Antenna" at Bell Labs, which discovered serendipitously the CMB.
-[[./images/File_Bell_Labs_Horn_Antenna_Crawford_Hill_NJ.jpg]]
+#+ATTR_HTML: :width 75%
+[[./images/Bell_Labs_Horn_Antenna_Crawford_Hill_NJ.jpeg]]
 
 ** Olbers paradox: Why is the night sky dark?
 
