@@ -225,7 +225,7 @@ equivalently "when" this was) from our understanding of the relative
 dimensional analysis a length using only natural constants
 #+BEGIN_latex
 \begin{equation}
-\ell =\sqrt{G\hbar}{c^{2}} \simeq 1.61\times10^{-37} \ \mathrm{cm}$
+\ell =\sqrt{\frac{G\hbar}{c^{2}}} \simeq 1.61\times10^{-37} \ \mathrm{cm}$
 \end{equation}
 #+END_latex
 Is the Planck scale expressed as a function of $G$, the speed of light
