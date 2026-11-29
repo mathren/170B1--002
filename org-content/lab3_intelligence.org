@@ -1,0 +1,151 @@
+#+title: ASTR170 - Lab 3 intelligence
+#+author: \noauthor{}
+#+date: \nodate{}
+#+PREVIOUS_PAGE: notes-lecture-23-cosmology.org
+#+NEXT_PAGE: notes-lecture-25-exobiology.org
+#+MACRO: blank @@latex:\noindent\rule{$1}{0.4pt}@@
+
+#+BEGIN_EXPORT html
+<p><a href="lab3_intelligence.pdf">(Printable version)</a></p>
+#+END_EXPORT
+
+
+* ⚠️ Your name {{{blank(0.3\textwidth)}}} and student ID{{{blank(0.3\textwidth)}}}
+
+  *Collaborators* (if any): {{{blank(0.5\textwidth)}}}
+
+* Lab 3: AI and LLMs
+
+This lab is to be completed in groups of 2-3 people, but you should
+each turn in your own worksheet. You should answer all of the
+questions in the space provided. Each group member should participate
+equally in the lab.
+
+*N.B.:* Claude Opus 5.5 was used to develop portions of this lab,
+including the [[./lab3/Build a language model by hand.html][web app]].
+
+*Purpose*: One of humanity’s oldest questions is, “Are we alone?”
+Astronomers have identified many exoplanets potentially capable of
+hosting life, but the definitive detection of an alien biosphere has
+not yet occurred. Even if we were to discover an alien lifeform, there
+is no guarantee that it would be possible to /communicate/. This lab
+asks the question, /are we capable of identifying intelligent life if
+we encounter it?/
+
+We will use recent developments in artificial intelligence as a lens
+to explore this question.
+
+
+** Initial Thought Questions
+
+1. What does intelligence mean? How would you decide if a
+newly-discovered alien lifeform is intelligent? Discuss in your small
+groups and write down an initial definition.
+   {{{blank(\textwidth)}}}
+   {{{blank(\textwidth)}}}
+   {{{blank(\textwidth)}}}
+   {{{blank(\textwidth)}}}
+   {{{blank(\textwidth)}}}
+2. Write down your initial thoughts or concerns (if any) about the
+concept of artificial intelligence. Have you used AI chatbots (e.g.
+ChatGPT, Claude), or are you interested in using them? Why or why not?
+   {{{blank(\textwidth)}}}
+   {{{blank(\textwidth)}}}
+   {{{blank(\textwidth)}}}
+   {{{blank(\textwidth)}}}
+
+** Building a mini predictive language model
+Artificial intelligence (AI) is a broad term that can encompass a
+variety of mathematical and statistical techniques, including machine
+learning (ML) algorithms and large language models (“LLMs”) like
+Claude, ChatGPT, Gemini, etc. LLMs, sometimes called “AI chatbots”,
+are designed to search for patterns in vast amounts of human-generated
+text (e.g. all of the publicly accessible internet). They then use the
+patterns they have identified to produce answers to questions posed by
+a user.
+
+We will demonstrate how commercial LLMs work by interacting with a
+mini language model built specifically for this lab. The next few
+questions will use the [[./lab3/Build a language model by hand.html][web app]]. This app contains a very simple mini
+language model that can be “trained” on one of several provided text
+samples or on input provided by the user.
+
+For each word found in the training text, it first records a tally of
+all other words that immediately follow that word (e.g., each time the
+word “orbits” appears in the Basic example, it is either followed by
+“the” or “a”).
+
+The model then predicts what then next word in a new sentence should
+be by using the word orders it has recorded.
+
+*** Basic text
+3. Based on the provided text, if I start a sentence with “The {{{blanck(80pt)}}}”
+what possible words does the model predict should go in the blank?
+What is the probability of choosing each word?
+   {{{blank(\textwidth)}}}
+
+4. Have the model generate 5 sentences based on this training text and
+write them below. (Keep the “Temperature” set at the default value of
+1 – we will experiment with changing this next).
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+
+How many of these responses are grammatically
+correct complete sentences? {{{blank(50pt)}}}
+Of those, how many are factually
+correct? {{{blank(50pt)}}}
+
+The “temperature” slider changes how likely the model is to choose
+more uncommon combinations. By default (temperature = 1), if prompted
+to continue a sentence starting “The moon orbits {{{blank(50pt)}}}”,
+67% of the time the model will produce “The moon orbits the…” and 33%
+of the time it will produce “The moon orbits a…” What happens if the
+temperature is set to 0.0?
+{{{blank(\textwidth)}}}
+
+Now experiment with the other training text samples (you can
+copy-paste from the notes, book, etc. and re-train). Notice that all
+of them can produce grammatically correct sentences, but the model has
+no independent way of verifying if the new sentences it creates are
+factually correct. The above exercise illustrates a key limitation of
+LLMs: they are entirely /dependent on the quality of the input
+training data/.
+
+Current state-of-the-art LLMs use much more sophisticated prediction
+algorithms than the simple “next word” technique employed by our mini
+model, but they are still prone to “hallucinate” misinformation.
+
+** Additional Summary Questions
+
+Discuss the following closing questions with your group. Each person
+should write their own answers.
+
+5. One feature of LLMs is that they are, by design, not perfectly
+reproducible: because text responses are generated based on learned
+probabilities, the same question is not guaranteed to always produce
+exactly the same output. Thinking back to what we have learned about
+the scientific method in this class, why is this a potential problem
+for scientists? What precautions should you take if you wish to use an
+LLM to conduct a scientific investigation?
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+6. If a text generated by an LLM arrived from another star system,
+   would SETI scientists announce the discovery of intelligent life?
+   Should they?
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+7. How would you update your starting definition of intelligence based
+   on the questions explored in this activity?
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+{{{blank(\textwidth)}}}
+
+This assignment will be due next Wednesday at the beginning of the lecture.

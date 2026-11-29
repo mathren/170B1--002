@@ -325,7 +325,6 @@ galactic center survey (where the density of stars is highest).
 #+CAPTION: Light curve of the microlensing event caused by a stellar-mass BH passing in front of a star, from [[https://scixplorer.org/abs/2022ApJ...933...83S/abstract][Sahu et al. 2022]].
 [[file:images/sahu22_bh.png]]
 
-
 * BH mass distribution
 
 Effectively, has you can infer from the /history/ of BH detection, the

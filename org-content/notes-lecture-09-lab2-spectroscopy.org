@@ -93,7 +93,7 @@ the "Fluorescent Light Tube", or the "Discharge Tubes", or the
    repeatedly cover and uncover the spectroscope slit with the
    filter.)
 
-   {{{blank(\textwidth)}}}
+G   {{{blank(\textwidth)}}}
    {{{blank(\textwidth)}}}
 
 *** Discharge Tubes

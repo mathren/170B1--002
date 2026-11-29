@@ -2,7 +2,7 @@
 #+author: Mathieu Renzo
 #+email: mrenzo@arizona.edu
 #+PREVIOUS_PAGE: notes-lecture-22-AGN.org
-#+NEXT_PAGE: lab3.org
+#+NEXT_PAGE: lab3_intelligence.org
 
 *Reading:* Chapter 22, 23
 
