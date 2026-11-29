@@ -8,6 +8,37 @@
 
 * TODO Assign homework!
 
+* Cosmology and the scientific method
+Typically, empirically-grounded sciences rely on collective evidence with:
+1. Lab experiments: controlled, repeatable setup.
+2. Observations: possibly repeatable, uncontrolled (you take what you
+   get). It is common to compensate for lack of control with large
+   sample sizes, where a lot of "noise in the signal" averages to zero
+   leaving cleaner information. Astrophysics often relies on
+   astronomical numbers of objects!
+What about Cosmology, the study of the Universe as a whole? It's not
+exactly a lab we control. Is it observational, but the sample size is
+1 Universe!
+
+Things are not grim though, as the physical conditions that the
+Universe passed through /as a whole/ at some point in life are similar
+to conditions we can now find /locally/ in some places inside the
+Universe (for example the temperature of the inside of a star, or the
+interactions between particles at the energies of a particle
+accelerator such as [[https://en.wikipedia.org/wiki/Large_Hadron_Collider][LHC]]). We can leverage knowledge obtain in labs to
+understand the physics.
+
+Moreover, we have many independent ways to look at the one single
+sample! Cosmology rests on galaxy observations earlier and earlier in
+the Universe, how they are distributed across space time (e.g., [[file:notes-lecture-20-MW.org::*Measuring the mass of a galaxy: dark
+ matter][Baryonic Acoustic Oscillations]]), and observations of the thermal
+emission of the Universe's own /photosphere/ radiating black body
+emission.
+
+*N.B.:* Note how curiosity and organized collective methodological
+skepticism work "around" the constraints of a problem if deemed
+interesting!
+
 * Evidence for an expanding Universe
 
 ** Backward extrapolation of Hubble law: an /evolving/ Universe?
@@ -85,37 +116,6 @@ evidence for the Universe having a finite age!
 *N.B.:* This also raises the question of "are there stars farther
 than the age of the Universe?" we will return on this below.
 
-
-* Cosmology and the scientific method
-Typically, empirically-grounded sciences rely on collective evidence with:
-1. Lab experiments: controlled, repeatable setup.
-2. Observations: possibly repeatable, uncontrolled (you take what you
-   get). It is common to compensate for lack of control with large
-   sample sizes, where a lot of "noise in the signal" averages to zero
-   leaving cleaner information. Astrophysics often relies on
-   astronomical numbers of objects!
-What about Cosmology, the study of the Universe as a whole? It's not
-exactly a lab we control. Is it observational, but the sample size is
-1 Universe!
-
-Things are not grim though, as the physical conditions that the
-Universe passed through /as a whole/ at some point in life are similar
-to conditions we can now find /locally/ in some places inside the
-Universe (for example the temperature of the inside of a star, or the
-interactions between particles at the energies of a particle
-accelerator such as [[https://en.wikipedia.org/wiki/Large_Hadron_Collider][LHC]]). We can leverage knowledge obtain in labs to
-understand the physics.
-
-Moreover, we have many independent ways to look at the one single
-sample! Cosmology rests on galaxy observations earlier and earlier in
-the Universe, how they are distributed across space time (e.g., [[file:notes-lecture-20-MW.org::*Measuring the mass of a galaxy: dark
- matter][Baryonic Acoustic Oscillations]]), and observations of the thermal
-emission of the Universe's own /photosphere/ radiating black body
-emission.
-
-*N.B.:* Note how curiosity and organized collective methodological
-skepticism work "around" the constraints of a problem if deemed
-interesting!
 
 * Big Bang Theory
 
