@@ -39,6 +39,17 @@ emission.
 skepticism work "around" the constraints of a problem if deemed
 interesting!
 
+** Current paradigm: \Lambda CDM
+The collection of ideas we will briefly discuss today go together
+under the umbrella of \Lambda Cold Dark Matter cosmology, because the
+Universe's evolution seem dominated by dark energy indicated by \Lambda and
+the evolution of DM with low internal energy ("cold").
+
+This explains several features of the Universe observed through
+various means, such as the inside-out growth by merger of galaxies,
+the spatial distribution of galaxies, the uniformity of the Universe,
+and so on.
+
 * Evidence for an expanding Universe
 
 ** Backward extrapolation of Hubble law: an /evolving/ Universe?
@@ -203,6 +214,16 @@ paycheck doesn't change but the value you can exchange it for while
 shopping decreases, the /scale/ of the Universe changes with no
 information exchange.
 
+#+CAPTION: Cartoon to explain how inflation (growth of the "size of the squared") explains the homogeneity of the Universe.
+[[file:images/inflation_scheme.png]]
+
+
+In summary, inflation helps explaining:
+- large scale Uniformity of the Universe
+- flat shape of the Universe
+- origin of fluctuation densities (see below) becoming DM halos
+  hosting galaxies and galaxy clusters
+
 ** A game with changing rules
 
 If the Universe is expanding, in the past, it was smaller - more
@@ -299,7 +320,22 @@ for which even less is known.
 Nevertheless, our physical understanding is sufficient to understand
 things pretty early on, and explain a lot of observed facts.
 
-** Creating matter
+** Creating matter and structure in the Universe
+Let's walk through a timeline of the Universe early evolution.
+
+*** Quantum fluctuation of vacuum
+I QM vacuum has some energy, and it can continuously create and
+destroy a soup of particles and antiparticles. This vacuum
+fluctuations into matter are the /origin/ of matter.
+
+Note how matter is produced as pairs of particles-antiparticles (e.g.,
+electron and positron): however, today matter is mostly /not/ made of
+antimatter. Something (as far as I know not yet understood) must have
+broken this original matter/anti-matter symmetry.
+
+*N.B.:* A pair/anti-pair creation process can still occur in
+astrophysical plasmas (e.g., this triggers the explosion of the most
+massive stars in "pair instability SNe").
 
 *** Pair production
 
@@ -312,7 +348,3 @@ Photon-matter decoupling
 
 
 * Dark Energy
-
-* Current paradigm: \Lambda CDM
-
-*** Galaxy evolution and distribution
