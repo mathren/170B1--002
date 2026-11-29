@@ -11,13 +11,11 @@
 *Top Hat*: Hubble law & Cosmological principle, raisin cake
 
 * Walk through scales?
-- Problem of /evolution/
 - Origin of matter?
-- Planck scale
 
 * Evidence for an expanding Universe
 
-** Backward extrapolation of Hubble law
+** Backward extrapolation of Hubble law: an /evolving/ Universe?
 
 ** Cosmic microwave background
 
@@ -244,7 +242,7 @@ equivalently "when" this was) from our understanding of the relative
 dimensional analysis a length using only natural constants
 #+BEGIN_latex
 \begin{equation}
-\ell =\sqrt{\frac{G\hbar}{c^{2}}} \simeq 1.61\times10^{-37} \ \mathrm{cm}$
+\ell =\sqrt{\frac{G\hbar}{c^{3}}} \simeq 1.61\times10^{-37} \ \mathrm{cm}$
 \end{equation}
 #+END_latex
 Is the Planck scale expressed as a function of $G$, the speed of light
