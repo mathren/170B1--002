@@ -21,6 +21,25 @@
 
 ** Cosmic microwave background
 
+#+CAPTION: The Cosmic Microwave Background is made of the first photons that escaped matter as the Universe expanded and cooled, which have "lost energy along the way", decreasing their frequency (or equivalently stretching their wavelengths) to microwaves.
+[[./images/Planck_CMB.jpg]]
+
+We have already encountered the CMB, this very homogeneous signal
+(once cleaned for the Doppler shifts due to the motion of the Earth
+and Sun in the Galaxy) that is often described as the "first picture
+of the Universe" -- we will see better why in this lecture.
+
+# *N.B.:* This cleaning is possible that is done using the farthest
+# quasars to define a reference frame unaffected by parallax and
+# intrinsic motion of the reference points)
+
+This signal was discovered /serendipituously/ as a non-removable noise
+source in radio-communication experiments at Bell lab and was awarded
+the [[https://www.nobelprize.org/prizes/physics/1978/summary/][1978 Noble prize in physics]].
+
+#+CAPTION: The "Horn Antenna" at Bell Labs, which discovered serendipitously the CMB.
+[[./images/File_Bell_Labs_Horn_Antenna_Crawford_Hill_NJ.jpg]]
+
 ** Olbers paradox: Why is the night sky dark?
 
 ([[https://www.youtube.com/watch?v=NskSu8HFsuk][University of surrey video]])
