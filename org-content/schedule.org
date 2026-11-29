@@ -223,6 +223,7 @@ DEADLINE: Signature assignment, Homework
 # in class attendance
 
 [[./notes-lecture-23-cosmology.org][Notes]]
+
 *** <2026-12-02 Wed> - lab 3: Large Language Models
 # in class attendance
 # Deadline Homework 13, Assign Homework 14
@@ -235,6 +236,7 @@ DEADLINE: Homework
 
 *** <2026-12-07 Mon> - Exoplanets
 # in class attendance
+
 *** <2026-12-09 Wed> - Astrobiology
 # Deadline Homework 14 (Lab3)
 # in class attendance

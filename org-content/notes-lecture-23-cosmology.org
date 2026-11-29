@@ -8,16 +8,65 @@
 
 * TODO Assign homework!
 
-* Top Hat
-- Hubble law & Cosmological principle: raisin cake
+*Top Hat*: Hubble law & Cosmological principle, raisin cake
 
-* walk through scales?
+* Walk through scales?
 - Problem of /evolution/
 - Origin of matter?
 - Planck scale
-* An expanding Universe
+
+* Evidence for an expanding Universe
 
 ** Backward extrapolation of Hubble law
+
+** Cosmic microwave background
+
+** Olbers paradox: Why is the night sky dark?
+
+([[https://www.youtube.com/watch?v=NskSu8HFsuk][University of surrey video]])
+
+Olbers was an amateur astronomer that in \sim 1825 asked the
+simple question: why is the night sky dark?
+
+He used the analogy of an arrow shot in an infinite forest of trees:
+sooner or later it will hit a tree, if the tree distribution is
+sufficiently dense. Similarly, along any line of sight from Earth we
+should see a star at some point, and every point should be bright.
+
+*** Inverse square law trips the simple solution
+One may argue that the brightness of a star $B=L/4\pi r^{2}$ where $L$ is
+its intrinsic luminosity and $r$ is the distance to the observer along
+the line of sight, so farther stars (larger $r$) ultimately are too
+dim to contribute. However, per unit /solid angle/ $d\Omega$ (where the whole
+sphere is $\Omega=4\pi$), the /number/ of sources grows like the area $\propto r^{2}$.
+Under the simplistic assumption that all stars have the same $L$, the
+brightness per unit solid angle is constant no matter how far one
+looks (the number of stars compensates the fact each is fainter
+individually).
+
+
+#+CAPTION: For a homogeneous distribution of stars (on sufficiently large scales), the area seen per unit solid angle (and thus the number of sources per unit solid angle) grows like $r^{2}$ canceling out the $r^{-2}$ in the brightness.
+#+ATTR_HTML: :width 50%
+[[./images/olbers.jpg]]
+
+
+Of course, not all stars have the same $L$, and we have discussed [[file:notes-lecture-20-MW.org::*Timeline][the
+distribution of stars in the night sky]] in the context of the study of
+what became /galaxy structure/, there is also the contribution of
+interstellar dust obscuring sources (dark clouds in the Milky way!),
+but all these effects don't change fundamentally the question.
+
+*** Solution: finite age of the Universe
+The real solution is that /the Universe has a finite age and light
+travels at a finite speed/: the forest of Olbers arrow is not
+"infinite" and the light of stars farther than $c\times t_{\rm Universe}$ has
+not yet had time to reach us.
+
+*N.B.:* The darkness of the sky at night is effectively empirical
+evidence for the Universe having a finite age!
+
+*N.B.:* This also raises the question of "are there stars farther
+than the age of the Universe?" we will return on this below.
 
 
 * Cosmology and the scientific method
@@ -53,19 +102,16 @@ interesting!
 
 * Big Bang Theory
 
+#+CAPTION: NASA infographic on the big bang where the Universe is represented by an expanding series of circles stacked along the time dimension.
+[[./images/bigbang.jpg]]
+
 Named such by [[https://en.wikipedia.org/wiki/Fred_Hoyle][Fred Hoyle]] in 1949 as a derogatory name for a theory he
-found implausible.
+found implausible. It is the idea that the Universe and all its matter
+and energy content emerged as a singular /event/ in which spacetime
+appeared and started expanding.
 
-If the Universe is expanding, in the past, it was smaller - more
-compressed. Compressing a collection of particles (a gas) heats it up:
-think of the cool sensation of air you breathe out, but in reverse!
-So the Universe was hotter earlier
-
-#+CAPTION: Temperature decreasing as a function of time as the Universe expands and cools. Note the very large range of the logarithmic scale.
-#+ATTR_HTML: :width 50%
-
-
-[[file:images/expansion_cosmology.png]]
+This is the logical conclusion working backward from the evidence for
+the expanding universe!
 
 ** Where was the big bang?
 This is related to the eternal question of where is the center and are
@@ -86,9 +132,38 @@ haven't yet developed the conceptual tools to address scientifically
 that problem (and it is challenging to develop them without being able
 to experiment at that scale!).
 
+** The shape of the Universe
+The [[file:notes-lecture-21-galaxies.org::*Cosmological principle][Cosmological principle]] (assumed based on overwhelming evidence
+from the CMB smoothness, to observations of galaxy distributions)
+suggests the Universe at large scale is the same in every direction,
+it is in a sense /flat and featureless/.
+
+Using GR to describe how all the matter and energy within the Universe
+shapes the Universe itself,
+
+
+#+CAPTION: The cosmological principle constrains strongly the possible shapes of the Universe at large,
+[[file:images/universe_geometry.png]]
+
+*** Inflation
+
+
 ** A game with changing rules
 
-- Top Hat: Fundamental forces
+If the Universe is expanding, in the past, it was smaller - more
+compressed. Compressing a collection of particles (a gas) heats it up:
+think of the cool sensation of air you breathe out, but in reverse! So
+the Universe was hotter earlier, and the evolving /size/ (related to the
+/thermal energy content/ and /age/) of the Universe causes different
+physical processes to occur at a /global/ scale.
+
+#+CAPTION: Temperature decreasing as a function of time as the Universe expands and cools. Note the very large range of the logarithmic scale.
+#+ATTR_HTML: :width 50%
+
+
+[[file:images/expansion_cosmology.png]]
+
+*Top Hat*: Fundamental forces
 
 The reality at the scale that our intuitive experience is based on,
 there is a clear /separation of scales/ at which each [[file:notes-lecture-16-stars.org::*The four "fundamental" forces]["fundamental"
@@ -146,13 +221,17 @@ Universe.
 
 We can estimate the size of the Universe when this was the case (or
 equivalently "when" this was) from our understanding of the relative
-"strength" of these forces:
+"strength" of these forces. One way to estimate is to create by
+dimensional analysis a length using only natural constants
 #+BEGIN_latex
 \begin{equation}
-\ell =\sqrt{G\hbar}{c^{2}} \simeq 1.61\times10^{-35} \ \mathrm{m}$
+\ell =\sqrt{G\hbar}{c^{2}} \simeq 1.61\times10^{-37} \ \mathrm{cm}$
 \end{equation}
 #+END_latex
-Corresponding to a light crossing time $\ell/c\sim10^{-43}$ seconds.
+Is the Planck scale expressed as a function of $G$, the speed of light
+$c$ and $\hbar = h/2\pi$ where $h$ is Planck constant that relates the
+energy of a photon to its frequency $\varepsilon=h\nu$. This length corresponding to a light
+crossing time $\ell/c\sim10^{-44}$ seconds, the Planck time.
 
 Note however that we already know that most of the /mass/ in /matter/ of
 the Universe (where matter means "stuff that feels gravity") is dark
@@ -173,10 +252,10 @@ things pretty early on, and explain a lot of observed facts.
 /Photosphere of the baby Universe/
 Photon-matter decoupling
 
+
+
 * Dark Energy
 
 * Current paradigm: \Lambda CDM
 
 *** Galaxy evolution and distribution
-
-***
