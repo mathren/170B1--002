@@ -55,10 +55,6 @@ We have already encountered the CMB, this very homogeneous signal
 and Sun in the Galaxy) that is often described as the "first picture
 of the Universe" -- we will see better why in this lecture.
 
-# *N.B.:* This cleaning is possible that is done using the farthest
-# quasars to define a reference frame unaffected by parallax and
-# intrinsic motion of the reference points)
-
 This signal was discovered /serendipituously/ as a non-removable noise
 source in radio-communication experiments at Bell lab and was awarded
 the [[https://www.nobelprize.org/prizes/physics/1978/summary/][1978 Noble prize in physics]] (and the 1/3 of the [[https://www.nobelprize.org/prizes/physics/2019/summary/][Nobel prize in
@@ -156,14 +152,56 @@ suggests the Universe at large scale is the same in every direction,
 it is in a sense /flat and featureless/.
 
 Using GR to describe how all the matter and energy within the Universe
-shapes the Universe itself,
-
+shapes the Universe itself, we have seen that the matter content
+determines the shape of space-time, which in turn determines how "free
+falling" masses move. The homogeneity imposed by the cosmological
+principle greatly simplifies the mathematical description of the
+shape, and basically three are possible:
 
 #+CAPTION: The cosmological principle constrains strongly the possible shapes of the Universe at large,
 [[file:images/universe_geometry.png]]
 
-*** Inflation
+Note that the representations in figures are necessarily limited: what
+we would like to visualize is a four-dimensional object /space-time/,
+which we cannot imagine. These are 3D projections (represented as 2D
+projections on your screen) of this 4D Universe.
 
+The "flat" or "critical" universe occurs when the energy density of
+matter (baryonic and dark), radiation, are exactly totaling a specific
+"critical" value. We coincidentally do observe (from CMB and galaxy
+distributions) that the total energy density of the Universe is
+/exactly/ this critical value! This results in a /flat/ Universe.
+
+*** Inflation Paradigm
+
+#+CAPTION: Cartoon of the inflation paradigm "stretching" the Universe.
+#+ATTR_HTML: :width 50%
+[[file:images/inflation.png]]
+
+Why is the Universe flat? This is in a sense still an open question,
+but there is a "class of theories" that rely on the same basic idea --
+hence referred to as a "paradigm". This idea is the inflation of the
+Universe, early within the first \sim 10^{-38} second the Universe may get
+stretched enormously, growing by \sim 10^{30} in a small fraction of the
+second.
+
+This /stretching/ of the Universe caused a /causal disconnection/ between
+parts initially physically connected pre-inflation: the fact they were
+connected explains why they were so similar, and evolving similarly
+they remain similar in every direction even if they cannot communicate
+with each other anymore.
+
+This may seem as a violation of the postulate that nothing moves
+faster than the speed of light in vacuum. However, the postulate
+states that /no information can propagate faster than/ $c$: during the
+inflation no information propagates. It is the /scale/ of the Universe
+(the parameter that enters in the mathematical description of the
+space-time coupled to matter of the Universe as a whole) that grows!
+
+This explains the name: like in economic inflation the number in your
+paycheck doesn't change but the value you can exchange it for while
+shopping decreases, the /scale/ of the Universe changes with no
+information exchange.
 
 ** A game with changing rules
 
@@ -212,7 +250,9 @@ maybe at the center of BHs.
 A quantum mechanical (QM) description of these interactions
 (abandoning the Newtonian concept of force as "elementary") allows to
 "unify" EM and weak force in a single mathematical framework which has
-been tested in particle accelerators.
+been tested in particle accelerators. Note how the hypothesized
+inflation corresponds, not by accident, to the time when electroweak
+and strong force decouple: this could be what /powered/ inflation.
 
 The strong force, while also described by quantum mechanics, cannot be
 described with the same math (technically, it cannot be treated as a
