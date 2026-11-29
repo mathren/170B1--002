@@ -122,18 +122,19 @@ The larger the training set, the longer it takes to train the model.
 
 Try generating sentences, for each training set, count how many
 sentences you need to generate before obtaining a grammatically
-incorrect sentence and how many before a factually incorrect sentence:
+incorrect sentence and how many before a factually incorrect sentence.
+Give each training set a short label (e.g., "page 13 book", "lecture
+notes on =X="):
 
-|--------------+-------------------------+-----------------------------|
-| Training set | # until non-grammatical | # until factually incorrect |
-|--------------+-------------------------+-----------------------------|
-|--------------+-------------------------+-----------------------------|
-|--------------+-------------------------+-----------------------------|
-|--------------+-------------------------+-----------------------------|
-
-- Training set: {{{blank(120pt)}}}, Number before non-grammatical sentence {{{blank(50pt)}}}
-{{{blank(\textwidth)}}}
-{{{blank(\textwidth)}}}
+|------------------+-------------------------+-----------------------------|
+| Training set     | # until non-grammatical | # until factually incorrect |
+|------------------+-------------------------+-----------------------------|
+| {{{blank{5cm}}}} | {{{blank{10pt}}}}       | {{{blank{10pt}}}}           |
+|------------------+-------------------------+-----------------------------|
+| {{{blank{5cm}}}} | {{{blank{10pt}}}}       | {{{blank{10pt}}}}           |
+|------------------+-------------------------+-----------------------------|
+| {{{blank{5cm}}}} | {{{blank{10pt}}}}       | {{{blank{10pt}}}}           |
+|------------------+-------------------------+-----------------------------|
 
 
 Notice that all of them can produce grammatically correct sentences,
