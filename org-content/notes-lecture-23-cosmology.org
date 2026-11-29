@@ -323,10 +323,24 @@ things pretty early on, and explain a lot of observed facts.
 ** Creating matter and structure in the Universe
 Let's walk through a timeline of the Universe early evolution.
 
+#+CAPTION: Timeline post-big bang.
+[[file:images/bigbang-timeline.png]]
+
+*** Planck era
+For times shorter than 10^{-43} s after the big bang, we don't have the
+tools to describe the physics we expect at such high density and
+temperatures (or energy densities). In this state we expect an
+equilibrium between (all possible) particles and radiation constantly
+popping in and out of existence because of the quantum fluctuations of
+vacuum (see below).
+
 *** Quantum fluctuation of vacuum
 I QM vacuum has some energy, and it can continuously create and
 destroy a soup of particles and antiparticles. This vacuum
-fluctuations into matter are the /origin/ of matter.
+fluctuations into matter are the /origin/ of matter. Any kind of
+particle can be produced as pair-antipair like this if there is
+sufficient energy. The pair needs to appear/disappear at the same time
+to conserve, for example, electric charge.
 
 Note how matter is produced as pairs of particles-antiparticles (e.g.,
 electron and positron): however, today matter is mostly /not/ made of
@@ -337,9 +351,31 @@ broken this original matter/anti-matter symmetry.
 astrophysical plasmas (e.g., this triggers the explosion of the most
 massive stars in "pair instability SNe").
 
-*** Pair production
+Inflation then stretches the universe "freezing" in space the local
+fluctuations (pairs are now to far to annihilate and this breaks the
+initial equilibrium). This stretching of the quantum fluctuations by
+inflation creates also the seeds for structure formation: the
+small-scale inhomogeneities caused by the quantum fluctuations now
+persist and gravity helps the most massive grow in time into DM halos
+and the structures we observe.
+
+Inflation also makes sure that matter (in the form of particles frozen
+into existence) is spread everywhere roughly evenly.
 
 *** Big Bang Nucleosynthesis (H, He, traces of Li, B)
+As the Universe expands and cools, the energy density is insufficient
+to continue forming all sorts of particles (the heaviest ones stop
+earlier): we are left with a dense soup of protons slightly
+outnumbering anti-protons for some unclear reason.
+
+The Universe is however hot enough to do nucleosynthesis: some of
+these protons turn into \alpha particles (He nuclei). The creations are
+canceled out by photodisintegration of nuclei, but as the Universe
+expands and cools the photons (a thermal distribution!) become less
+energetic.
+
+This big-bang nucleosynthesis lasts from \sim 10^{-3} s to 10 min post
+big bang.
 
 *** Cosmic microwave background
 /Photosphere of the baby Universe/
