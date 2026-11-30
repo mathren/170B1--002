@@ -40,9 +40,10 @@ interesting!
 ** Current paradigm: \Lambda CDM
 The collection of ideas we will briefly discuss today go together
 under the umbrella of \Lambda Cold Dark Matter cosmology, because the
-Universe's evolution is best explained assuming it is dominated by
-dark energy (indicated by \Lambda) and the structures in it seem to form
-because of the content in low-internal-energy dark matter ("cold").
+Universe's /evolution/ is best explained assuming it is dominated by
+dark energy (indicated by \Lambda) and the /structures/ in it are best
+explained if matter is dominated by low-internal-energy dark matter
+("cold").
 
 This explains several features of the Universe observed through
 various means, such as the inside-out growth by merger of galaxies,
