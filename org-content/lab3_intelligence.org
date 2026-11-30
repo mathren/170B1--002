@@ -3,7 +3,10 @@
 #+date: \nodate{}
 #+PREVIOUS_PAGE: notes-lecture-23-cosmology.org
 #+NEXT_PAGE: notes-lecture-25-exobiology.org
-#+MACRO: blank @@latex:\noindent\rule{$1}{0.4pt}@@
+#+MACRO: blank @@latex:\noindent\rule{$1}{0.4pt}@@@@html:<span style="display:inline-block;width:$1;border-bottom:0.4pt solid;"></span>@@
+
+
+# #+MACRO: blank @@latex:\noindent\rule{$1}{0.4pt}@@
 
 #+BEGIN_EXPORT html
 <p><a href="lab3_intelligence.pdf">(Printable version)</a></p>
@@ -120,19 +123,24 @@ the book or use some of the minimal training sets provided. Each
 change in the text provided requires you to click =Train model= again.
 The larger the training set, the longer it takes to train the model.
 
-Try generating sentences, for each training set, count how many
-sentences you need to generate before obtaining a grammatically
-incorrect sentence and how many before a factually incorrect sentence.
-Give each training set a short label (e.g., "page 13 book", "lecture
-notes on =X="):
+Try generating sentences, for each training set, count the number of
+sentences $N_{g}$ you need to generate before obtaining a grammatically
+/incorrect/ sentence and the number $N_{f}$ before getting a factually
+incorrect sentence. Give each training set a short label (e.g., "page
+13 book", "lecture notes on =X="):
 
-- Training set {{{blank(5cm)}}}, N_{until non-grammatical} = {{{blank(50pt)}}}
-  {{{blank(10pt)}}}, N_{until factually incorrect} = {{{blank(10pt)}}}
-- Training set {{{blank(5cm)}}}, N_{until non-grammatical} =
-  {{{blank(10pt)}}}, N_{until factually incorrect} = {{{blank(10pt)}}}
-- Training set {{{blank(5cm)}}}, N_{until non-grammatical} =
-  {{{blank(10pt)}}}, N_{until factually incorrect} = {{{blank(10pt)}}}
+- Training set {{{blank(5cm)}}}, Temperature = {{{blank(10pt)}}}, $N_{g}$ =
+  {{{blank(10pt)}}}, N_{f} = {{{blank(10pt)}}}
+- Training set {{{blank(5cm)}}}, Temperature = {{{blank(10pt)}}}, $N_{g}$ =
+  {{{blank(10pt)}}}, N_{f} = {{{blank(10pt)}}}
+- Training set {{{blank(5cm)}}}, Temperature = {{{blank(10pt)}}}, $N_{g}$ =
+  {{{blank(10pt)}}}, N_{f} = {{{blank(10pt)}}}
 
+:Hint:
+If either $N_{g}$ or $N_{f}$ exceed $\sim 15$, congratulations, you have found
+a pretty good training set for the setup of this model! You can say
+$\ge15$ and move on!
+:end:
 Notice that most of them can produce grammatically correct sentences,
 but the model has no independent way of verifying if the new sentences
 it creates are factually correct.
@@ -142,6 +150,14 @@ entirely /dependent on the quality of the input training data/. Current
 state-of-the-art LLMs use much more sophisticated prediction
 algorithms than the simple “next word” technique employed by our mini
 model, but they are still prone to “hallucinate” misinformation.
+
+# Use UA genAI website to ask about the moons of Saturn
+
+*
+
+
+
+
 
 ** Additional Summary Questions
 
@@ -170,8 +186,8 @@ Should they?
 {{{blank(\textwidth)}}}
 {{{blank(\textwidth)}}}
 
-7. How would you update your starting definition of intelligence based
-   on the questions explored in this activity?
+How would you update your starting definition of intelligence based
+on the questions explored in this activity?
 
 {{{blank(\textwidth)}}}
 {{{blank(\textwidth)}}}
