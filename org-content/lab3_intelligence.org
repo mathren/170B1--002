@@ -1,4 +1,4 @@
-#+title: ASTR170 - Lab 3 intelligence
+#+title: ASTR170 - Lab 3: Intelligence
 #+author: \noauthor{}
 #+date: \nodate{}
 #+PREVIOUS_PAGE: notes-lecture-23-cosmology.org
