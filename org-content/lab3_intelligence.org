@@ -3,7 +3,9 @@
 #+date: \nodate{}
 #+PREVIOUS_PAGE: notes-lecture-23-cosmology.org
 #+NEXT_PAGE: notes-lecture-25-exobiology.org
-#+MACRO: blank @@latex:\noindent\rule{$1}{0.4pt}@@@@html:<span style="display:inline-block;width:$2;border-bottom:0.4pt solid;"></span>@@
+#+MACRO: blank (eval (format "@@latex:\\noindent\\rule{%s}{0.4pt}@@@@html:<span style=\"display:inline-block;width:%s;border-bottom:0.4pt solid;\"></span>@@" $1 (or (org-string-nw-p $2) $1)))
+
+
 #+BEGIN_EXPORT html
 <p><a href="lab3_intelligence.pdf">(Printable version)</a></p>
 #+END_EXPORT
@@ -104,7 +106,7 @@ write them below. (Keep the “Temperature” set at the default value of
 {{{blank(\textwidth, 100%)}}}
 
 How many of these responses are grammatically
-correct complete sentences? {{{blank(50pt)}}}
+correct complete sentences? {{{blank(50pt, 50pt)}}}
 Of those, how many are factually
 correct? {{{blank(50pt)}}}
 
