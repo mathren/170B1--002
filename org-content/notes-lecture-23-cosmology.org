@@ -231,6 +231,9 @@ Universe, early within the first \sim 10^{-38} second the Universe may get
 stretched enormously, growing by \sim 10^{30} in a small fraction of the
 second.
 
+#+CAPTION: Cartoon to explain how inflation (growth of the "size of the squared") explains the homogeneity of the Universe.
+[[file:images/inflation_scheme.png]]
+
 This /stretching/ of the Universe caused a /causal disconnection/ between
 parts initially physically connected pre-inflation: the fact they were
 connected explains why they were so similar, and evolving similarly
@@ -248,10 +251,6 @@ This explains the name: like in economic inflation the number in your
 paycheck doesn't change but the value you can exchange it for while
 shopping decreases, the /scale/ of the Universe changes with no
 information exchange.
-
-#+CAPTION: Cartoon to explain how inflation (growth of the "size of the squared") explains the homogeneity of the Universe.
-[[file:images/inflation_scheme.png]]
-
 
 In summary, inflation helps explaining:
 - large scale Uniformity of the Universe
