@@ -131,8 +131,9 @@ individually).
 \end{equation}
 #+end_latex
 where $\sigma_{\star}$ is the surface number density of stars, $B$ is the
-brightness of an individual star, $N_{\star}$ is the total number of stars in
-a patch of solid angle $d\Omega$ at a distance $r$.
+brightness of an individual star, $N_{\star} =\sigma_{}_{\star} \times \mathrm{Area} = \sigma_{\star} \Omega r^{2}$
+the total number of stars in a patch of solid angle $d\Omega$ at a distance
+$r$.
 
 Of course, not all stars have the same $L$, and we have discussed [[file:notes-lecture-20-MW.org::*Timeline][the
 distribution of stars in the night sky]] in the context of the study of
