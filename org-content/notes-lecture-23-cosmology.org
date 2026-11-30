@@ -482,8 +482,9 @@ There are 4 possibilities:
   big bang again and so on.
 - Critical balance: gravity does not win, but its infinite range slows
   down the expansion rate until it effectively expands at a zero rate.
-- Coasting Universe: if gravity is too strong to effectively slow the
-  expansion, it could continue at the present rate
+- Coasting Universe: if gravity is not strong enough to effectively
+  slow the expansion, it could continue at the present rate (or /a/
+  finite rate more generally)
 - Accelerating Universe: if there is a physical phenomenon that acts
   like a repulsive force, the expansion of the Universe could be
   accelerating! This would continue until patches of the Universe are
