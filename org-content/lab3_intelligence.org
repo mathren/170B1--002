@@ -117,21 +117,21 @@ a user.
 We will demonstrate how commercial LLMs work by interacting with a
 mini language model built specifically for this lab. The next few
 questions will use the [[./lab3/Build a language model by hand.html][web app]]
-(=https://lavinia.as.arizona.edu/~mrenzo/courses/170B1--02/lab3_intelligence.html=).
+(https://lavinia.as.arizona.edu/~mrenzo/courses/170B1--02/lab3_intelligence.html).
 This app contains a very simple mini language model that can be
-“trained” on one of several provided text samples or on input provided
+"trained" on one of several provided text samples or on input provided
 by the user.
 
 For each word found in the training text, it first records a tally of
 all other words that immediately follow that word (e.g., each time the
-word “orbits” appears in the =Basic= training set example, it is either
+word "orbits" appears in the =Basic= training set example, it is either
 followed by "the" or "a").
 
 The model then predicts what then next word in a new sentence should
 be by using the word orders it has recorded.
 
 ** Basic text
-Based on the provided text, if I start a sentence with “The {{{blank(80pt)}}}”
+Based on the provided text, if I start a sentence with "The ..."
 what possible words does the model predict should go in the blank?
 What is the probability of choosing each word?
 
