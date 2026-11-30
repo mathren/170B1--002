@@ -438,9 +438,9 @@ continues to expand, the photons have to spend energy and become
 It is in this sense that the CMB is a first /picture/ of the Universe!
 
 *** Cosmic "dark ages"
-We now have photons traveling close-to-freely (if we neglect local
-inhomogeneities of matter), and atomic matter that is opaque, the
-cosmic dark ages!
+We now have CMB photons traveling close-to-freely (if we neglect local
+inhomogeneities of matter), and atomic matter with no other light
+sources existing yet: the cosmic dark ages!
 
 This end with the "epoch of reionization" by redshift $z\sim6$ because of
 the formation of galaxies (Quantum fluctuations caused overdensities
