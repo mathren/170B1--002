@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- 2026-11-30 Mon 13:16 -->
+<!-- 2026-11-30 Mon 13:23 -->
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>ASTR170 - Lab 3: Intelligence</title>
@@ -132,10 +132,10 @@
 <div id="content" class="content">
 <p><a href="lab3_intelligence.pdf">(Printable version)</a></p>
 <div id="outline-container-your-name-span-style-display-inline-block-width-30-border-bottom-0-4pt-solid-span-and-student-id-span-style-display-inline-block-width-30-border-bottom-0-4pt-solid-span" class="outline-2">
-<h2 id="your-name-span-style-display-inline-block-width-30-border-bottom-0-4pt-solid-span-and-student-id-span-style-display-inline-block-width-30-border-bottom-0-4pt-solid-span"><a href="#your-name-span-style-display-inline-block-width-30-border-bottom-0-4pt-solid-span-and-student-id-span-style-display-inline-block-width-30-border-bottom-0-4pt-solid-span">⚠️ Your name <span style="display:inline-block;width: 30%;border-bottom:0.4pt solid;"></span> and student ID<span style="display:inline-block;width: 30%;border-bottom:0.4pt solid;"></span></a></h2>
+<h2 id="your-name-span-style-display-inline-block-width-30-border-bottom-0-4pt-solid-span-and-student-id-span-style-display-inline-block-width-30-border-bottom-0-4pt-solid-span"><a href="#your-name-span-style-display-inline-block-width-30-border-bottom-0-4pt-solid-span-and-student-id-span-style-display-inline-block-width-30-border-bottom-0-4pt-solid-span">⚠️ Your name <span style="display:inline-block;width: 30%;border-bottom:0.4pt solid;"></span> and student ID <span style="display:inline-block;width: 30%;border-bottom:0.4pt solid;"></span></a></h2>
 <div class="outline-text-2" id="text-org-element-1">
 <p>
-<b>Collaborators</b> (if any): <span style="display:inline-block;width: 50%;border-bottom:0.4pt solid;"></span>
+<b>Collaborators</b> (if any): <span style="display:inline-block;width: 70%;border-bottom:0.4pt solid;"></span>
 </p>
 
 <p>
@@ -146,8 +146,9 @@ questions in the space provided. Each group member should participate
 equally in the lab.
 </p>
 
+
 <p>
-<b>N.B.:</b> Claude Opus 5.5 was used to develop portions of this lab,
+<b>Disclaimer:</b> Claude Opus 5.5 was used to develop portions of this lab,
 including the <a href="./lab3/Build a language model by hand.html">web app</a> we will use below.
 </p>
 </div>
@@ -162,16 +163,12 @@ hosting life, but the definitive detection of an alien biosphere has
 not yet occurred. Even if we were to discover an alien lifeform, there
 is no guarantee that it would be possible to <i>communicate</i>. This lab
 asks the question, <i>are we capable of identifying intelligent life if
-we encounter it?</i>
-</p>
-
-<p>
-We will use recent developments in artificial intelligence (AI) as a
-lens to explore this question.
+we encounter it?</i> We will use recent developments in artificial
+intelligence (AI) as a lens to explore this question.
 </p>
 </div>
-<div id="outline-container-initial-thought-questions" class="outline-3">
-<h3 id="initial-thought-questions"><a href="#initial-thought-questions">Initial Thought Questions</a></h3>
+<div id="outline-container-initial-questions" class="outline-3">
+<h3 id="initial-questions"><a href="#initial-questions">Initial Questions</a></h3>
 <div class="outline-text-3" id="text-org-element-3">
 <p>
 What does intelligence mean? How would you decide if a
@@ -180,15 +177,18 @@ groups and write down an initial definition.
 </p>
 
 <p>
-<span style="display:inline-block;width: 100%;border-bottom:0.4pt solid;"></span> <span style="display:inline-block;width: 100%;border-bottom:0.4pt solid;"></span>
-<span style="display:inline-block;width: 100%;border-bottom:0.4pt solid;"></span> <span style="display:inline-block;width: 100%;border-bottom:0.4pt solid;"></span>
+<span style="display:inline-block;width: 100%;border-bottom:0.4pt solid;"></span>
+<span style="display:inline-block;width: 100%;border-bottom:0.4pt solid;"></span>
+<span style="display:inline-block;width: 100%;border-bottom:0.4pt solid;"></span>
+<span style="display:inline-block;width: 100%;border-bottom:0.4pt solid;"></span>
 <span style="display:inline-block;width: 100%;border-bottom:0.4pt solid;"></span>
 </p>
 
 <p>
 Write down your initial thoughts or concerns (if any) about the
-concept of artificial intelligence. Have you used AI chatbots (e.g.
-ChatGPT, Claude), or are you interested in using them? Why or why not?
+concept of artificial intelligence. Have you used AI chatbots (e.g.,
+ChatGPT, Claude, Gemini), or are you interested in using them? Why or
+why not?
 </p>
 
 <p>
@@ -307,8 +307,8 @@ samples or on input provided by the user.
 <p>
 For each word found in the training text, it first records a tally of
 all other words that immediately follow that word (e.g., each time the
-word “orbits” appears in the Basic example, it is either followed by
-“the” or “a”).
+word “orbits” appears in the <code>Basic</code> training set example, it is either
+followed by "the" or "a").
 </p>
 
 <p>

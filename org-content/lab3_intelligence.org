@@ -10,9 +10,9 @@
 #+END_EXPORT
 
 
-* ⚠️ Your name {{{blank(0.3\textwidth, 30%)}}} and student ID{{{blank(0.3\textwidth, 30%)}}}
+* ⚠️ Your name {{{blank(0.3\textwidth, 30%)}}} and student ID {{{blank(0.3\textwidth, 30%)}}}
 
-*Collaborators* (if any): {{{blank(0.5\textwidth, 50%)}}}
+*Collaborators* (if any): {{{blank(0.7\textwidth, 70%)}}}
 
 This assignment will be due next Wednesday at the beginning of the
 lecture. This lab is to be completed in groups of 2-3 people, but you
@@ -20,7 +20,8 @@ should each turn in your own worksheet. You should answer all of the
 questions in the space provided. Each group member should participate
 equally in the lab.
 
-*N.B.:* Claude Opus 5.5 was used to develop portions of this lab,
+
+*Disclaimer:* Claude Opus 5.5 was used to develop portions of this lab,
 including the [[./lab3/Build a language model by hand.html][web app]] we will use below.
 
 * Lab 3: Intelligence
@@ -31,24 +32,25 @@ hosting life, but the definitive detection of an alien biosphere has
 not yet occurred. Even if we were to discover an alien lifeform, there
 is no guarantee that it would be possible to /communicate/. This lab
 asks the question, /are we capable of identifying intelligent life if
-we encounter it?/
+we encounter it?/ We will use recent developments in artificial
+intelligence (AI) as a lens to explore this question.
 
-We will use recent developments in artificial intelligence (AI) as a
-lens to explore this question.
-
-** Initial Thought Questions
+** Initial Questions
 
 What does intelligence mean? How would you decide if a
 newly-discovered alien lifeform is intelligent? Discuss in your small
 groups and write down an initial definition.
 
-{{{blank(\textwidth, 100%)}}} {{{blank(\textwidth, 100%)}}}
-{{{blank(\textwidth, 100%)}}} {{{blank(\textwidth, 100%)}}}
+{{{blank(\textwidth, 100%)}}}
+{{{blank(\textwidth, 100%)}}}
+{{{blank(\textwidth, 100%)}}}
+{{{blank(\textwidth, 100%)}}}
 {{{blank(\textwidth, 100%)}}}
 
 Write down your initial thoughts or concerns (if any) about the
-concept of artificial intelligence. Have you used AI chatbots (e.g.
-ChatGPT, Claude), or are you interested in using them? Why or why not?
+concept of artificial intelligence. Have you used AI chatbots (e.g.,
+ChatGPT, Claude, Gemini), or are you interested in using them? Why or
+why not?
 
 {{{blank(\textwidth, 100%)}}}
 {{{blank(\textwidth, 100%)}}}
@@ -102,7 +104,6 @@ Decide if the detection of the following signals/behaviors would imply an
   :end:
 
 
-
 * Building a mini predictive language model
 Artificial intelligence (AI) is a broad term that can encompass a
 variety of mathematical and statistical techniques, including machine
@@ -121,8 +122,8 @@ samples or on input provided by the user.
 
 For each word found in the training text, it first records a tally of
 all other words that immediately follow that word (e.g., each time the
-word “orbits” appears in the Basic example, it is either followed by
-“the” or “a”).
+word “orbits” appears in the =Basic= training set example, it is either
+followed by "the" or "a").
 
 The model then predicts what then next word in a new sentence should
 be by using the word orders it has recorded.
