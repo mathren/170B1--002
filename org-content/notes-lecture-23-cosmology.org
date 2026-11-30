@@ -459,6 +459,12 @@ In the Universe there is in some sense an ongoing competition between
 gravity, which pulls matter together and /decouples it from the Hubble
 flow/, and the expansion caused by the big bang.
 
+*N.B.:* The /Hubble flow/ of the expansion of the Universe exists at large
+scale, as time passes, you're not getting farther from your coffee
+cup, because both are gravitationally bound to Earth, and /locally/
+gravity by far dominates here, decoupling us from the general
+expansion of the Universe.
+
 Note how the parts of a galaxy do not grow farther apart in time
 because of the Universe's expansion, gravity keeps them together!
 
