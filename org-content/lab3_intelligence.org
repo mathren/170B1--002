@@ -9,7 +9,7 @@
 #+END_EXPORT
 
 
-* ⚠️ Your name {{{blank(0.3\textwidth, 100%)}}} and student ID{{{blank(0.3\textwidth, 100%)}}}
+* ⚠️ Your name {{{blank(0.3\textwidth, 30%)}}} and student ID{{{blank(0.3\textwidth, 30%)}}}
 
 *Collaborators* (if any): {{{blank(0.5\textwidth, 50%)}}}
 
