@@ -19,15 +19,14 @@ exactly a lab where we control the physics. So cosmology is an
 observational science, but the sample size is limited to one single
 Universe!
 
-Things are not grim though, as the physical conditions that the
-Universe passed through /as a whole/ at some point in life are similar
-to conditions we can now find /locally/ in some places inside the
-Universe (for example the temperature of the inside of a star, or the
-interactions between particles at the energies of a particle
-accelerator such as [[https://en.wikipedia.org/wiki/Large_Hadron_Collider][LHC]]). We can leverage knowledge obtain in labs to
-understand the physics.
+However, (1) the physical conditions that the Universe passed through
+/as a whole/ at some point in its life are similar to conditions we can
+now find /locally/ in some places inside the Universe (for example the
+temperature of the inside of a star, or the interactions between
+particles at the energies of a particle accelerator such as [[https://en.wikipedia.org/wiki/Large_Hadron_Collider][LHC]]). We
+can leverage knowledge obtain in labs to understand the physics.
 
-Moreover, we have many independent ways to look at the one single
+Moreover, (2) we have many independent ways to look at the one single
 sample! Cosmology rests on galaxy observations earlier and earlier in
 the Universe, how they are distributed across space time (e.g., [[file:notes-lecture-20-MW.org::*Measuring the mass of a galaxy: dark
  matter][Baryonic Acoustic Oscillations]]), and observations of the thermal
