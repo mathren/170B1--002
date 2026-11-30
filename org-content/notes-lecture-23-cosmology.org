@@ -351,7 +351,11 @@ Note however that we already know that most of the /mass/ in /matter/ of
 the Universe (where matter means "stuff that feels gravity") is dark
 matter, for which non-gravitational interactions may intervene at
 small scales (we don't know how small). And there is also dark energy,
-for which even less is known.
+for which even less is known. It may not be sensible to obtain a /grand
+unification theory/ of all the known forces acting on baryonic
+("normal") matter and demand it to explain the observations, when
+these already suggest that baryonic mass is only a small fraction of
+the Universe.
 
 Nevertheless, our physical understanding is sufficient to understand
 things pretty early on, and explain a lot of observed facts.
