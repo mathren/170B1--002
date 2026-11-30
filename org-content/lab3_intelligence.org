@@ -150,8 +150,10 @@ model, but they are still prone to “hallucinate” misinformation.
 
 # Use UA genAI website to ask about the moons of Saturn
 
-*
-
+* Testing your definition of intelligence
+:PROPERTIES:
+:NOLATEX:  t
+:END:
 
 
 

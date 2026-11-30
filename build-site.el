@@ -189,6 +189,17 @@ All other random IDs (figures, latex blocks, etc.) get a counter-based ID."
 
 (add-to-list 'org-export-filter-final-output-functions #'mr/fix-remaining-ids)
 
+
+(defun mr/org-remove-nolatex (backend)
+  (when (org-export-derived-backend-p backend 'latex)
+    (org-map-entries
+     (lambda ()
+       (delete-region (point) (org-end-of-subtree t t))
+       (setq org-map-continue-from (point)))
+     "NOLATEX=\"t\"")))
+
+(add-hook 'org-export-before-parsing-functions #'mr/org-remove-nolatex)
+
 ;; ---------------------------------------------------------------------------
 
 (add-hook 'org-export-before-processing-hook 'mr/export-odot-html)
