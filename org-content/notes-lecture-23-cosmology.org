@@ -54,7 +54,27 @@ and so on.
 
 ** Backward extrapolation of Hubble law: an /evolving/ Universe?
 
-*Top Hat*: Hubble law & Cosmological principle
+In the 1920s, progressively, evidence for a $v\propto D$ relation between
+the velocity $v$ and distance $D$ of galaxies grew, culminating in the
+1929 paper by Hubble: this shows that /at least at present day/ galaxies
+are moving away from each other, the Universe expands.
+
+#+CAPTION: Plot of the recession velocity correlation to galaxy distances by Hubble.
+#+ATTR_HTML: :width 75%
+[[./images/hubble_law.png]]
+
+This immediately opens the question of the /evolution/ of the Universe,
+effectively making /cosmology/ an observational science for the first
+time. Has it always been expanding? How did it look in the past? How
+will it look in the future?
+
+*N.B.:* Until the mid-60s, these questions were still not always
+accepted as valid scientific questions. Einstein modified his equation
+to force static solutions, Hoyle made fun of the idea of an evolving
+Universe until the end of his life, etc. New scientific evidence
+requires revising scientific models and what is a legitimate question
+even, but this is done at community level rather than at the level of
+individual scientists.
 
 ** Cosmic microwave background
 
