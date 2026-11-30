@@ -198,7 +198,7 @@ All other random IDs (figures, latex blocks, etc.) get a counter-based ID."
        (setq org-map-continue-from (point)))
      "NOLATEX=\"t\"")))
 
-(add-hook 'org-export-before-parsing-functions #'mr/org-remove-nolatex)
+(add-hook 'org-export-before-processing-hook #'mr/org-remove-nolatex)
 
 ;; ---------------------------------------------------------------------------
 

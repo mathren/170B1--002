@@ -4,7 +4,7 @@
 #+email: mrenzo@arizona.edu
 #+PREVIOUS_PAGE: notes-lecture-03-history_and_philosophy_of_science.org
 #+NEXT_PAGE: notes-lecture-05-gravity-motion.org
-#+MACRO: blank @@latex:\noindent\rule{$1}{0.4pt}@@@@html:<span style="display:inline-block;width:$1;border-bottom:0.4pt solid;"></span>@@
+#+MACRO: blank (eval (format "@@latex:\\noindent\\rule{%s}{0.4pt}@@@@html:<span style=\"display:inline-block;width:%s;border-bottom:0.4pt solid;\"></span>@@" $1 (or (org-string-nw-p $2) $1)))
 
 #+BEGIN_EXPORT html
 <p><a href="notes-lecture-04-lab1_astrology_and_pseudosciences.pdf">(Printable version)</a></p>
