@@ -16,7 +16,7 @@
 *Collaborators* (if any): {{{blank(0.7\textwidth, 70%)}}}
 
 *Disclaimer:* Claude Opus 5.5 was used to develop portions of this lab,
-including the [[./lab3/Build a language model by hand.html][web app]] we will use below.
+including the [[./lab3/Build a language model by hand.html][web app]].
 
 This assignment will be due next Wednesday at the beginning of the
 lecture. This lab is to be completed in groups of 2-3 people, but you
@@ -116,9 +116,11 @@ a user.
 
 We will demonstrate how commercial LLMs work by interacting with a
 mini language model built specifically for this lab. The next few
-questions will use the [[./lab3/Build a language model by hand.html][web app]]. This app contains a very simple mini
-language model that can be “trained” on one of several provided text
-samples or on input provided by the user.
+questions will use the [[./lab3/Build a language model by hand.html][web app]]
+(=https://lavinia.as.arizona.edu/~mrenzo/courses/170B1--02/lab3_intelligence.html=).
+This app contains a very simple mini language model that can be
+“trained” on one of several provided text samples or on input provided
+by the user.
 
 For each word found in the training text, it first records a tally of
 all other words that immediately follow that word (e.g., each time the
