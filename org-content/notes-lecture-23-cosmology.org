@@ -443,7 +443,7 @@ inhomogeneities of matter), and atomic matter with no other light
 sources existing yet: the cosmic dark ages!
 
 This end with the "epoch of reionization" by redshift $z\sim6$ because of
-the formation of galaxies (Quantum fluctuations caused overdensities
+the formation of galaxies (Quantum fluctuations caused over-densities
 of DM which collapse gravitationally in halos, and gravitationally
 pull baryonic mass creating galaxies and stars and SMBH in them) and
 the radiative feedback the provide through SMBH and stars: the epoch
