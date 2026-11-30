@@ -178,7 +178,7 @@ This is related to the eternal question of where is the center and are
 we it that obsesses humans: the big bang corresponds to the emergence
 of /spacetime/ itself (the [[file:notes-lecture-22-AGN.org::*The core idea of general relativity][general relativistic]] "object" that is bent by
 masses), and where/when means a particular "point" or set of
-coordinates in this "object" that acts as theater. There is no /where/
+coordinates in this "object". There is no /where/
 into which one can place the big bang: /all/ of space-time emerges at
 once in a single event, with a total dimension that is small (smaller
 than the Planck scale, see below), and started /expanding/. The
