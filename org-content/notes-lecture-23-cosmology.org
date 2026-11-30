@@ -125,8 +125,10 @@ individually).
 [[./images/olbers.jpg]]
 
 #+begin_latex
+\begin{equation}
 \frac{d B_{\rm tot}}{d\Omega} = \Sum_{i} B_{i} = N_{\star} \times B = \frac{\sigma_{\star}}{\Omega r^{2}} \times {\Omega r^{2}} B
 = \sigma_{\star} B \ \ ,
+\end{equation}
 #+end_latex
 where $\sigma_{\star}$ is the surface number density of stars, $B$ is the
 brightness of an individual star, $N_{\star}$ is the total number of stars in
