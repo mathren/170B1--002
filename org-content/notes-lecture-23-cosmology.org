@@ -193,17 +193,16 @@ that problem (and it is challenging to develop them without being able
 to experiment at that scale!).
 
 ** The shape of the Universe
-The [[file:notes-lecture-21-galaxies.org::*Cosmological principle][Cosmological principle]] (assumed based on overwhelming evidence
-from the CMB smoothness, to observations of galaxy distributions)
-suggests the Universe at large scale is the same in every direction,
-it is in a sense /flat and featureless/.
+The [[file:notes-lecture-21-galaxies.org::*Cosmological principle][Cosmological principle]] suggests the Universe at large scale is the
+same in every direction, it is in a sense /flat and featureless/.
 
-Using GR to describe how all the matter and energy within the Universe
-shapes the Universe itself, we have seen that the matter content
-determines the shape of space-time, which in turn determines how "free
-falling" masses move. The homogeneity imposed by the cosmological
-principle greatly simplifies the mathematical description of the
-shape, and basically three are possible:
+Using general relativity (GR) to describe how all the matter and
+energy within the Universe shapes the Universe itself, we have seen
+that the matter content determines the shape of space-time, which in
+turn determines how "free falling" masses move. The homogeneity
+imposed by the cosmological principle greatly simplifies the
+mathematical description of the shape, and basically three are
+possible:
 
 #+CAPTION: The cosmological principle constrains strongly the possible shapes of the Universe at large,
 [[file:images/universe_geometry.png]]
