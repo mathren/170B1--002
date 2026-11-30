@@ -366,7 +366,7 @@ Let's walk through a timeline of the Universe early evolution.
 #+CAPTION: Timeline post-big bang.
 [[file:images/bigbang-timeline.png]]
 
-*** Planck era
+*** Planck era $t\lesssim 10^{-43}$ sec
 For times shorter than 10^{-43} s after the big bang, we don't have the
 tools to describe the physics we expect at such high density and
 temperatures (or energy densities). In this state we expect an
