@@ -124,6 +124,13 @@ individually).
 #+ATTR_HTML: :width 50%
 [[./images/olbers.jpg]]
 
+#+begin_latex
+\frac{d B_{\rm tot}}{d\Omega} = \Sum_{i} B_{i} = N_{\star} \times B = \frac{\sigma_{\star}}{\Omega r^{2}} \times {\Omega r^{2}} B
+= \sigma_{\star} B \ \ ,
+#+end_latex
+where $\sigma_{\star}$ is the surface number density of stars, $B$ is the
+brightness of an individual star, $N_{\star}$ is the total number of stars in
+a patch of solid angle $d\Omega$ at a distance $r$.
 
 Of course, not all stars have the same $L$, and we have discussed [[file:notes-lecture-20-MW.org::*Timeline][the
 distribution of stars in the night sky]] in the context of the study of
