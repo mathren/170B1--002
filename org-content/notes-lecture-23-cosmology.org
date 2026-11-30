@@ -126,7 +126,7 @@ individually).
 
 #+begin_latex
 \begin{equation}
-\frac{d B_{\rm tot}}{d\Omega} = \Sum_{i} B_{i} = N_{\star} \times B = \frac{\sigma_{\star}}{\Omega r^{2}} \times {\Omega r^{2}} B
+\frac{d B_{\rm tot}}{d\Omega} = \sum_{i}B_{i} = N_{\star} \times B = \frac{\sigma_{\star}}{\Omega r^{2}} \times {\Omega r^{2}} B
 = \sigma_{\star} B \ \ ,
 \end{equation}
 #+end_latex
