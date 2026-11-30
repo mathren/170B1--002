@@ -98,6 +98,10 @@ prediction of the CMB)
 
 ** Olbers paradox: Why is the night sky dark?
 
+#+CAPTION: Why is most of the sky dark at night?
+#+ATTR_HTML: :width 50%
+[[./images/night_rotation.jpg]]
+
 ([[https://www.youtube.com/watch?v=NskSu8HFsuk][University of surrey video]])
 
 Olbers was an amateur astronomer that in \sim 1825 asked the
