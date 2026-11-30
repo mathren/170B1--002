@@ -3,7 +3,7 @@
 #+date: \nodate{}
 #+PREVIOUS_PAGE:  notes-lecture-08-light-matter.org
 #+NEXT_PAGE: notes-lecture-10-telescopes.org
-#+MACRO: blank @@latex:\noindent\rule{$1}{0.4pt}@@
+#+MACRO: blank @@latex:\noindent\rule{$1}{0.4pt}@@@@html:<span style="display:inline-block;width:$1;border-bottom:0.4pt solid;"></span>@@
 
 #+BEGIN_EXPORT html
 <p><a href="notes-lecture-09-lab2-spectroscopy.pdf">(Printable version)</a></p>

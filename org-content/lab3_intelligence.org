@@ -5,9 +5,6 @@
 #+NEXT_PAGE: notes-lecture-25-exobiology.org
 #+MACRO: blank @@latex:\noindent\rule{$1}{0.4pt}@@@@html:<span style="display:inline-block;width:$1;border-bottom:0.4pt solid;"></span>@@
 
-
-# #+MACRO: blank @@latex:\noindent\rule{$1}{0.4pt}@@
-
 #+BEGIN_EXPORT html
 <p><a href="lab3_intelligence.pdf">(Printable version)</a></p>
 #+END_EXPORT
