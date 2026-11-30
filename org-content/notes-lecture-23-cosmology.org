@@ -126,8 +126,8 @@ individually).
 
 #+begin_latex
 \begin{equation}
-\frac{d B_{\rm tot}}{d\Omega} = \sum_{i}B_{i} = N_{\star} \times B = \frac{\sigma_{\star}}{\Omega r^{2}} \times {\Omega r^{2}} B
-= \sigma_{\star} B \ \ ,
+\frac{d B_{\rm tot}}{d\Omega} = \sum_{i}B_{i} = N_{\star} \times B = \sigma_{\star} \times {\Omega r^{2}} B
+= \sigma_{\star} \frac{\Omega}{4\pi} L \ \ ,
 \end{equation}
 #+end_latex
 where $\sigma_{\star}$ is the surface number density of stars, $B$ is the
