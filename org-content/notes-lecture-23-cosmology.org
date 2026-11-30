@@ -167,7 +167,8 @@ than the age of the Universe?" we will return on this below.
 Named such by [[https://en.wikipedia.org/wiki/Fred_Hoyle][Fred Hoyle]] in 1949 as a derogatory name for a theory he
 found implausible. It is the idea that the Universe and all its matter
 and energy content emerged as a singular /event/ in which spacetime
-appeared and started expanding.
+appeared and started expanding, and its very early evolution causes
+the formation of particles of matter.
 
 This is the logical conclusion working backward from the evidence for
 the expanding universe!
