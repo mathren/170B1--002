@@ -131,7 +131,7 @@ individually).
 \end{equation}
 #+end_latex
 where $\sigma_{\star}$ is the surface number density of stars, $B$ is the
-brightness of an individual star, $N_{\star} =\sigma_{}_{\star} \times \mathrm{Area} = \sigma_{\star} \Omega r^{2}$
+brightness of an individual star, $N_{\star} =\sigma_{\star}_{}  \times \mathrm{Area} = \sigma_{\star} \Omega r^{2}$
 the total number of stars in a patch of solid angle $d\Omega$ at a distance
 $r$.
 
