@@ -253,9 +253,9 @@ shopping decreases, the /scale/ of the Universe changes with no
 information exchange.
 
 In summary, inflation helps explaining:
-- large scale Uniformity of the Universe
-- flat shape of the Universe
-- origin of fluctuation densities (see below) becoming DM halos
+1. large scale Uniformity of the Universe
+2. flat shape of the Universe
+3. origin of fluctuation densities (see below) becoming DM halos
   hosting galaxies and galaxy clusters
 
 ** A game with changing rules
@@ -394,10 +394,11 @@ massive stars in "pair instability SNe").
 Inflation then stretches the universe "freezing" in space the local
 fluctuations (pairs are now to far to annihilate and this breaks the
 initial equilibrium). This stretching of the quantum fluctuations by
-inflation creates also the seeds for structure formation: the
-small-scale inhomogeneities caused by the quantum fluctuations now
-persist and gravity helps the most massive grow in time into DM halos
-and the structures we observe.
+inflation creates also the seeds for structure formation (point 3 [[*Inflation
+ Paradigm][above]]):
+the small-scale inhomogeneities caused by the quantum
+fluctuations now persist and gravity helps the most massive grow in
+time into DM halos and the structures we observe.
 
 Inflation also makes sure that matter (in the form of particles frozen
 into existence) is spread everywhere roughly evenly.
