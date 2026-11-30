@@ -9,20 +9,20 @@
 <p><a href="lab3_intelligence.pdf">(Printable version)</a></p>
 #+END_EXPORT
 
+⚠️ *Your name* {{{blank(0.4\textwidth, 40%)}}}
 
-* ⚠️ Your name {{{blank(0.4\textwidth, 40%)}}} and student ID {{{blank(0.2\textwidth, 20%)}}}
+⚠️ *Your student ID* {{{blank(0.4\textwidth, 40%)}}}
 
 *Collaborators* (if any): {{{blank(0.7\textwidth, 70%)}}}
+
+*Disclaimer:* Claude Opus 5.5 was used to develop portions of this lab,
+including the [[./lab3/Build a language model by hand.html][web app]] we will use below.
 
 This assignment will be due next Wednesday at the beginning of the
 lecture. This lab is to be completed in groups of 2-3 people, but you
 should each turn in your own worksheet. You should answer all of the
 questions in the space provided. Each group member should participate
 equally in the lab.
-
-
-*Disclaimer:* Claude Opus 5.5 was used to develop portions of this lab,
-including the [[./lab3/Build a language model by hand.html][web app]] we will use below.
 
 * Lab 3: Intelligence
 
