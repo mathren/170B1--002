@@ -60,7 +60,45 @@ ChatGPT, Claude), or are you interested in using them? Why or why not?
 :NOLATEX:  t
 :END:
 
-- top hat
+Decide if the detection of the following signals/behaviors would imply an
+"intelligent" source:
+
+- /A radio source pulses every 1.337 seconds, with precision better than
+  most human-made clocks./
+  :Hint:
+  #+CAPTION: LGM-1 for "Little Green Men" was the first signal from a pulsar detected by Jocelyn Bell!
+  #+ATTR_HTML: 50%
+  [[./images/CP1919.png]]
+  :end:
+- /A signal contains a 1,679-bit message, a number chosen because it
+  factors only as 23 × 73, so the bits form a picture./
+  :Hint:
+  #+CAPTION: This is the "Arecibo Message", send by humans in 1974 using the Arecibo radio telescope (colors added for clarity).
+  #+ATTR_HTML: 50%
+  [[./images/arecibo_message.svg]]
+  :end:
+- /An organism with no brain finds the shortest path through a maze to
+  food, and recreates a network resembling the Tokyo rail system./
+  :Hint:
+  #+CAPTION: This is the slime mold /Physarum/.
+  #+ATTR_HTML: 50%
+  [[./images/physarium.jpg]]
+  :end:
+- /A creature with most of its neurons in its arms opens jars, escapes
+  tanks, and recognizes individual humans./
+  :Hint:
+  #+CAPTION: This is an octopus!
+  #+ATTR_HTML: 50%
+  [[./images/octopus.jpg]]
+  :end:
+- /A system writes fluent paragraphs about black holes, passes
+  standardized exams, and sometimes confidently invents facts/
+  :Hint:
+  #+CAPTION: Present-day LLMs are generally capable of this!
+  #+ATTR_HTML: 50%
+  [[./images/llm.webp]]
+  :end:
+
 
 
 * Building a mini predictive language model
