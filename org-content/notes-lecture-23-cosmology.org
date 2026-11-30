@@ -6,8 +6,6 @@
 
 *Reading:* Chapter 22, 23
 
-* TODO Assign homework!
-
 * Cosmology and the scientific method
 Typically, empirically-grounded sciences rely on collective evidence with:
 1. Lab experiments: controlled, repeatable setup.

@@ -59,6 +59,8 @@ ChatGPT, Claude), or are you interested in using them? Why or why not?
 :PROPERTIES:
 :NOLATEX:  t
 :END:
+# uncomment lines above for the hand out
+
 
 Decide if the detection of the following signals/behaviors would imply an
 "intelligent" source:
