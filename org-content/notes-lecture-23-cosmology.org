@@ -143,9 +143,10 @@ but all these effects don't change fundamentally the question.
 
 *** Solution: finite age of the Universe
 The real solution is that /the Universe has a finite age and light
-travels at a finite speed/: the forest of Olbers arrow is not
-"infinite" and the light of stars farther than $c\times t_{\rm Universe}$ has
-not yet had time to reach us.
+travels at a finite speed/: the forest of Olbers' arrow is not
+"infinite". The light of stars farther than $c\times t_{\rm Universe}$, where
+the latter factor is the age of the Universe, has not yet had time to
+reach us.
 
 *N.B.:* The darkness of the sky at night is effectively empirical
 evidence for the Universe having a finite age!
