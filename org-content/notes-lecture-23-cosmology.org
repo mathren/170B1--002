@@ -7,16 +7,17 @@
 *Reading:* Chapter 22, 23
 
 * Cosmology and the scientific method
-Typically, empirically-grounded sciences rely on collective evidence with:
+Typically, empirically-grounded sciences rely on collected evidence from:
 1. Lab experiments: controlled, repeatable setup.
-2. Observations: possibly repeatable, uncontrolled (you take what you
+2. Observations: possibly repeatable, but uncontrolled (you take what you
    get). It is common to compensate for lack of control with large
    sample sizes, where a lot of "noise in the signal" averages to zero
    leaving cleaner information. Astrophysics often relies on
    astronomical numbers of objects!
 What about Cosmology, the study of the Universe as a whole? It's not
-exactly a lab we control. Is it observational, but the sample size is
-1 Universe!
+exactly a lab where we control the physics. So cosmology is an
+observational science, but the sample size is limited to one single
+Universe!
 
 Things are not grim though, as the physical conditions that the
 Universe passed through /as a whole/ at some point in life are similar
