@@ -188,7 +188,7 @@ The larger the training set, the longer it takes to train the model.
 Try generating sentences, for each training set, count the number of
 sentences $N_{g}$ you need to generate before obtaining a grammatically
 /incorrect/ sentence and the number $N_{f}$ before getting a factually
-incorrect sentence. Give each training set a short label (e.g., "page
+/incorrect/ sentence. Give each training set a short label (e.g., "page
 13 book", "lecture notes on =X="):
 
 - Training set {{{blank(5cm)}}}, Temperature = {{{blank(10pt)}}}, $N_{g}$ =
