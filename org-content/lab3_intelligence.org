@@ -137,9 +137,10 @@ We will demonstrate how commercial LLMs work by interacting with a
 mini language model built specifically for this lab. The next few
 questions will use the [[./lab3/Build a language model by hand.html][web app]]
 (https://lavinia.as.arizona.edu/~mrenzo/courses/170B1--02/lab3_intelligence.html).
-This app contains a very simple mini language model that can be
-"trained" on one of several provided text samples or on input provided
-by the user.
+In case of issues, you can download the =html= file from D2L and open it
+/locally/ with your browser. This app contains a very simple mini
+language model that can be "trained" on one of several provided text
+samples or on input provided by the user.
 
 For each word found in the training text, it first records a tally of
 all other words that immediately follow that word (e.g., each time the
