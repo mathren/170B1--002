@@ -33,7 +33,12 @@ not yet occurred. Even if we were to discover an alien lifeform, there
 is no guarantee that it would be possible to /communicate/. This lab
 asks the question, /are we capable of identifying intelligent life if
 we encounter it?/ We will use recent developments in artificial
-intelligence (AI) as a lens to explore this question.
+intelligence (AI) as a lens to explore this question. This is an area
+of very fast-paced ongoing development, so we will use this in-class
+activity to reflect together without the pretense of getting to final
+answers (much like most scientific activity advances knowledge without
+"closing definitively" issues).
+
 
 ** Initial Questions
 
