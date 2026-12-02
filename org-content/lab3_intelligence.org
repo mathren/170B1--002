@@ -24,8 +24,6 @@ the beginning of the lecture. This lab is to be completed in groups of
 answer all of the questions in the space provided. Each group member
 should participate equally in the lab.
 
-* Lab 3: Intelligence
-
 *Purpose*: One of humanity’s oldest questions is, [[https://science.nasa.gov/exoplanets/search-for-life/]["Are we alone?"]]
 Astronomers have identified many exoplanets potentially capable of
 hosting life, but the definitive detection of an alien biosphere has
@@ -62,46 +60,46 @@ why not?
 {{{blank(\textwidth, 100%)}}}
 {{{blank(\textwidth, 100%)}}}
 
-** Definition of intelligence
+# ** Definition of intelligence
 
-Decide if the detection of the following signals/behaviors would imply an
-"intelligent" source:
+# Decide if the detection of the following signals/behaviors would imply an
+# "intelligent" source:
 
-- /A radio source pulses every 1.337 seconds, with precision better than
-  most human-made clocks./
-  :Hint:
-  #+CAPTION: LGM-1 for "Little Green Men" was the first signal from a pulsar detected by Jocelyn Bell!
-  #+ATTR_HTML: 50%
-  [[./images/CP1919.png]]
-  :end:
-- /A signal contains a 1,679-bit message, a number chosen because it
-  factors only as 23 × 73, so the bits form a picture./
-  :Hint:
-  #+CAPTION: This is the "Arecibo Message", send by humans in 1974 using the Arecibo radio telescope (colors added for clarity).
-  #+ATTR_HTML: 50%
-  [[./images/arecibo_message.svg]]
-  :end:
-- /An organism with no brain finds the shortest path through a maze to
-  food, and recreates a network resembling the Tokyo rail system./
-  :Hint:
-  #+CAPTION: This is the slime mold /Physarum/.
-  #+ATTR_HTML: 50%
-  [[./images/physarium.jpg]]
-  :end:
-- /A creature with most of its neurons in its arms opens jars, escapes
-  tanks, and recognizes individual humans./
-  :Hint:
-  #+CAPTION: This is an octopus!
-  #+ATTR_HTML: 50%
-  [[./images/octopus.jpg]]
-  :end:
-- /A system writes fluent paragraphs about black holes, passes
-  standardized exams, and sometimes confidently invents facts/
-  :Hint:
-  #+CAPTION: Present-day LLMs are generally capable of this!
-  #+ATTR_HTML: 50%
-  [[./images/llm.webp]]
-  :end:
+# - /A radio source pulses every 1.337 seconds, with precision better than
+#   most human-made clocks./
+#   :Hint:
+#   #+CAPTION: LGM-1 for "Little Green Men" was the first signal from a pulsar detected by Jocelyn Bell!
+#   #+ATTR_HTML: 50%
+#   [[./images/CP1919.png]]
+#   :end:
+# - /A signal contains a 1,679-bit message, a number chosen because it
+#   factors only as 23 × 73, so the bits form a picture./
+#   :Hint:
+#   #+CAPTION: This is the "Arecibo Message", send by humans in 1974 using the Arecibo radio telescope (colors added for clarity).
+#   #+ATTR_HTML: 50%
+#   [[./images/arecibo_message.svg]]
+#   :end:
+# - /An organism with no brain finds the shortest path through a maze to
+#   food, and recreates a network resembling the Tokyo rail system./
+#   :Hint:
+#   #+CAPTION: This is the slime mold /Physarum/.
+#   #+ATTR_HTML: 50%
+#   [[./images/physarium.jpg]]
+#   :end:
+# - /A creature with most of its neurons in its arms opens jars, escapes
+#   tanks, and recognizes individual humans./
+#   :Hint:
+#   #+CAPTION: This is an octopus!
+#   #+ATTR_HTML: 50%
+#   [[./images/octopus.jpg]]
+#   :end:
+# - /A system writes fluent paragraphs about black holes, passes
+#   standardized exams, and sometimes confidently invents facts/
+#   :Hint:
+#   #+CAPTION: Present-day LLMs are generally capable of this!
+#   #+ATTR_HTML: 50%
+#   [[./images/llm.webp]]
+#   :end:
 
 * Artificial intelligence
 
@@ -113,23 +111,6 @@ are designed to search for patterns in vast amounts of human-generated
 text (e.g. all of the publicly accessible internet). They then use the
 patterns they have identified to produce answers to questions posed by
 a user.
-
-** Intermezzo: state-of-the-art LLMs
-
-You have access to many commercially available LLMs through
-[[https://genai.arizona.edu/][genai.arizona.edu]]. We will illustrate a potential limitation by asking
-a question with a /rapidly evolving/ answer as new discoveries are made:
-"How many moons does Saturn have"?
-
-#+HTML: <iframe src="https://eyes.nasa.gov/apps/solar-system/#/saturn/moons?rate=15552000&time=2026-12-08T10:19:26.650+00:00&embed=true" width="100%" height="600" style="border:0" allowfullscreen></iframe>
-
-Because models underlying the chatbots are trained on all of the
-internet with a cutoff date, this kind of questions is tricky if the
-information changes rapidly. However, modern chatbots can also spawn
-"agents" which can search the web, mitigating this issue (as you can
-easily see for yourself, for example [[https://duck.ai/][duckduckgo]] has an interface
-allowing to try and compare several models without having to open an
-account).
 
 ** Building a mini predictive language model
 
@@ -207,13 +188,29 @@ Notice that most of them can produce grammatically correct sentences,
 but the model has no independent way of verifying if the new sentences
 it creates are factually correct.
 
-The above exercise illustrates a key limitation of LLMs: they are
+The above exercises illustrate a key limitation of LLMs: they are
 entirely /dependent on the quality of the input training data/. Current
 state-of-the-art LLMs use much more sophisticated prediction
 algorithms than the simple “next word” technique employed by our mini
 model, but they are still prone to “hallucinate” misinformation.
 
-# Use UA genAI website to ask about the moons of Saturn
+# ** "State-of-the-art" LLMs
+
+# You have access to many commercially available LLMs through
+# [[https://genai.arizona.edu/][genai.arizona.edu]]. We will illustrate a potential limitation by asking
+# a question with a /rapidly evolving/ answer as new discoveries are made:
+# "How many moons does Saturn have"?
+
+# #+HTML: <iframe src="https://eyes.nasa.gov/apps/solar-system/#/saturn/moons?rate=15552000&time=2026-12-08T10:19:26.650+00:00&embed=true" width="100%" height="600" style="border:0" allowfullscreen></iframe>
+
+# Because models underlying the chatbots are trained on all of the
+# internet with a cutoff date, this kind of questions is tricky if the
+# information changes rapidly. However, modern chatbots can also spawn
+# "agents" which can search the web, mitigating this issue (as you can
+# easily see for yourself, for example [[https://duck.ai/][duckduckgo]] has an interface
+# allowing to try and compare several models without having to open an
+# account).
+
 
 * Additional Summary Questions
 
