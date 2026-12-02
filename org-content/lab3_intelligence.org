@@ -108,7 +108,8 @@ Decide if the detection of the following signals/behaviors would imply an
   [[./images/llm.webp]]
   :end:
 
-* Building a mini predictive language model
+* Artificial intelligence
+
 Artificial intelligence (AI) is a broad term that can encompass a
 variety of mathematical and statistical techniques, including machine
 learning (ML) algorithms and large language models (“LLMs”) like
@@ -117,6 +118,23 @@ are designed to search for patterns in vast amounts of human-generated
 text (e.g. all of the publicly accessible internet). They then use the
 patterns they have identified to produce answers to questions posed by
 a user.
+
+** Intermezzo: state-of-the-art LLMs
+:PROPERTIES:
+:NOLATEX:  t
+:END:
+
+You have access to many commercially available LLMs through
+[[https://genai.arizona.edu/][genai.arizona.edu]]. We will illustrate a potential limitation by asking
+a question with a /rapidly evolving/ answer as new discoveries are made:
+"How many moons does Saturn have"?
+
+#+CAPTION: Moons of Saturn are in the hundreds!
+#+ATTR_HTML: :width 50%
+[[./images/moons_saturn.jpg]]
+
+
+** Building a mini predictive language model
 
 We will demonstrate how commercial LLMs work by interacting with a
 mini language model built specifically for this lab. The next few
@@ -133,8 +151,7 @@ followed by "the" or "a").
 
 The model then predicts what then next word in a new sentence should
 be by using the word orders it has recorded.
-
-** Basic text
+*** Basic text
 Based on the provided text, if I start a sentence with "The ..."
 what possible words does the model predict should go in the blank?
 What is the probability of choosing each word?
@@ -165,7 +182,7 @@ is set to 0.0?
 
 {{{blank(\textwidth, 100%)}}}
 
-** Changing the training set
+*** Changing the training set
 Now experiment with the other training text samples. You can try to
 copy-paste from the notes (accessible from [[./schedule.org][the schedule]]),the pdf of
 the book or use some of the minimal training sets provided. Each
