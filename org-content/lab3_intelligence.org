@@ -18,15 +18,15 @@
 *Disclaimer:* Claude Opus 5.5 was used to develop portions of this lab,
 including the [[./lab3/Build a language model by hand.html][web app]].
 
-This assignment will be due next Wednesday at the beginning of the
-lecture. This lab is to be completed in groups of 2-3 people, but you
-should each turn in your own worksheet. You should answer all of the
-questions in the space provided. Each group member should participate
-equally in the lab.
+This assignment will be due next Wednesday at
+the beginning of the lecture. This lab is to be completed in groups of
+2-3 people, but you should each turn in your own worksheet. You should
+answer all of the questions in the space provided. Each group member
+should participate equally in the lab.
 
 * Lab 3: Intelligence
 
-*Purpose*: One of humanity’s oldest questions is, “Are we alone?”
+*Purpose*: One of humanity’s oldest questions is, [[https://science.nasa.gov/exoplanets/search-for-life/]["Are we alone?"]]
 Astronomers have identified many exoplanets potentially capable of
 hosting life, but the definitive detection of an alien biosphere has
 not yet occurred. Even if we were to discover an alien lifeform, there
@@ -102,7 +102,6 @@ Decide if the detection of the following signals/behaviors would imply an
   #+ATTR_HTML: 50%
   [[./images/llm.webp]]
   :end:
-
 
 * Building a mini predictive language model
 Artificial intelligence (AI) is a broad term that can encompass a
