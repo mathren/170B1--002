@@ -121,7 +121,7 @@ You have access to many commercially available LLMs through
 a question with a /rapidly evolving/ answer as new discoveries are made:
 "How many moons does Saturn have"?
 
-#+HTML: https://eyes.nasa.gov/apps/solar-system/#/saturn/moons?rate=15552000&time=2026-12-08T10:19:26.650+00:00&embed=true
+#+HTML: <iframe src="https://eyes.nasa.gov/apps/solar-system/#/saturn/moons?rate=15552000&time=2026-12-08T10:19:26.650+00:00&embed=true" width="100%" height="600" style="border:0" allowfullscreen></iframe>
 
 Because models underlying the chatbots are trained on all of the
 internet with a cutoff date, this kind of questions is tricky if the
