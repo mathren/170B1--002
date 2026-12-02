@@ -144,10 +144,8 @@ by the user.
 For each word found in the training text, it first records a tally of
 all other words that immediately follow that word (e.g., each time the
 word "orbits" appears in the =Basic= training set example, it is either
-followed by "the" or "a").
-
-The model then predicts what then next word in a new sentence should
-be by using the word orders it has recorded.
+followed by "the" or "a"). The model then predicts what then next word
+in a new sentence should be by using the word orders it has recorded.
 *** Basic text
 Based on the provided text, if I start a sentence with "The ..."
 what possible words does the model predict should go in the blank?
@@ -165,10 +163,11 @@ write them below. (Keep the “Temperature” set at the default value of
 {{{blank(\textwidth, 100%)}}}
 {{{blank(\textwidth, 100%)}}}
 
-How many of these responses are grammatically
+- How many of these responses are grammatically
 correct complete sentences? {{{blank(50pt, 50pt)}}}
-Of those, how many are factually
+- Of those, how many are factually
 correct? {{{blank(50pt)}}}
+
 
 The "temperature" slider changes how likely the model is to choose
 more uncommon combinations. By default (temperature = 1), if prompted
