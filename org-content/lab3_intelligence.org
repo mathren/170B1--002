@@ -9,6 +9,8 @@
 <p><a href="lab3_intelligence.pdf">(Printable version)</a></p>
 #+END_EXPORT
 
+* Lab 3: Intelligence
+
 ⚠️ *Your name* {{{blank(0.4\textwidth, 40%)}}}
 
 ⚠️ *Your student ID* {{{blank(0.4\textwidth, 40%)}}}
