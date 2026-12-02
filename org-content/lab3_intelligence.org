@@ -63,11 +63,6 @@ why not?
 {{{blank(\textwidth, 100%)}}}
 
 ** Definition of intelligence
-:PROPERTIES:
-:NOLATEX:  t
-:END:
-# uncomment lines above for the hand out
-
 
 Decide if the detection of the following signals/behaviors would imply an
 "intelligent" source:
@@ -120,19 +115,21 @@ patterns they have identified to produce answers to questions posed by
 a user.
 
 ** Intermezzo: state-of-the-art LLMs
-:PROPERTIES:
-:NOLATEX:  t
-:END:
 
 You have access to many commercially available LLMs through
 [[https://genai.arizona.edu/][genai.arizona.edu]]. We will illustrate a potential limitation by asking
 a question with a /rapidly evolving/ answer as new discoveries are made:
 "How many moons does Saturn have"?
 
-#+CAPTION: Moons of Saturn are in the hundreds!
-#+ATTR_HTML: :width 50%
-[[./images/moons_saturn.jpg]]
+#+HTML: https://eyes.nasa.gov/apps/solar-system/#/saturn/moons?rate=15552000&time=2026-12-08T10:19:26.650+00:00&embed=true
 
+Because models underlying the chatbots are trained on all of the
+internet with a cutoff date, this kind of questions is tricky if the
+information changes rapidly. However, modern chatbots can also spawn
+"agents" which can search the web, mitigating this issue (as you can
+easily see for yourself, for example [[https://duck.ai/][duckduckgo]] has an interface
+allowing to try and compare several models without having to open an
+account).
 
 ** Building a mini predictive language model
 

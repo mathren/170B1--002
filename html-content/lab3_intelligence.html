@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- 2026-12-02 Wed 10:08 -->
+<!-- 2026-12-02 Wed 10:16 -->
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>ASTR170 - Lab 3: Intelligence</title>
@@ -313,17 +313,22 @@ a question with a <i>rapidly evolving</i> answer as new discoveries are made:
 "How many moons does Saturn have"?
 </p>
 
+https://eyes.nasa.gov/apps/solar-system/#/saturn/moons?rate=15552000&time=2026-12-08T10:19:26.650+00:00&embed=true
 
-<figure id="org-element-11">
-<img src="./images/moons_saturn.jpg" alt="moons_saturn.jpg" width="50%">
-
-<figcaption><span class="figure-number">Figure 6: </span>Moons of Saturn are in the hundreds!</figcaption>
-</figure>
+<p>
+Because models underlying the chatbots are trained on all of the
+internet with a cutoff date, this kind of questions is tricky if the
+information changes rapidly. However, modern chatbots can also spawn
+"agents" which can search the web, mitigating this issue (as you can
+easily see for yourself, for example <a href="https://duck.ai/">duckduckgo</a> has an interface
+allowing to try and compare several models without having to open an
+account).
+</p>
 </div>
 </div>
 <div id="outline-container-building-a-mini-predictive-language-model" class="outline-3">
 <h3 id="building-a-mini-predictive-language-model"><a href="#building-a-mini-predictive-language-model">Building a mini predictive language model</a></h3>
-<div class="outline-text-3" id="text-org-element-12">
+<div class="outline-text-3" id="text-org-element-11">
 <p>
 We will demonstrate how commercial LLMs work by interacting with a
 mini language model built specifically for this lab. The next few
@@ -348,7 +353,7 @@ be by using the word orders it has recorded.
 </div>
 <div id="outline-container-basic-text" class="outline-4">
 <h4 id="basic-text"><a href="#basic-text">Basic text</a></h4>
-<div class="outline-text-4" id="text-org-element-13">
+<div class="outline-text-4" id="text-org-element-12">
 <p>
 Based on the provided text, if I start a sentence with "The &#x2026;"
 what possible words does the model predict should go in the blank?
@@ -396,7 +401,7 @@ is set to 0.0?
 </div>
 <div id="outline-container-changing-the-training-set" class="outline-4">
 <h4 id="changing-the-training-set"><a href="#changing-the-training-set">Changing the training set</a></h4>
-<div class="outline-text-4" id="text-org-element-14">
+<div class="outline-text-4" id="text-org-element-13">
 <p>
 Now experiment with the other training text samples. You can try to
 copy-paste from the notes (accessible from <a href="./schedule.html">the schedule</a>),the pdf of
@@ -450,7 +455,7 @@ model, but they are still prone to “hallucinate” misinformation.
 </div>
 <div id="outline-container-additional-summary-questions" class="outline-2">
 <h2 id="additional-summary-questions"><a href="#additional-summary-questions">Additional Summary Questions</a></h2>
-<div class="outline-text-2" id="text-org-element-15">
+<div class="outline-text-2" id="text-org-element-14">
 <p>
 Discuss the following closing questions with your group. Each person
 should write their own answers.
@@ -501,7 +506,7 @@ on the questions explored in this activity?
 </div>
 <div id="outline-container-final-note" class="outline-2">
 <h2 id="final-note"><a href="#final-note">Final note</a></h2>
-<div class="outline-text-2" id="text-org-element-16">
+<div class="outline-text-2" id="text-org-element-15">
 <p>
 This was developed with the use of LLMs, which as of today are also
 capable of running <i>agents</i> that can execute programs (how to is
