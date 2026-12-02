@@ -163,10 +163,9 @@ write them below. (Keep the “Temperature” set at the default value of
 {{{blank(\textwidth, 100%)}}}
 {{{blank(\textwidth, 100%)}}}
 
-- How many of these responses are grammatically
-correct complete sentences? {{{blank(50pt, 50pt)}}}
-- Of those, how many are factually
-correct? {{{blank(50pt)}}}
+- How many of these responses are grammatically correct complete
+  sentences? {{{blank(50pt, 50pt)}}}
+- Of those, how many are factually correct? {{{blank(50pt)}}}
 
 
 The "temperature" slider changes how likely the model is to choose
@@ -181,7 +180,7 @@ is set to 0.0?
 *** Changing the training set
 Now experiment with the other training text samples. You can try to
 copy-paste from the notes (accessible from [[./schedule.org][the schedule]]),the pdf of
-the book or use some of the minimal training sets provided. Each
+the book and/or use some of the minimal training sets provided. Each
 change in the text provided requires you to click =Train model= again.
 The larger the training set, the longer it takes to train the model.
 
