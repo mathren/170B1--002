@@ -229,14 +229,13 @@ DEADLINE: Signature assignment, Homework
 # Deadline Homework 13, Assign Homework 14
 DEADLINE: Homework
 
-[[./lab3_intelligence.org][Notes]]
-[[./lab3/Build a language model by hand.html][web app]]
-
+[[./lab3_intelligence.org][Notes]], [[./lab3/Build a language model by hand.html][web app]]
 
 ** Week 16: Chapter 13, 24
 
 *** <2026-12-07 Mon> - Exoplanets
 # in class attendance
+[[./notes-lecture-25-exobiology.org][Notes]]
 
 *** <2026-12-09 Wed> - Astrobiology
 # Deadline Homework 14 (Lab3)
