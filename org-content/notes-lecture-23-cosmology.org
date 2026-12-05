@@ -158,7 +158,6 @@ evidence for the Universe having a finite age!
 *N.B.:* This also raises the question of "are there stars farther
 than the age of the Universe?" we will return on this below.
 
-
 * Big Bang Theory
 
 #+CAPTION: NASA infographic on the big bang where the Universe is represented by an expanding series of circles stacked along the time dimension.

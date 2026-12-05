@@ -235,7 +235,7 @@ DEADLINE: Homework
 
 *** <2026-12-07 Mon> - Exoplanets
 # in class attendance
-[[./notes-lecture-25-exobiology.org][Notes]]
+[[./notes-lecture-25-exoplanets.org][Notes]]
 
 *** <2026-12-09 Wed> - Astrobiology
 # Deadline Homework 14 (Lab3)
