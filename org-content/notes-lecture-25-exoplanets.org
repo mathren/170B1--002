@@ -4,7 +4,7 @@
 #+PREVIOUS_PAGE: notes-lecture-23-cosmology.org
 #+NEXT_PAGE: notes-lecture-24-astrobiology.org
 
-*Reading*: Chapter 13, [[https://science.nasa.gov/exoplanets/][relatively up-to-date NASA data]]
+*Reading*: Chapter 13, [[https://science.nasa.gov/exoplanets/][relatively up-to-date NASA data]], [[https://science.nasa.gov/exoplanets/exoplanet-catalog/][NASA exoplanet catalog]]
 
 Top Hat:
 - Q1: Kepler laws
@@ -607,6 +607,7 @@ zone/) is much closer in!
 #+ATTR_HTML: :width 50%
 [[./images/trappist-1-size.jpg]]
 
+
 ** Direct imaging
 
 For sufficiently wide orbits, we can block the light of the star with
@@ -628,10 +629,10 @@ missions dedicated to exoplanet searches have been flying since the
 90s. The scientific efforts have now moved from planet discovery to
 planet /characterization/
 
-- Kepler
-- TESS
-- /Gaia/
-- The future: Plato
+*** [[https://science.nasa.gov/mission/kepler/][Kepler]]
+
+[[https://science.nasa.gov/exoplanets/discoveries-dashboard/][discovery dashboard]]
+***  TESS
 
 *** Month-old candidates from /Gaia/ DR4
 
@@ -657,8 +658,10 @@ As an example: HD224810 is an exoplanet orbiting a /binary star/ with a
 curves during planets transits), and astrometry (astrometric wobble)
 
 #+HTML: <iframe width="560" height="315" src="https://www.youtube.com/embed/St8x_6jH_lI?si=QWvR8kvF_Ft4GCs9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+*** The future: Plato
 
-*** LLM-generated discovery
+
+*** The present: LLM-generated "discoveries"
 A [[https://arxiv.org/abs/2610.28575][recent]] /preprint/ (that is a piece of text formatted like a scientific
 article, but yet to be accepted by a peer reviewed journal) appeared
 recently and was then withdrawn with one of many announcements of an
@@ -674,9 +677,8 @@ claims/records.
 
 
 * From individual planets to populations
-- Kepler
-- TESS
 
+ [[https://science.nasa.gov/exoplanets/exoplanet-catalog/][NASA exoplanet catalog]]
 
 
 #+CAPTION: Cumulative distribution of exoplanet discovered per year with various methods. The two big jumps correspond to data releases from space missions adding a large number of planets at once.
