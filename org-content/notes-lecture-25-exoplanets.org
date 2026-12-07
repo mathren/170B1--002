@@ -58,131 +58,130 @@ exoplanet to date. These are generally found through the /delay/ in
 arrival time of the pulsar's pulses due to the /tiny/ orbital motion of
 the pulsar around the common center of mass of the planet.
 
-#+BEGIN_EXPORT HTML
-<!-- PSR 1829-10 pulse-timing widget. Paste this whole block where the widget should appear.
-     Options: theme="dark" (default) or theme="light"; height="480" (px, default scales with width). -->
-<psr-timing-widget theme="dark"></psr-timing-widget>
-<script>
-(()=>{
-if(customElements.get('psr-timing-widget'))return;
-const P=0.8,Porb=10*P,Om=2*Math.PI/Porb,TAU=0.2*P,T0=1.7,SIG=0.035;
-const THEMES={
-  dark:{bg:'#111727',ink:'#e9edf5',mut:'#9aa3b5',line:'#ffffff1f',btn:'#1c2438',s1:'#338ced',s2:'#e76624',pl:'#c7b7a3'},
-  light:{bg:'#ffffff',ink:'#191919',mut:'#666666',line:'#0000001a',btn:'#f1f2f4',s1:'#257de0',s2:'#f47230',pl:'#8a7560'}
-};
-const tA1=k=>k*P+T0, tA2=k=>k*P+T0-TAU*Math.cos(Om*k*P);
-const noise=t=>{const x=Math.sin(t*12989.8)*43758.5453;return x-Math.floor(x)-0.5};
-const flux=(t,f)=>{const k0=Math.round((t-T0)/P);let s=0;for(let k=k0-1;k<=k0+1;k++){if(k<0)continue;const d=t-f(k);s+=Math.exp(-d*d/(2*SIG*SIG))}return s+0.07*noise(t)};
+#+HTML: <!-- PSR 1829-10 pulse-timing widget. Paste this whole block where the widget should appear.
+#+HTML:      Options: theme="dark" (default) or theme="light"; height="480" (px, default scales with width). -->
+#+HTML: <psr-timing-widget theme="dark"></psr-timing-widget>
+#+HTML: <script>
+#+HTML: (()=>{
+#+HTML: if(customElements.get('psr-timing-widget'))return;
+#+HTML: const P=0.8,Porb=10*P,Om=2*Math.PI/Porb,TAU=0.2*P,T0=1.7,SIG=0.035;
+#+HTML: const THEMES={
+#+HTML:   dark:{bg:'#111727',ink:'#e9edf5',mut:'#9aa3b5',line:'#ffffff1f',btn:'#1c2438',s1:'#338ced',s2:'#e76624',pl:'#c7b7a3'},
+#+HTML:   light:{bg:'#ffffff',ink:'#191919',mut:'#666666',line:'#0000001a',btn:'#f1f2f4',s1:'#257de0',s2:'#f47230',pl:'#8a7560'}
+#+HTML: };
+#+HTML: const tA1=k=>k*P+T0, tA2=k=>k*P+T0-TAU*Math.cos(Om*k*P);
+#+HTML: const noise=t=>{const x=Math.sin(t*12989.8)*43758.5453;return x-Math.floor(x)-0.5};
+#+HTML: const flux=(t,f)=>{const k0=Math.round((t-T0)/P);let s=0;for(let k=k0-1;k<=k0+1;k++){if(k<0)continue;const d=t-f(k);s+=Math.exp(-d*d/(2*SIG*SIG))}return s+0.07*noise(t)};
+#+HTML:
+#+HTML: class W extends HTMLElement{
+#+HTML:   connectedCallback(){
+#+HTML:     if(this._init)return;this._init=true;
+#+HTML:     const C=this.C=THEMES[this.getAttribute('theme')]||THEMES.dark;
+#+HTML:     const root=this.attachShadow({mode:'open'});
+#+HTML:     const h=this.getAttribute('height');
+#+HTML:     root.innerHTML=`<style>
+#+HTML: :host{display:block;max-width:100%;font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:${C.ink}}
+#+HTML: .w{background:${C.bg};border-radius:12px;padding:10px;box-sizing:border-box}
+#+HTML: .fig{position:relative;width:100%;${h?`height:${parseInt(h)}px`:'aspect-ratio:16/10;min-height:380px;max-height:720px'}}
+#+HTML: canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#+HTML: .ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:8px;color:${C.mut};font-size:13px}
+#+HTML: button{font:inherit;font-size:14px;color:${C.ink};background:${C.btn};border:1px solid ${C.line};border-radius:8px;min-height:36px;padding:0 14px;cursor:pointer}
+#+HTML: button:focus-visible{outline:2px solid ${C.s1};outline-offset:2px}
+#+HTML: .k{display:inline-flex;align-items:center;gap:6px}.k i{width:14px;height:4px;border-radius:2px;display:inline-block}
+#+HTML: </style>
+#+HTML: <div class="w"><div class="fig"><canvas role="img" aria-label="Animation: two pulsars send pulses to a telescope. Without a planet the pulses arrive evenly spaced; with a planet the pulsar wobbles and its pulses arrive alternately early and late."></canvas></div>
+#+HTML: <div class="ctl"><button type="button">Pause</button>
+#+HTML: <span class="k"><i style="background:${C.s1}"></i>No planet</span>
+#+HTML: <span class="k"><i style="background:${C.s2}"></i>With planet</span>
+#+HTML: <span>PSR 1829−10 illustration · exaggerated, not to scale</span></div></div>`;
+#+HTML:     this.cv=root.querySelector('canvas');this.ctx=this.cv.getContext('2d');this.btn=root.querySelector('button');
+#+HTML:     this.ts=9.2;this.last=null;this.want=!matchMedia('(prefers-reduced-motion: reduce)').matches;this.vis=true;
+#+HTML:     this.btn.textContent=this.want?'Pause':'Play';
+#+HTML:     this.btn.addEventListener('click',()=>{this.want=!this.want;this.btn.textContent=this.want?'Pause':'Play';this.kick()});
+#+HTML:     this.ro=new ResizeObserver(()=>this.size());this.ro.observe(this.cv);
+#+HTML:     this.io=new IntersectionObserver(e=>{this.vis=e[0].isIntersecting;this.kick()});this.io.observe(this);
+#+HTML:     this.loop=this.loop.bind(this);this.size();this.kick();
+#+HTML:   }
+#+HTML:   disconnectedCallback(){this.ro?.disconnect();this.io?.disconnect();this.want=false}
+#+HTML:   kick(){this.last=null;if(this.want&&this.vis&&!this.raf)this.raf=requestAnimationFrame(this.loop)}
+#+HTML:   loop(now){this.raf=0;if(!(this.want&&this.vis))return;if(this.last!=null)this.ts+=Math.min(0.05,(now-this.last)/1000);this.last=now;this.draw();this.raf=requestAnimationFrame(this.loop)}
+#+HTML:   size(){const r=this.cv.getBoundingClientRect();this.dpr=Math.min(2,devicePixelRatio||1);this.W=r.width;this.H=r.height;this.cv.width=this.W*this.dpr;this.cv.height=this.H*this.dpr;this.draw()}
+#+HTML:   txt(s,x,y,col,size,al,bold){const c=this.ctx;c.fillStyle=col;c.font=`${bold?700:400} ${size}px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif`;c.textAlign=al||'left';c.fillText(s,x,y)}
+#+HTML:   lane(cy,lh,col,planet,label){
+#+HTML:     const c=this.ctx,C=this.C,W=this.W,ts=this.ts,sm=W<600;
+#+HTML:     const x0=W*(sm?0.27:0.24),xD=W-Math.max(40,W*0.06),D=xD-x0,v=D/T0,A=TAU*v,Ap=2*A,b=lh*0.16;
+#+HTML:     c.save();c.beginPath();c.rect(0,cy-lh/2,W,lh);c.clip();
+#+HTML:     this.txt(label,8,cy-lh/2+18,C.ink,sm?12:14,'left',true);c.fillStyle=col;c.beginPath();c.roundRect(8,cy-lh/2+25,22,4,2);c.fill();
+#+HTML:     c.setLineDash([4,6]);c.strokeStyle=C.line;c.lineWidth=1;c.beginPath();c.moveTo(x0,cy);c.lineTo(xD,cy);c.stroke();c.setLineDash([]);
+#+HTML:     const ph=Om*ts;let px=x0,py=cy;
+#+HTML:     if(planet){
+#+HTML:       px=x0+A*Math.cos(ph);py=cy-b*(A/Ap)*Math.sin(ph);
+#+HTML:       c.setLineDash([3,5]);c.strokeStyle=C.mut;c.globalAlpha=.45;
+#+HTML:       c.beginPath();c.ellipse(x0,cy,Ap,b,0,0,7);c.stroke();c.beginPath();c.ellipse(x0,cy,A,b*A/Ap,0,0,7);c.stroke();
+#+HTML:       c.setLineDash([]);c.globalAlpha=1;c.beginPath();c.moveTo(x0,cy-5);c.lineTo(x0,cy+5);c.stroke();
+#+HTML:     }
+#+HTML:     const kmax=Math.floor(ts/P);
+#+HTML:     for(let k=Math.max(0,kmax-4);k<=kmax;k++){
+#+HTML:       const te=k*P,xe=planet?x0+A*Math.cos(Om*te):x0,x=xe+v*(ts-te);
+#+HTML:       if(x>xD||x<xe)continue;
+#+HTML:       const g=c.createLinearGradient(x-34,0,x,0);g.addColorStop(0,col+'00');g.addColorStop(1,col);
+#+HTML:       c.strokeStyle=g;c.lineWidth=3;c.lineCap='round';c.beginPath();c.moveTo(Math.max(xe,x-34),cy);c.lineTo(x,cy);c.stroke();
+#+HTML:       c.fillStyle=col;c.beginPath();c.arc(x,cy,4,0,7);c.fill();
+#+HTML:     }
+#+HTML:     const plx=x0-Ap*Math.cos(ph),ply=cy+b*Math.sin(ph),behind=Math.sin(ph)<0;
+#+HTML:     const pl=()=>{c.fillStyle=C.pl;c.beginPath();c.arc(plx,ply,sm?4:5,0,7);c.fill();this.txt('planet',plx,ply-10,C.mut,11,'center')};
+#+HTML:     if(planet&&behind)pl();
+#+HTML:     const th=2*Math.PI*ts/P,L=lh*0.42,hw=0.17;
+#+HTML:     for(const s of[0,Math.PI]){const a=th+s,g=c.createRadialGradient(px,py,0,px,py,L);g.addColorStop(0,col+'cc');g.addColorStop(1,col+'00');c.fillStyle=g;c.beginPath();c.moveTo(px,py);c.arc(px,py,L,a-hw,a+hw);c.closePath();c.fill()}
+#+HTML:     c.fillStyle=C.bg;c.beginPath();c.arc(px,py,sm?5:7,0,7);c.fill();c.strokeStyle=col;c.lineWidth=2.5;c.stroke();
+#+HTML:     if(planet&&!behind)pl();
+#+HTML:     if(!planet)this.txt('pulsar',x0,cy+lh*0.36,C.mut,11,'center');
+#+HTML:     const f=planet?tA2:tA1,kh=Math.round((ts-T0)/P),dt=ts-f(kh);
+#+HTML:     if(dt>=0&&dt<0.18){c.globalAlpha=(1-dt/0.18)*.8;c.fillStyle=col;c.beginPath();c.arc(xD,cy,14,0,7);c.fill();c.globalAlpha=1}
+#+HTML:     const s=lh*0.14,dx=xD+4;
+#+HTML:     c.fillStyle=C.mut;c.beginPath();c.moveTo(dx-s*.2,cy+s*1.1);c.lineTo(dx+s*.2,cy+s*1.1);c.lineTo(dx,cy+s*.2);c.fill();
+#+HTML:     c.beginPath();c.ellipse(dx,cy,s*.35,s*.8,0,Math.PI*.5,Math.PI*1.5);c.closePath();c.fillStyle=C.ink;c.fill();
+#+HTML:     if(!planet)this.txt('telescope',xD,cy+lh*0.36,C.mut,11,'center');
+#+HTML:     c.restore();
+#+HTML:   }
+#+HTML:   graph(top,h){
+#+HTML:     const c=this.ctx,C=this.C,W=this.W,ts=this.ts,sm=W<600,gx=sm?8:76,gw=W-gx-8,win=sm?4:6,t0=ts-win,X=t=>gx+(t-t0)/win*gw;
+#+HTML:     const amp=h*0.32,b1=top+h*0.44,b2=top+h*0.92;
+#+HTML:     this.txt('Radio flux at the telescope',gx,top+4,C.ink,sm?12:14,'left',true);
+#+HTML:     c.strokeStyle=C.line;c.lineWidth=1;
+#+HTML:     for(let s=Math.ceil(t0);s<=ts;s++){const x=X(s);c.beginPath();c.moveTo(x,top+14);c.lineTo(x,b2);c.stroke();this.txt(`${s} s`,x,b2+16,C.mut,11,'center')}
+#+HTML:     c.beginPath();c.moveTo(gx,b1);c.lineTo(gx+gw,b1);c.moveTo(gx,b2);c.lineTo(gx+gw,b2);c.stroke();
+#+HTML:     c.setLineDash([3,4]);c.strokeStyle=C.mut;c.globalAlpha=.55;
+#+HTML:     for(let k=Math.max(0,Math.ceil((t0-T0)/P));tA1(k)<=ts;k++){const x=X(tA1(k));c.beginPath();c.moveTo(x,b1-amp-4);c.lineTo(x,b2);c.stroke()}
+#+HTML:     c.setLineDash([]);c.globalAlpha=1;
+#+HTML:     for(const[f,b,col]of[[tA1,b1,C.s1],[tA2,b2,C.s2]]){
+#+HTML:       c.strokeStyle=col;c.lineWidth=2;c.lineJoin='round';c.beginPath();
+#+HTML:       for(let x=0;x<=gw;x+=1.5){const t=t0+x/gw*win,y=b-amp*Math.max(-0.1,flux(t,f));x?c.lineTo(gx+x,y):c.moveTo(gx+x,y)}
+#+HTML:       c.stroke();
+#+HTML:     }
+#+HTML:     let k=Math.floor((ts-T0+TAU)/P);while(k>=0&&tA2(k)>ts)k--;
+#+HTML:     if(k>=0&&tA2(k)>t0){
+#+HTML:       const xa=X(tA1(k)),xb=X(tA2(k)),d=tA2(k)-tA1(k),y=b2-amp-10;
+#+HTML:       c.strokeStyle=C.ink;c.lineWidth=1.5;c.beginPath();c.moveTo(xa,y);c.lineTo(xb,y);c.moveTo(xa,y-4);c.lineTo(xa,y+4);c.moveTo(xb,y-4);c.lineTo(xb,y+4);c.stroke();
+#+HTML:       const lbl=Math.abs(d)<0.01?'on time':`${d<0?'early':'late'} ${Math.abs(d).toFixed(2)} s`;
+#+HTML:       this.txt(lbl,Math.min(Math.max((xa+xb)/2,gx+40),gx+gw-40),y-8,C.ink,12,'center',true);
+#+HTML:     }
+#+HTML:     if(!sm){this.txt('no planet',gx-6,b1-amp*0.5,C.mut,11,'right');this.txt('with',gx-6,b2-amp*0.6,C.mut,11,'right');this.txt('planet',gx-6,b2-amp*0.6+13,C.mut,11,'right')}
+#+HTML:   }
+#+HTML:   draw(){
+#+HTML:     if(!this.W)return;const c=this.ctx,W=this.W,H=this.H;
+#+HTML:     c.setTransform(this.dpr,0,0,this.dpr,0,0);c.clearRect(0,0,W,H);
+#+HTML:     const sh=H*0.5,lh=sh/2;
+#+HTML:     this.lane(lh*0.5,lh,this.C.s1,false,'No planet');
+#+HTML:     this.lane(lh*1.5,lh,this.C.s2,true,'With planet');
+#+HTML:     c.strokeStyle=this.C.line;c.beginPath();c.moveTo(8,sh);c.lineTo(W-8,sh);c.stroke();
+#+HTML:     this.graph(sh+20,H-sh-44);
+#+HTML:   }
+#+HTML: }
+#+HTML: customElements.define('psr-timing-widget',W);
+#+HTML: })();
+#+HTML: </script>
 
-class W extends HTMLElement{
-  connectedCallback(){
-    if(this._init)return;this._init=true;
-    const C=this.C=THEMES[this.getAttribute('theme')]||THEMES.dark;
-    const root=this.attachShadow({mode:'open'});
-    const h=this.getAttribute('height');
-    root.innerHTML=`<style>
-:host{display:block;max-width:100%;font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:${C.ink}}
-.w{background:${C.bg};border-radius:12px;padding:10px;box-sizing:border-box}
-.fig{position:relative;width:100%;${h?`height:${parseInt(h)}px`:'aspect-ratio:16/10;min-height:380px;max-height:720px'}}
-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:8px;color:${C.mut};font-size:13px}
-button{font:inherit;font-size:14px;color:${C.ink};background:${C.btn};border:1px solid ${C.line};border-radius:8px;min-height:36px;padding:0 14px;cursor:pointer}
-button:focus-visible{outline:2px solid ${C.s1};outline-offset:2px}
-.k{display:inline-flex;align-items:center;gap:6px}.k i{width:14px;height:4px;border-radius:2px;display:inline-block}
-</style>
-<div class="w"><div class="fig"><canvas role="img" aria-label="Animation: two pulsars send pulses to a telescope. Without a planet the pulses arrive evenly spaced; with a planet the pulsar wobbles and its pulses arrive alternately early and late."></canvas></div>
-<div class="ctl"><button type="button">Pause</button>
-<span class="k"><i style="background:${C.s1}"></i>No planet</span>
-<span class="k"><i style="background:${C.s2}"></i>With planet</span>
-<span>PSR 1829−10 illustration · exaggerated, not to scale</span></div></div>`;
-    this.cv=root.querySelector('canvas');this.ctx=this.cv.getContext('2d');this.btn=root.querySelector('button');
-    this.ts=9.2;this.last=null;this.want=!matchMedia('(prefers-reduced-motion: reduce)').matches;this.vis=true;
-    this.btn.textContent=this.want?'Pause':'Play';
-    this.btn.addEventListener('click',()=>{this.want=!this.want;this.btn.textContent=this.want?'Pause':'Play';this.kick()});
-    this.ro=new ResizeObserver(()=>this.size());this.ro.observe(this.cv);
-    this.io=new IntersectionObserver(e=>{this.vis=e[0].isIntersecting;this.kick()});this.io.observe(this);
-    this.loop=this.loop.bind(this);this.size();this.kick();
-  }
-  disconnectedCallback(){this.ro?.disconnect();this.io?.disconnect();this.want=false}
-  kick(){this.last=null;if(this.want&&this.vis&&!this.raf)this.raf=requestAnimationFrame(this.loop)}
-  loop(now){this.raf=0;if(!(this.want&&this.vis))return;if(this.last!=null)this.ts+=Math.min(0.05,(now-this.last)/1000);this.last=now;this.draw();this.raf=requestAnimationFrame(this.loop)}
-  size(){const r=this.cv.getBoundingClientRect();this.dpr=Math.min(2,devicePixelRatio||1);this.W=r.width;this.H=r.height;this.cv.width=this.W*this.dpr;this.cv.height=this.H*this.dpr;this.draw()}
-  txt(s,x,y,col,size,al,bold){const c=this.ctx;c.fillStyle=col;c.font=`${bold?700:400} ${size}px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif`;c.textAlign=al||'left';c.fillText(s,x,y)}
-  lane(cy,lh,col,planet,label){
-    const c=this.ctx,C=this.C,W=this.W,ts=this.ts,sm=W<600;
-    const x0=W*(sm?0.27:0.24),xD=W-Math.max(40,W*0.06),D=xD-x0,v=D/T0,A=TAU*v,Ap=2*A,b=lh*0.16;
-    c.save();c.beginPath();c.rect(0,cy-lh/2,W,lh);c.clip();
-    this.txt(label,8,cy-lh/2+18,C.ink,sm?12:14,'left',true);c.fillStyle=col;c.beginPath();c.roundRect(8,cy-lh/2+25,22,4,2);c.fill();
-    c.setLineDash([4,6]);c.strokeStyle=C.line;c.lineWidth=1;c.beginPath();c.moveTo(x0,cy);c.lineTo(xD,cy);c.stroke();c.setLineDash([]);
-    const ph=Om*ts;let px=x0,py=cy;
-    if(planet){
-      px=x0+A*Math.cos(ph);py=cy-b*(A/Ap)*Math.sin(ph);
-      c.setLineDash([3,5]);c.strokeStyle=C.mut;c.globalAlpha=.45;
-      c.beginPath();c.ellipse(x0,cy,Ap,b,0,0,7);c.stroke();c.beginPath();c.ellipse(x0,cy,A,b*A/Ap,0,0,7);c.stroke();
-      c.setLineDash([]);c.globalAlpha=1;c.beginPath();c.moveTo(x0,cy-5);c.lineTo(x0,cy+5);c.stroke();
-    }
-    const kmax=Math.floor(ts/P);
-    for(let k=Math.max(0,kmax-4);k<=kmax;k++){
-      const te=k*P,xe=planet?x0+A*Math.cos(Om*te):x0,x=xe+v*(ts-te);
-      if(x>xD||x<xe)continue;
-      const g=c.createLinearGradient(x-34,0,x,0);g.addColorStop(0,col+'00');g.addColorStop(1,col);
-      c.strokeStyle=g;c.lineWidth=3;c.lineCap='round';c.beginPath();c.moveTo(Math.max(xe,x-34),cy);c.lineTo(x,cy);c.stroke();
-      c.fillStyle=col;c.beginPath();c.arc(x,cy,4,0,7);c.fill();
-    }
-    const plx=x0-Ap*Math.cos(ph),ply=cy+b*Math.sin(ph),behind=Math.sin(ph)<0;
-    const pl=()=>{c.fillStyle=C.pl;c.beginPath();c.arc(plx,ply,sm?4:5,0,7);c.fill();this.txt('planet',plx,ply-10,C.mut,11,'center')};
-    if(planet&&behind)pl();
-    const th=2*Math.PI*ts/P,L=lh*0.42,hw=0.17;
-    for(const s of[0,Math.PI]){const a=th+s,g=c.createRadialGradient(px,py,0,px,py,L);g.addColorStop(0,col+'cc');g.addColorStop(1,col+'00');c.fillStyle=g;c.beginPath();c.moveTo(px,py);c.arc(px,py,L,a-hw,a+hw);c.closePath();c.fill()}
-    c.fillStyle=C.bg;c.beginPath();c.arc(px,py,sm?5:7,0,7);c.fill();c.strokeStyle=col;c.lineWidth=2.5;c.stroke();
-    if(planet&&!behind)pl();
-    if(!planet)this.txt('pulsar',x0,cy+lh*0.36,C.mut,11,'center');
-    const f=planet?tA2:tA1,kh=Math.round((ts-T0)/P),dt=ts-f(kh);
-    if(dt>=0&&dt<0.18){c.globalAlpha=(1-dt/0.18)*.8;c.fillStyle=col;c.beginPath();c.arc(xD,cy,14,0,7);c.fill();c.globalAlpha=1}
-    const s=lh*0.14,dx=xD+4;
-    c.fillStyle=C.mut;c.beginPath();c.moveTo(dx-s*.2,cy+s*1.1);c.lineTo(dx+s*.2,cy+s*1.1);c.lineTo(dx,cy+s*.2);c.fill();
-    c.beginPath();c.ellipse(dx,cy,s*.35,s*.8,0,Math.PI*.5,Math.PI*1.5);c.closePath();c.fillStyle=C.ink;c.fill();
-    if(!planet)this.txt('telescope',xD,cy+lh*0.36,C.mut,11,'center');
-    c.restore();
-  }
-  graph(top,h){
-    const c=this.ctx,C=this.C,W=this.W,ts=this.ts,sm=W<600,gx=sm?8:76,gw=W-gx-8,win=sm?4:6,t0=ts-win,X=t=>gx+(t-t0)/win*gw;
-    const amp=h*0.32,b1=top+h*0.44,b2=top+h*0.92;
-    this.txt('Radio flux at the telescope',gx,top+4,C.ink,sm?12:14,'left',true);
-    c.strokeStyle=C.line;c.lineWidth=1;
-    for(let s=Math.ceil(t0);s<=ts;s++){const x=X(s);c.beginPath();c.moveTo(x,top+14);c.lineTo(x,b2);c.stroke();this.txt(`${s} s`,x,b2+16,C.mut,11,'center')}
-    c.beginPath();c.moveTo(gx,b1);c.lineTo(gx+gw,b1);c.moveTo(gx,b2);c.lineTo(gx+gw,b2);c.stroke();
-    c.setLineDash([3,4]);c.strokeStyle=C.mut;c.globalAlpha=.55;
-    for(let k=Math.max(0,Math.ceil((t0-T0)/P));tA1(k)<=ts;k++){const x=X(tA1(k));c.beginPath();c.moveTo(x,b1-amp-4);c.lineTo(x,b2);c.stroke()}
-    c.setLineDash([]);c.globalAlpha=1;
-    for(const[f,b,col]of[[tA1,b1,C.s1],[tA2,b2,C.s2]]){
-      c.strokeStyle=col;c.lineWidth=2;c.lineJoin='round';c.beginPath();
-      for(let x=0;x<=gw;x+=1.5){const t=t0+x/gw*win,y=b-amp*Math.max(-0.1,flux(t,f));x?c.lineTo(gx+x,y):c.moveTo(gx+x,y)}
-      c.stroke();
-    }
-    let k=Math.floor((ts-T0+TAU)/P);while(k>=0&&tA2(k)>ts)k--;
-    if(k>=0&&tA2(k)>t0){
-      const xa=X(tA1(k)),xb=X(tA2(k)),d=tA2(k)-tA1(k),y=b2-amp-10;
-      c.strokeStyle=C.ink;c.lineWidth=1.5;c.beginPath();c.moveTo(xa,y);c.lineTo(xb,y);c.moveTo(xa,y-4);c.lineTo(xa,y+4);c.moveTo(xb,y-4);c.lineTo(xb,y+4);c.stroke();
-      const lbl=Math.abs(d)<0.01?'on time':`${d<0?'early':'late'} ${Math.abs(d).toFixed(2)} s`;
-      this.txt(lbl,Math.min(Math.max((xa+xb)/2,gx+40),gx+gw-40),y-8,C.ink,12,'center',true);
-    }
-    if(!sm){this.txt('no planet',gx-6,b1-amp*0.5,C.mut,11,'right');this.txt('with',gx-6,b2-amp*0.6,C.mut,11,'right');this.txt('planet',gx-6,b2-amp*0.6+13,C.mut,11,'right')}
-  }
-  draw(){
-    if(!this.W)return;const c=this.ctx,W=this.W,H=this.H;
-    c.setTransform(this.dpr,0,0,this.dpr,0,0);c.clearRect(0,0,W,H);
-    const sh=H*0.5,lh=sh/2;
-    this.lane(lh*0.5,lh,this.C.s1,false,'No planet');
-    this.lane(lh*1.5,lh,this.C.s2,true,'With planet');
-    c.strokeStyle=this.C.line;c.beginPath();c.moveTo(8,sh);c.lineTo(W-8,sh);c.stroke();
-    this.graph(sh+20,H-sh-44);
-  }
-}
-customElements.define('psr-timing-widget',W);
-})();
-</script>
-#+END_EXPORT HTML
 
 
 *Q*: How could these form?
