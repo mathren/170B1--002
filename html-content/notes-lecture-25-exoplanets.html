@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- 2026-12-07 Mon 08:57 -->
+<!-- 2026-12-07 Mon 09:02 -->
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>ASTR170 Exoplanets</title>
@@ -169,7 +169,8 @@ of sight, we can look for:
 <ul class="org-ul">
 <li><b>radial velocity (RV) variations</b> in the stellar spectrum due to the
 Doppler shift along the orbit</li>
-<li><b>eclipses</b> if the planet can block (and/or reflect) some of the star's light</li>
+<li><b>eclipses</b> if the planet can block (and/or reflect) some of the star's
+light by transiting along the line of sight to the Earth</li>
 <li><b>astrometric wobble</b>: the light center moves around the center of mass
 in a potentially detectable way</li>
 <li><b>microlensing</b>: the general relativistic deviation of light from the
@@ -675,11 +676,14 @@ this.graph(sh+20,H-sh-44);
 customElements.define('psr-timing-widget',W);
 })();
 </script>
-
-<p>
-<b>Q</b>: How could these form?
+<div class="org-drawer-container">
+  <button class="org-drawer-toggle" onclick="toggleDrawer('drawer-Question-2')">Question ▼</button>
+  <div id="drawer-Question-2" class="org-drawer-content" style="display: none;"><p>
+How could these planets form around a "dead" star, when the star's
+death was a violent supernova explosion?
 </p>
-
+</div>
+</div>
 <ol class="org-ol">
 <li>From the debris of the progenitor star of the pulsar (e.g.,
 fallback material forms a disk &#x2013; if it has angular momentum,
@@ -903,7 +907,10 @@ baseline significantly.
 </figure>
 
 <p>
-The Transiting Exoplanet Space Survey is an <i>ongoing</i> mission,
+The Transiting Exoplanet Space Survey is an <i>ongoing</i> mission, launched
+in 2018, which scans the whole sky staring for long time (&sim; months) to
+the same patch. The aim is once again to detect photometrically
+eclipsing planets.
 </p>
 </div>
 </div>
@@ -932,8 +939,8 @@ As an example: HD224810 is an exoplanet orbiting a <i>binary star</i> with a
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ASUt7uAc_2U?si=8mSnoLdn3klFq071" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <div class="org-drawer-container">
-  <button class="org-drawer-toggle" onclick="toggleDrawer('drawer-Question-2')">Question ▼</button>
-  <div id="drawer-Question-2" class="org-drawer-content" style="display: none;"><ul class="org-ul">
+  <button class="org-drawer-toggle" onclick="toggleDrawer('drawer-Question-3')">Question ▼</button>
+  <div id="drawer-Question-3" class="org-drawer-content" style="display: none;"><ul class="org-ul">
 <li>On this planet, would the two stars ever appear far away on the sky?</li>
 </ul>
 </div>

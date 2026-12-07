@@ -28,7 +28,8 @@ star, the orbital period, and the inclination of the orbit to the line
 of sight, we can look for:
 - *radial velocity (RV) variations* in the stellar spectrum due to the
   Doppler shift along the orbit
-- *eclipses* if the planet can block (and/or reflect) some of the star's light
+- *eclipses* if the planet can block (and/or reflect) some of the star's
+  light by transiting along the line of sight to the Earth
 - *astrometric wobble*: the light center moves around the center of mass
   in a potentially detectable way
 - *microlensing*: the general relativistic deviation of light from the
@@ -517,9 +518,10 @@ the pulsar around the common center of mass of the planet.
 #+HTML: customElements.define('psr-timing-widget',W);
 #+HTML: })();
 #+HTML: </script>
-
-*Q*: How could these form?
-
+:Question:
+How could these planets form around a "dead" star, when the star's
+death was a violent supernova explosion?
+:end:
 1. From the debris of the progenitor star of the pulsar (e.g.,
    fallback material forms a disk -- if it has angular momentum,
    electromagnetic coupling in the plasma flow leads to the formation
@@ -664,7 +666,10 @@ baseline significantly.
 #+ATTR_HTML: :width 50%
 [[./images/tess.jpg]]
 
-The Transiting Exoplanet Space Survey is an /ongoing/ mission,
+The Transiting Exoplanet Space Survey is an /ongoing/ mission, launched
+in 2018, which scans the whole sky staring for long time (\sim months) to
+the same patch. The aim is once again to detect photometrically
+eclipsing planets.
 
 
 
