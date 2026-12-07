@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- 2026-12-06 Sun 18:43 -->
+<!-- 2026-12-06 Sun 19:07 -->
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>ASTR170 Exoplanets</title>
@@ -157,8 +157,26 @@ first confirmed exoplanets in the early 1990s.
 As we will see, a common <i>theme</i> to find planets is to infer their
 presence from the effect they have on their host star. The first
 effect is that as the planet orbit the star, the star orbits the
-planet.
+planet, we can detect the <i>orbital motion</i> even without seeing the
+planets, and use Kepler's laws to infer the presence of planets.
 </p>
+
+<p>
+Depending on the relative size (in mass and radius) of the planet and
+star, the orbital period, and the inclination of the orbit to the line
+of sight, we can look for:
+</p>
+<ul class="org-ul">
+<li><b>radial velocity (RV) variations</b> in the stellar spectrum due to the
+Doppler shift along the orbit</li>
+<li><b>eclipses</b> if the planet can block (and/or reflect) some of the star's light</li>
+<li><b>astrometric wobble</b>: the light center moves around the center of mass
+in a potentially detectable way</li>
+<li><b>microlensing</b>: the general relativistic deviation of light from the
+star by the gravity of the orbiting planet as it passes along the
+line of sight can briefly magnify the star (or a background star in
+front of which the exoplanetary system is transiting)</li>
+</ul>
 
 <p>
 The widget below (generated with Claude Opus 5.5) shows the orbital
@@ -175,14 +193,12 @@ the orbit is <i>not</i> resolvable), assuming \(L\propto M^{3}\) for the mass-lu
 relation of the sources, which is valid for stars, but not planets!
 </p>
 
-<!-- Binary orbit GIF animator. Paste this whole block where the widget should appear.
-Optional attributes: q, e, inclination, scale, radius, width, height, period, frames,
-mass-size, rv, astrometry, no-orbits, no-com, controls="false". -->
-<orbit-animator rv astrometry></orbit-animator>
+<!-- Binary orbit animator. Paste this whole block where the widget should appear.
+Optional attributes: q (m2/m1, 1e-6–1), e, inclination, scale, radius, width, height, period,
+mass-size, rv, astrometry, lightcurve, spectrum, no-orbits, no-com, controls="false". -->
+<orbit-animator rv astrometry lightcurve spectrum></orbit-animator>
 <script>
 (() => {
-let DL = null;
-if (window.claude && window.claude.use) window.claude.use('downloads').then(d => { DL = d; }).catch(() => {});
 const CSS = `
 :host{display:block;font:14px/1.5 system-ui,sans-serif;color:#e8e6e3;--acc:#d8322a}
 *{box-sizing:border-box;min-width:0}
@@ -190,7 +206,7 @@ const CSS = `
 .stage{background:#000;flex:1 1 300px;display:flex;justify-content:center;align-items:center;padding:8px;border-radius:6px;overflow:auto}
 canvas{display:block;max-width:100%;height:auto}
 .panel{flex:0 1 320px;background:#141413;border:1px solid #2a2826;border-radius:6px;padding:12px}
-.row{display:grid;grid-template-columns:110px minmax(0,1fr) 50px;align-items:center;gap:8px;margin:4px 0}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr) 58px;align-items:center;gap:8px;margin:4px 0}
 .row span{color:#9a9690}
 output{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 input[type=range]{width:100%;accent-color:var(--acc)}
@@ -201,13 +217,7 @@ input[type=number]{width:100%;font:14px system-ui,sans-serif;background:#000;col
 .checks label{display:flex;gap:6px;align-items:center;cursor:pointer}
 .checks input{accent-color:var(--acc)}
 h4{font-size:12px;color:#9a9690;font-weight:600;margin:10px 0 2px}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-button,a.btn{font:600 14px system-ui,sans-serif;padding:8px 14px;border-radius:5px;border:1px solid #2a2826;background:#1f1e1c;color:#e8e6e3;cursor:pointer;text-decoration:none}
-.pri{background:var(--acc)!important;border-color:var(--acc)!important;color:#fff!important}
-button:disabled{opacity:.5;cursor:default}
-.status{color:#9a9690;font-size:13px;min-height:20px;margin-top:8px}
-.out{flex:1 1 100%;display:none}
-.out img{max-width:100%;border:1px solid #2a2826;background:#000}
+button{font:600 14px system-ui,sans-serif;padding:8px 14px;border-radius:5px;border:1px solid #2a2826;background:#1f1e1c;color:#e8e6e3;cursor:pointer;margin-top:10px}
 [hidden]{display:none!important}
 `;
 const HTML = `
@@ -215,37 +225,35 @@ const HTML = `
 <div class="stage"><canvas></canvas></div>
 <div class="panel">
 <h4>Physics</h4>
-<label class="row"><span>m₂ / m₁</span><input data-k="q" type="range" min="0.01" max="1" step="0.01"><output data-o="q"></output></label>
+<label class="row"><span>m₂ / m₁ (log)</span><input data-k="lq" type="range" min="-6" max="0" step="0.01"><output data-o="lq"></output></label>
 <label class="row"><span>Eccentricity</span><input data-k="e" type="range" min="0" max="0.95" step="0.01"><output data-o="e"></output></label>
-<label class="row"><span>Inclination °</span><input data-k="inc" type="range" min="0" max="85" step="1"><output data-o="inc"></output></label>
+<label class="row"><span>Inclination °</span><input data-k="inc" type="range" min="0" max="90" step="1"><output data-o="inc"></output></label>
 <h4>Display</h4>
 <label class="row"><span>Scale (a, px)</span><input data-k="scale" type="range" min="20" max="800" step="1"><output data-o="scale"></output></label>
 <label class="row"><span>Body radius</span><input data-k="rad" type="range" min="2" max="40" step="1"><output data-o="rad"></output></label>
+<label class="row"><span>Period (s)</span><input data-k="per" type="range" min="0.5" max="10" step="0.1"><output data-o="per"></output></label>
 <div class="checks">
 <label><input data-k="orb" type="checkbox">Orbits</label>
 <label><input data-k="com" type="checkbox">Centre of mass</label>
 <label><input data-k="msz" type="checkbox">Radius ∝ m<sup>1/3</sup></label>
 <label><input data-k="rv" type="checkbox">RV curve</label>
 <label><input data-k="ast" type="checkbox">Astrometry</label>
+<label><input data-k="lc" type="checkbox">Light curve</label>
+<label><input data-k="spec" type="checkbox">SB2 spectrum</label>
 </div>
-<h4>GIF</h4>
 <div class="size">
 <label>Width px<input data-k="W" type="number" min="50" max="1200"></label>
-<label>Height px<input data-k="H" type="number" min="50" max="1200"></label>
+<label>Orbit height px<input data-k="H" type="number" min="50" max="1200"></label>
 </div>
-<label class="row"><span>Period (s)</span><input data-k="per" type="range" min="0.5" max="10" step="0.1"><output data-o="per"></output></label>
-<label class="row"><span>Frames</span><input data-k="nf" type="range" min="12" max="240" step="1"><output data-o="nf"></output></label>
-<div class="btns">
 <button class="play">Pause</button>
-<button class="mk pri">Make GIF</button>
-<a class="btn dl" hidden>Download GIF</a>
 </div>
-<div class="status"></div>
-</div>
-<div class="out"><h4>Generated GIF</h4><img alt="Generated binary orbit GIF"></div>
 </div>`;
-const FMT = {q:v=>(+v).toFixed(2), e:v=>(+v).toFixed(2), inc:v=>v+'°', scale:v=>v, rad:v=>v, per:v=>(+v).toFixed(1)+' s', nf:v=>v};
-// ---------- physics + drawing ----------
+const fq = lq => { const q = 10**lq; return q >= 0.01 ? q.toFixed(3) : q.toExponential(1); };
+const FMT = {lq:fq, e:v=>(+v).toFixed(2), inc:v=>v+'°', scale:v=>v, rad:v=>v, per:v=>(+v).toFixed(1)+' s'};
+const C1 = '#4da3ff', C2 = '#ff9f40', CP = '#ffe14d', FR = '#333', TX = '#aaa';
+const GAP = 36;                                   // space between the orbit view and the panels
+const LINES = [[0.18,0.55],[0.42,0.35],[0.60,0.65],[0.83,0.45]];   // fake spectral lines: [rest position, depth]
+// ---------- physics ----------
 function kepler(M, e){
 let E = e < 0.8 ? M : Math.PI;
 for (let i = 0; i < 50; i++){
@@ -254,18 +262,46 @@ E -= d; if (Math.abs(d) < 1e-12) break;
 }
 return E;
 }
-const C1 = '#4da3ff', C2 = '#ff9f40', CP = '#ffe14d', FR = '#333', TX = '#aaa';
-// Height of the RV / astrometry strip below the orbit view
-function panelH(p){
-if (!p.rv && !p.ast) return 0;
-const w = p.rv && p.ast ? p.W/2 : p.W;
-return Math.round(Math.max(140, Math.min(w*0.6, 320)));
-}
-// Relative orbit (a = 1) at phase ph: sky position (x, y) and line-of-sight velocity in units of 2πa/P
+// Relative orbit (a = 1) at phase ph: sky position and line-of-sight velocity in units of 2πa/P
 function rstate(ph, p){
 const e = p.e, E = kepler(2*Math.PI*ph, e), b = Math.sqrt(1-e*e), si = Math.sin(p.inc*Math.PI/180);
 return {x: Math.cos(E)-e, y: b*Math.sin(E), v: si*b*Math.cos(E)/(1-e*Math.cos(E))};
 }
+const fac = q => [-q/(1+q), 1/(1+q)];             // star positions/velocities = f × relative orbit
+// ---------- eclipses (uniform discs, radii = drawn radii in units of a) ----------
+function overlap(r1, r2, d){
+if (d >= r1+r2) return 0;
+if (d <= Math.abs(r1-r2)) return Math.PI*Math.min(r1,r2)**2;
+const a1 = Math.acos((d*d+r1*r1-r2*r2)/(2*d*r1)), a2 = Math.acos((d*d+r2*r2-r1*r1)/(2*d*r2));
+return r1*r1*a1 + r2*r2*a2 - 0.5*Math.sqrt((-d+r1+r2)*(d+r1-r2)*(d-r1+r2)*(d+r1+r2));
+}
+const radii = p => [p.rad/p.scale, (p.msz ? p.rad*Math.cbrt(p.q) : p.rad)/p.scale];
+// Normalised total flux; L1 = 1, L2 = q³. M2 is behind M1 when its line-of-sight coordinate y·sin i > 0.
+function flux(s, p){
+const q3 = p.q**3, i = p.inc*Math.PI/180, [R1,R2] = radii(p);
+const A = overlap(R1, R2, Math.hypot(s.x, s.y*Math.cos(i)));
+if (!A) return 1;
+const lost = s.y*Math.sin(i) > 0 ? q3*A/(Math.PI*R2*R2) : A/(Math.PI*R1*R1);
+return 1 - lost/(1+q3);
+}
+// ---------- layout ----------
+function layout(p){
+const W = p.W, L = {orbit:[0,0,W,p.H]};
+let y = p.H;
+if (p.rv || p.ast || p.lc || p.spec) y += GAP;
+if (p.rv || p.ast){
+const w = p.rv && p.ast ? W/2 : W, h = Math.round(Math.max(140, Math.min(w*0.6, 320)));
+let x = 0;
+if (p.rv){ L.rv = [x,y,w,h]; x += w; }
+if (p.ast) L.ast = [x,y,w,h];
+y += h + (p.lc || p.spec ? 10 : 0);
+}
+if (p.lc){ L.lc = [0,y,W,Math.round(Math.max(110, Math.min(W*0.3, 200)))]; y += L.lc[3] + (p.spec ? 10 : 0); }
+if (p.spec){ L.spec = [0,y,W,Math.round(Math.max(110, Math.min(W*0.3, 200)))]; y += L.spec[3]; }
+L.total = y;
+return L;
+}
+// ---------- drawing ----------
 function label(g, s, x, y, col, al){ g.fillStyle = col; g.font = '11px system-ui,sans-serif'; g.textAlign = al || 'left'; g.fillText(s, x, y); }
 function legend(g, xr, y, items){
 g.font = '11px system-ui,sans-serif';
@@ -275,8 +311,38 @@ label(g, s, xr, y, TX, 'right'); xr -= w + 8;
 g.fillStyle = col; g.beginPath(); g.arc(xr, y-4, 3.5, 0, 2*Math.PI); g.fill(); xr -= 12;
 }
 }
-function rvPanel(g, X0, Y0, w, h, ph, p){
-const q = p.q, f1 = -q/(1+q), f2 = 1/(1+q), l = 30, r = 8, t = 24, bt = 20, pw = w-l-r, hh = h-t-bt, N = 200;
+function drawOrbit(g, [X0,Y0,W,H], ph, p){
+const cx = X0+W/2, cy = Y0+H/2, a = p.scale, e = p.e, q = p.q;
+const ci = Math.cos(p.inc*Math.PI/180), b = a*Math.sqrt(1-e*e), [f1,f2] = fac(q);
+const rel = E => [a*(Math.cos(E)-e), b*Math.sin(E)];
+g.save(); g.beginPath(); g.rect(X0,Y0,W,H); g.clip();
+if (p.orb){
+g.strokeStyle = '#a00'; g.lineWidth = 1;
+for (const f of [f1,f2]){
+g.beginPath();
+for (let k = 0; k <= 240; k++){
+const [x,y] = rel(2*Math.PI*k/240), X = cx + f*x, Y = cy - f*y*ci;
+k ? g.lineTo(X,Y) : g.moveTo(X,Y);
+}
+g.stroke();
+}
+}
+if (p.com){
+g.strokeStyle = '#f00'; g.lineWidth = 1.5; g.beginPath();
+g.moveTo(cx-6,cy); g.lineTo(cx+6,cy); g.moveTo(cx,cy-6); g.lineTo(cx,cy+6); g.stroke();
+}
+const [x,y] = rel(kepler(2*Math.PI*ph, e));
+const r1 = p.rad, r2 = p.msz ? p.rad*Math.cbrt(q) : p.rad, tint = p.rv || p.ast || p.lc || p.spec;
+const stars = [[f1,r1,C1],[f2,r2,C2]];
+if (y*Math.sin(p.inc*Math.PI/180) <= 0) stars.reverse();   // draw the farther star first
+for (const [f,r,col] of stars){
+g.fillStyle = tint ? col : '#fff';
+g.beginPath(); g.arc(cx+f*x, cy-f*y*ci, Math.max(r,0.75), 0, 2*Math.PI); g.fill();
+}
+g.restore();
+}
+function drawRV(g, [X0,Y0,w,h], ph, p){
+const [f1,f2] = fac(p.q), l = 34, r = 8, t = 24, bt = 20, pw = w-l-r, hh = h-t-bt, N = 200;
 const v = [];
 for (let k = 0; k <= N; k++) v.push(rstate(k/N, p).v);
 let vm = Math.max(...v.map(Math.abs)) * Math.max(-f1, f2);
@@ -298,18 +364,18 @@ const s = rstate(ph, p);
 g.strokeStyle = '#777'; g.beginPath(); g.moveTo(X(ph), Y0+t); g.lineTo(X(ph), Y0+t+hh); g.stroke();
 for (const [f,col] of [[f1,C1],[f2,C2]]){ g.fillStyle = col; g.beginPath(); g.arc(X(ph), Y(f*s.v), 4, 0, 2*Math.PI); g.fill(); }
 }
-function astPanel(g, X0, Y0, w, h, ph, p){
-const q = p.q, q3 = q*q*q, ci = Math.cos(p.inc*Math.PI/180);
-const f1 = -q/(1+q), f2 = 1/(1+q), fp = (q3*f2 + f1)/(1+q3);   // photocentre with L1 = 1, L2 = q³
+function drawAst(g, [X0,Y0,w,h], ph, p){
+const q = p.q, q3 = q*q*q, ci = Math.cos(p.inc*Math.PI/180), [f1,f2] = fac(q);
+const fp = (f1 + q3*f2)/(1+q3);                 // photocentre, L1 = 1, L2 = q³
 const t = 24, m = 8, pw = w-2*m, hh = h-t-m, cx = X0+m+pw/2, cy = Y0+t+hh/2, N = 200;
 const pts = [];
 for (let k = 0; k <= N; k++){ const s = rstate(k/N, p); pts.push([s.x, s.y*ci]); }
-let mx = 1e-9, my = 1e-9;
+let mx = 1e-12, my = 1e-12;
 for (const f of [f1,f2]) for (const [x,y] of pts){ mx = Math.max(mx, Math.abs(f*x)); my = Math.max(my, Math.abs(f*y)); }
 const sc = 0.9*Math.min(pw/2/mx, hh/2/my);
 g.strokeStyle = FR; g.lineWidth = 1; g.strokeRect(X0+m+.5, Y0+t+.5, pw, hh);
 label(g, 'Astrometric wobble (L ∝ M³)', X0+m, Y0+14, '#ddd');
-legend(g, X0+w-m, Y0+t+14, [['M1',C1],['M2',C2],['photocentre',CP]]);
+legend(g, X0+w-m-4, Y0+t+14, [['M1',C1],['M2',C2],['photocentre',CP]]);
 g.strokeStyle = '#f00'; g.beginPath(); g.moveTo(cx-5,cy); g.lineTo(cx+5,cy); g.moveTo(cx,cy-5); g.lineTo(cx,cy+5); g.stroke();
 const s = rstate(ph, p), cur = [s.x, s.y*ci];
 for (const [f,col] of [[f1,C1],[f2,C2],[fp,CP]]){
@@ -319,116 +385,59 @@ g.stroke(); g.globalAlpha = 1;
 g.fillStyle = col; g.beginPath(); g.arc(cx+f*cur[0]*sc, cy-f*cur[1]*sc, col === CP ? 3 : 4, 0, 2*Math.PI); g.fill();
 }
 }
-function draw(g, W, H, ph, p){
-const PH = panelH(p);
-g.fillStyle = '#000'; g.fillRect(0,0,W,H+PH);
-if (PH){
-const pw = p.rv && p.ast ? W/2 : W;
-let x0 = 0;
-if (p.rv){ rvPanel(g, x0, H, pw, PH, ph, p); x0 += pw; }
-if (p.ast) astPanel(g, x0, H, pw, PH, ph, p);
-g.strokeStyle = '#222'; g.beginPath(); g.moveTo(0, H+.5); g.lineTo(W, H+.5); g.stroke();
+// Illustrative SB2 spectrum: each star contributes the same line list, Doppler shifted by its RV,
+// weighted by its luminosity (L ∝ M³). Shifts are exaggerated for visibility.
+function drawSpec(g, [X0,Y0,w,h], ph, p){
+const q = p.q, q3 = q*q*q, [f1,f2] = fac(q), l = 34, r = 8, t = 24, bt = 18, pw = w-l-r, hh = h-t-bt;
+const w1 = 1/(1+q3), w2 = q3/(1+q3), v = rstate(ph, p).v, K = 0.03, sig = 0.007;
+const d1 = K*f1*v, d2 = K*f2*v;                // shifts as fraction of the plotted range
+const prof = (x, d) => { let s = 1; for (const [x0,dep] of LINES){ const u = (x-x0-d)/sig; s -= dep*Math.exp(-u*u/2); } return s; };
+const fmin = 0.3, X = s => X0+l+s*pw, Y = f => Y0+t + (1-f)/(1.05-fmin)*hh + 0.05/(1.05-fmin)*hh;
+g.strokeStyle = FR; g.lineWidth = 1; g.strokeRect(X0+l+.5, Y0+t+.5, pw, hh);
+label(g, 'Simulated SB2 spectrum (illustrative)', X0+l, Y0+14, '#ddd');
+legend(g, X0+w-r, Y0+14, [['M1',C1],['M2',C2]]);
+label(g, '1', X0+l-3, Y(1)+4, TX, 'right');
+label(g, 'wavelength →', X(.5), Y0+h-4, TX, 'center');
+g.setLineDash([2,4]); g.strokeStyle = '#555';
+for (const [x0] of LINES){ g.beginPath(); g.moveTo(X(x0), Y0+t); g.lineTo(X(x0), Y0+t+hh); g.stroke(); }
+g.setLineDash([]);
+// component contributions (scaled by light fraction) and their line markers
+for (const [d,wt,col] of [[d1,w1,C1],[d2,w2,C2]]){
+g.strokeStyle = col; g.globalAlpha = 0.45; g.lineWidth = 1; g.beginPath();
+for (let i = 0; i <= pw; i++){ const s = i/pw, f = 1 - wt*(1-prof(s,d)); i ? g.lineTo(X(s),Y(f)) : g.moveTo(X(s),Y(f)); }
+g.stroke(); g.globalAlpha = 1;
+if (wt > 0.002){ g.fillStyle = col; for (const [x0] of LINES){ g.fillRect(X(x0+d)-1, Y0+t+2, 2, 7); } }
 }
-g.save(); g.beginPath(); g.rect(0,0,W,H); g.clip();
-drawOrbit(g, W, H, ph, p);
-g.restore();
-}
-function drawOrbit(g, W, H, ph, p){
-const cx = W/2, cy = H/2, a = p.scale, e = p.e, q = p.q;
-const ci = Math.cos(p.inc*Math.PI/180), b = a*Math.sqrt(1-e*e);
-const f1 = -q/(1+q), f2 = 1/(1+q);
-const rel = E => [a*(Math.cos(E)-e), b*Math.sin(E)];
-if (p.orb){
-g.strokeStyle = '#a00'; g.lineWidth = 1;
-for (const f of [f1,f2]){
-g.beginPath();
-for (let k = 0; k <= 240; k++){
-const [x,y] = rel(2*Math.PI*k/240), X = cx + f*x, Y = cy - f*y*ci;
-k ? g.lineTo(X,Y) : g.moveTo(X,Y);
-}
+// combined spectrum
+g.strokeStyle = '#fff'; g.lineWidth = 1.5; g.beginPath();
+for (let i = 0; i <= pw; i++){ const s = i/pw, f = w1*prof(s,d1) + w2*prof(s,d2); i ? g.lineTo(X(s),Y(f)) : g.moveTo(X(s),Y(f)); }
 g.stroke();
 }
+function drawLC(g, [X0,Y0,w,h], ph, p){
+const l = 44, r = 8, t = 24, bt = 18, pw = w-l-r, hh = h-t-bt, N = 1000, F = [];
+for (let k = 0; k <= N; k++) F.push(flux(rstate(k/N, p), p));
+const fmin = Math.min(...F), lo = fmin > 0.995 ? 0.99 : fmin - 0.08*(1-fmin), hi = 1 + 0.08*(1-lo);
+const X = s => X0+l+s*pw, Y = f => Y0+t + (hi-f)/(hi-lo)*hh;
+g.strokeStyle = FR; g.lineWidth = 1; g.strokeRect(X0+l+.5, Y0+t+.5, pw, hh);
+label(g, 'Light curve (uniform discs, L ∝ M³)', X0+l, Y0+14, '#ddd');
+label(g, '1', X0+l-3, Y(1)+4, TX, 'right');
+if (fmin < 0.995) label(g, fmin.toFixed(3), X0+l-3, Y(fmin)+4, TX, 'right');
+label(g, '0', X(0), Y0+h-4, TX, 'left'); label(g, 'phase', X(.5), Y0+h-4, TX, 'center'); label(g, '1', X(1), Y0+h-4, TX, 'right');
+g.strokeStyle = '#fff'; g.lineWidth = 1.5; g.beginPath();
+F.forEach((f,k) => { const xx = X(k/N), yy = Y(f); k ? g.lineTo(xx,yy) : g.moveTo(xx,yy); });
+g.stroke();
+const fc = flux(rstate(ph, p), p);
+g.strokeStyle = '#777'; g.lineWidth = 1; g.beginPath(); g.moveTo(X(ph), Y0+t); g.lineTo(X(ph), Y0+t+hh); g.stroke();
+g.fillStyle = CP; g.beginPath(); g.arc(X(ph), Y(fc), 4, 0, 2*Math.PI); g.fill();
 }
-if (p.com){
-g.strokeStyle = '#f00'; g.lineWidth = 1.5; g.beginPath();
-g.moveTo(cx-6,cy); g.lineTo(cx+6,cy); g.moveTo(cx,cy-6); g.lineTo(cx,cy+6); g.stroke();
-}
-const [x,y] = rel(kepler(2*Math.PI*ph, e));
-const r1 = p.rad, r2 = p.msz ? p.rad*Math.cbrt(q) : p.rad;
-const tint = p.rv || p.ast;   // colour-code stars to match the panels
-for (const [f,r,col] of [[f1,r1,C1],[f2,r2,C2]]){
-g.fillStyle = tint ? col : '#fff';
-g.beginPath(); g.arc(cx+f*x, cy-f*y*ci, Math.max(r,0.75), 0, 2*Math.PI); g.fill();
-}
-}
-// ---------- GIF encoder ----------
-function buildPalette(frames){
-const hist = new Uint32Array(32768);
-for (const d of frames) for (let i = 0; i < d.length; i += 4)
-hist[((d[i]>>3)<<10)|((d[i+1]>>3)<<5)|(d[i+2]>>3)]++;
-const keys = [];
-for (let k = 0; k < 32768; k++) if (hist[k]) keys.push(k);
-keys.sort((x,y) => hist[y]-hist[x]);
-const c = v => (v<<3)|(v>>2);
-const pal = keys.slice(0,256).map(k => [c(k>>10), c((k>>5)&31), c(k&31)]);
-while (pal.length < 256) pal.push([0,0,0]);
-return pal;
-}
-function indexFrame(d, pal, lut){
-const n = d.length/4, out = new Uint8Array(n);
-for (let i = 0, j = 0; j < n; i += 4, j++){
-const k = ((d[i]>>3)<<10)|((d[i+1]>>3)<<5)|(d[i+2]>>3);
-let v = lut[k];
-if (v < 0){
-const r = (k>>10)<<3, gg = ((k>>5)&31)<<3, b = (k&31)<<3;
-let best = 0, bd = 1e9;
-for (let p = 0; p < 256; p++){
-const dr = pal[p][0]-r, dg = pal[p][1]-gg, db = pal[p][2]-b, dd = dr*dr+dg*dg+db*db;
-if (dd < bd){ bd = dd; best = p; }
-}
-v = lut[k] = best;
-}
-out[j] = v;
-}
-return out;
-}
-function lzw(idx, minCode){
-const clear = 1<<minCode, eoi = clear+1, out = [];
-let size = minCode+1, next = eoi+1, dict = new Map(), cur = 0, nb = 0;
-const emit = c => { cur |= c<<nb; nb += size; while (nb >= 8){ out.push(cur&255); cur >>>= 8; nb -= 8; } };
-emit(clear);
-let pre = idx[0];
-for (let i = 1; i < idx.length; i++){
-const k = idx[i], key = (pre<<8)|k, v = dict.get(key);
-if (v !== undefined){ pre = v; continue; }
-emit(pre);
-if (next === 4096){ emit(clear); dict = new Map(); size = minCode+1; next = eoi+1; }
-else { if (next >= (1<<size)) size++; dict.set(key, next++); }
-pre = k;
-}
-emit(pre); emit(eoi);
-if (nb > 0) out.push(cur&255);
-return out;
-}
-function encodeGIF(W, H, pal, frames, delay){
-const b = [];
-const s = str => { for (const ch of str) b.push(ch.charCodeAt(0)); };
-const w16 = v => b.push(v&255, (v>>8)&255);
-s('GIF89a'); w16(W); w16(H); b.push(0xF7, 0, 0);
-for (const c of pal) b.push(c[0], c[1], c[2]);
-b.push(0x21,0xFF,0x0B); s('NETSCAPE2.0'); b.push(3,1,0,0,0);
-for (const f of frames){
-b.push(0x21,0xF9,4,0); w16(delay); b.push(0,0);
-b.push(0x2C); w16(0); w16(0); w16(W); w16(H); b.push(0, 8);
-const data = lzw(f, 8);
-for (let i = 0; i < data.length; i += 255){
-const n = Math.min(255, data.length-i); b.push(n);
-for (let j = 0; j < n; j++) b.push(data[i+j]);
-}
-b.push(0);
-}
-b.push(0x3B);
-return new Uint8Array(b);
+function draw(g, ph, p){
+const L = layout(p);
+g.fillStyle = '#000'; g.fillRect(0,0,p.W,L.total);
+drawOrbit(g, L.orbit, ph, p);
+if (L.rv) drawRV(g, L.rv, ph, p);
+if (L.ast) drawAst(g, L.ast, ph, p);
+if (L.lc) drawLC(g, L.lc, ph, p);
+if (L.spec) drawSpec(g, L.spec, ph, p);
 }
 // ---------- component ----------
 class OrbitAnimator extends HTMLElement {
@@ -439,15 +448,14 @@ root.innerHTML = `<style>${CSS}</style>${HTML}`;
 const $ = sel => root.querySelector(sel);
 this.$ = $; this.cv = $('canvas'); this.ctx = this.cv.getContext('2d');
 const A = (n, d) => this.hasAttribute(n) ? this.getAttribute(n) : d;
-const init = {q:A('q',1), e:A('e',0.5), inc:A('inclination',40), scale:A('scale',230), rad:A('radius',14),
-W:A('width',400), H:A('height',200), per:A('period',3), nf:A('frames',60)};
+const q0 = Math.min(1, Math.max(1e-6, +A('q',1) || 1));
+const init = {lq:Math.log10(q0), e:A('e',0.5), inc:A('inclination',40), scale:A('scale',230), rad:A('radius',14),
+W:A('width',400), H:A('height',200), per:A('period',3)};
 for (const [k,v] of Object.entries(init)) $(`[data-k=${k}]`).value = v;
-$('[data-k=orb]').checked = !this.hasAttribute('no-orbits');
-$('[data-k=com]').checked = !this.hasAttribute('no-com');
-$('[data-k=msz]').checked = this.hasAttribute('mass-size');
-$('[data-k=rv]').checked = this.hasAttribute('rv');
-$('[data-k=ast]').checked = this.hasAttribute('astrometry');
-if (A('controls','true') === 'false') { $('.panel').hidden = true; }
+const chk = {orb:!this.hasAttribute('no-orbits'), com:!this.hasAttribute('no-com'), msz:this.hasAttribute('mass-size'),
+rv:this.hasAttribute('rv'), ast:this.hasAttribute('astrometry'), lc:this.hasAttribute('lightcurve'), spec:this.hasAttribute('spectrum')};
+for (const [k,v] of Object.entries(chk)) $(`[data-k=${k}]`).checked = v;
+if (A('controls','true') === 'false') $('.panel').hidden = true;
 this.playing = true; this.t0 = performance.now(); this.phase0 = 0; this.prevPer = +init.per;
 for (const k of Object.keys(FMT)){
 const el = $(`[data-k=${k}]`), o = $(`[data-o=${k}]`), upd = () => o.textContent = FMT[k](el.value);
@@ -462,17 +470,15 @@ const now = performance.now();
 if (this.playing) this.phase0 = this._phase(now, this.params().per); else this.t0 = now;
 this.playing = !this.playing; $('.play').textContent = this.playing ? 'Pause' : 'Play';
 };
-$('.mk').onclick = () => this.makeGIF();
 this._start();
 }
 disconnectedCallback(){ cancelAnimationFrame(this._raf); }
 _phase(now, per){ return (this.phase0 + (now - this.t0)/1000/per) % 1; }
 _start(){
 const loop = now => {
-const p = this.params();
-const TH = p.H + panelH(p);
+const p = this.params(), TH = layout(p).total;
 if (this.cv.width !== p.W || this.cv.height !== TH){ this.cv.width = p.W; this.cv.height = TH; }
-draw(this.ctx, p.W, p.H, this.playing ? this._phase(now, p.per) : this.phase0, p);
+draw(this.ctx, this.playing ? this._phase(now, p.per) : this.phase0, p);
 this._raf = requestAnimationFrame(loop);
 };
 this._raf = requestAnimationFrame(loop);
@@ -480,47 +486,9 @@ this._raf = requestAnimationFrame(loop);
 params(){
 const v = k => this.$(`[data-k=${k}]`), n = k => +v(k).value, c = k => v(k).checked;
 const clamp = (x, d) => Math.max(50, Math.min(1200, Math.round(x || d)));
-return {q:n('q'), e:n('e'), inc:n('inc'), scale:n('scale'), rad:n('rad'),
-orb:c('orb'), com:c('com'), msz:c('msz'), rv:c('rv'), ast:c('ast'),
-W:clamp(n('W'),400), H:clamp(n('H'),200), per:n('per'), nf:n('nf')};
-}
-async makeGIF(){
-const $ = this.$, p = this.params(), st = $('.status'), btn = $('.mk'), dl = $('.dl');
-const tick = () => new Promise(r => setTimeout(r));
-btn.disabled = true; dl.hidden = true;
-try {
-const TH = p.H + panelH(p);
-const c = document.createElement('canvas'); c.width = p.W; c.height = TH;
-const g = c.getContext('2d', {willReadFrequently:true}), raw = [];
-for (let i = 0; i < p.nf; i++){
-draw(g, p.W, p.H, i/p.nf, p);
-raw.push(g.getImageData(0,0,p.W,TH).data);
-if (i % 10 === 0){ st.textContent = `Rendering frame ${i+1} / ${p.nf}`; await tick(); }
-}
-const pal = buildPalette(raw), lut = new Int16Array(32768).fill(-1), idx = [];
-for (let i = 0; i < raw.length; i++){
-idx.push(indexFrame(raw[i], pal, lut));
-if (i % 10 === 0){ st.textContent = `Quantising frame ${i+1} / ${p.nf}`; await tick(); }
-}
-st.textContent = 'Encoding…'; await tick();
-const delay = Math.max(2, Math.round(100*p.per/p.nf));
-const bytes = encodeGIF(p.W, TH, pal, idx, delay);
-if (this._url) URL.revokeObjectURL(this._url);
-this._url = URL.createObjectURL(new Blob([bytes], {type:'image/gif'}));
-$('.out img').src = this._url; $('.out').style.display = 'block';
-const name = `orbit_q${p.q.toFixed(2)}_e${p.e.toFixed(2)}.gif`, blob = new Blob([bytes], {type:'image/gif'});
-dl.href = this._url; dl.download = name; dl.hidden = false;
-dl.onclick = ev => {
-if (!DL) return;                      // normal page: the link downloads
-ev.preventDefault();                  // inside a Claude artifact: use its download prompt
-DL.save({filename: name, data: blob}).catch(() => { st.textContent = 'Download cancelled or unavailable; right-click the GIF to save it.'; });
-};
-st.textContent = `${p.W}×${TH}, ${p.nf} frames, ${delay*10} ms/frame (period ${(delay*p.nf/100).toFixed(2)} s), ${(bytes.length/1024).toFixed(0)} KB`;
-this.dispatchEvent(new CustomEvent('gif', {detail:{url:this._url, bytes}}));
-} catch (err){
-st.textContent = 'Failed: ' + (err && err.message || err);
-}
-btn.disabled = false;
+return {q:10**n('lq'), e:n('e'), inc:n('inc'), scale:n('scale'), rad:n('rad'),
+orb:c('orb'), com:c('com'), msz:c('msz'), rv:c('rv'), ast:c('ast'), lc:c('lc'), spec:c('spec'),
+W:clamp(n('W'),400), H:clamp(n('H'),200), per:n('per')};
 }
 }
 if (!customElements.get('orbit-animator')) customElements.define('orbit-animator', OrbitAnimator);
@@ -528,14 +496,12 @@ if (!customElements.get('orbit-animator')) customElements.define('orbit-animator
 </script>
 
 <p>
-Therefore, studying exoplanets, requires understanding <i>binaries</i>
-(orbital motion and/or eclipses). only very recently (21<sup>st</sup> century) we
-have started <i>imaging</i> exoplanets by blocking the light of their host
-star, and with <i>JWST</i> take <i>spectra</i> of light from said host star
-filtering through the exoplanet's atmosphere. In both cases,
-understanding extremely well the host star (its light, its
-variability) is key to be able to find and study the planet(s)
-orbiting it!
+Only very recently (21<sup>st</sup> century) we have started <i>imaging</i> exoplanets
+by blocking the light of their host star, and with <i>JWST</i> take <i>spectra</i>
+of light from said host star filtering through the exoplanet's
+atmosphere. In both cases, understanding extremely well the host star
+(its light, its variability) is key to be able to find and study the
+planet(s) orbiting it!
 </p>
 
 <p>
@@ -739,11 +705,10 @@ Top Hat:
 <h3 id="51-pegasi-b"><a href="#51-pegasi-b">51 Pegasi B</a></h3>
 <div class="outline-text-3" id="text-org-element-6">
 <p>
-1995: 51 Pegasi b (<a href="https://www.nobelprize.org/prizes/physics/2019/summary/">2019 Physics Nobel Prize in Physics</a>, which notably
-did <i>not</i> consider planets around pulsars for the <i>first</i> planet
-detection!)
+1995: 51 Pegasi b was discovered through radial velocity variations of
+the host star 51 Pegasi, a Sun-like star! This won the <a href="https://www.nobelprize.org/prizes/physics/2019/summary/">2019 Physics
+Nobel Prize in Physics</a>.
 </p>
-
 
 
 <figure id="org-element-7">
@@ -752,6 +717,13 @@ detection!)
 <figcaption><span class="figure-number">Figure 2: </span>Radial velocity as a function of orbital phase &Phi; detected from the Doppler shift of the spectral lines of 51 Peg. From <a href="https://www.nature.com/articles/Art1">Mayor &amp; Queloz 1995</a>. Note the units: \(\mathrm{m\ s^{-1}}\), today a factor of \(\sim100\times\) better if possible.</figcaption>
 </figure>
 
+
+<p>
+Note the nomenclature: this planet was discovered around the star 51
+Pegasi, and was thus called <code>same-as-the-host-star-star</code> + <code>b</code>: the
+initial signal suggested and object of <i>planet-sized mass</i> perturbing
+the orbit of the star.
+</p>
 
 <p>
 On this planet, the whole <i>year</i> (time it takes to go around the star 51
@@ -767,13 +739,6 @@ mass of the system from the geometric center of the star.
 
 <figcaption><span class="figure-number">Figure 3: </span>51 Pegasi b compared to Jupiter and the Sun.</figcaption>
 </figure>
-
-<p>
-Note the nomenclature: this planet was discovered around the star 51
-Pegasi, and was thus called <code>same-as-the-host-star-star</code> + <code>b</code>: the
-initial signal suggested and object of <i>planet-sized mass</i> perturbing
-the orbit of the star.
-</p>
 </div>
 <div id="outline-container-a-gas-giant-so-close-to-the-star" class="outline-4">
 <h4 id="a-gas-giant-so-close-to-the-star"><a href="#a-gas-giant-so-close-to-the-star">A gas giant so close to the star?!</a></h4>
@@ -805,62 +770,99 @@ bulk of the H<sub>2</sub>O on Earth).
 </div>
 </div>
 </div>
-<div id="outline-container-from-individual-planets-to-populations" class="outline-3">
-<h3 id="from-individual-planets-to-populations"><a href="#from-individual-planets-to-populations">From individual planets to populations</a></h3>
+<div id="outline-container-eclipsing" class="outline-3">
+<h3 id="eclipsing"><a href="#eclipsing">Eclipsing</a></h3>
 <div class="outline-text-3" id="text-org-element-11">
+
+<figure id="org-element-12">
+<img src="images/eclipsing_exoplanet.png" alt="eclipsing_exoplanet.png" width="100%">
+
+<figcaption><span class="figure-number">Figure 4: </span>Normalized light curve of the star HD 209458 when the exoplanet transits along the line of sight, from <a href="https://scixplorer.org/abs/2000ApJ...529L..45C/abstract">Charbonneau et al. 2000</a>.</figcaption>
+</figure>
+
+<p>
+<a href="https://scixplorer.org/abs/2000ApJ...529L..45C/abstract">First exoplanets seen through an eclipse</a>: this was already known
+through radial velocity variations, and the eclipses requires 1%
+precision photometry to be detected.
+</p>
+</div>
+</div>
+<div id="outline-container-exoplanet-discoveries-in-the-space-era" class="outline-3">
+<h3 id="exoplanet-discoveries-in-the-space-era"><a href="#exoplanet-discoveries-in-the-space-era">Exoplanet discoveries in the space era</a></h3>
+<div class="outline-text-3" id="text-org-element-13">
+<p>
+Notably, going to space to observe increases dramatically the costs,
+but allows to avoid all the effects of the atmosphere. Space-based
+missions dedicated to exoplanet searches have been flying since the
+90s. The scientific efforts have now moved from planet discovery to
+planet <i>characterization</i>
+</p>
+
 <ul class="org-ul">
 <li>Kepler</li>
 <li>TESS</li>
+<li><i>Gaia</i></li>
+<li>The future: Plato</li>
 </ul>
 </div>
-</div>
-<div id="outline-container-month-old-candidates-from-i-gaia-i-dr4" class="outline-3">
-<h3 id="month-old-candidates-from-i-gaia-i-dr4"><a href="#month-old-candidates-from-i-gaia-i-dr4">Month-old candidates from <i>Gaia</i> DR4</a></h3>
-<div class="outline-text-3" id="text-org-element-12">
+<div id="outline-container-month-old-candidates-from-i-gaia-i-dr4" class="outline-4">
+<h4 id="month-old-candidates-from-i-gaia-i-dr4"><a href="#month-old-candidates-from-i-gaia-i-dr4">Month-old candidates from <i>Gaia</i> DR4</a></h4>
+<div class="outline-text-4" id="text-org-element-14">
 <ul class="org-ul">
 <li>Gaia DR4!</li>
 </ul>
 </div>
 </div>
-</div>
-<div id="outline-container-to-find-planets-look-for-their-impact-on-the-host-star" class="outline-2">
-<h2 id="to-find-planets-look-for-their-impact-on-the-host-star"><a href="#to-find-planets-look-for-their-impact-on-the-host-star">To find planets, look for their impact on the host star</a></h2>
-<div class="outline-text-2" id="text-to-find-planets-look-for-their-impact-on-the-host-star">
-</div>
-<div id="outline-container-radial-velocity-variations" class="outline-3">
-<h3 id="radial-velocity-variations"><a href="#radial-velocity-variations">Radial velocity variations</a></h3>
-</div>
-
-<div id="outline-container-eclipses" class="outline-3">
-<h3 id="eclipses"><a href="#eclipses">Eclipses</a></h3>
-</div>
-
-<div id="outline-container-astrometric-wobble" class="outline-3">
-<h3 id="astrometric-wobble"><a href="#astrometric-wobble">Astrometric wobble</a></h3>
+<div id="outline-container-llm-generated-discovery" class="outline-4">
+<h4 id="llm-generated-discovery"><a href="#llm-generated-discovery">LLM-generated discovery</a></h4>
+<div class="outline-text-4" id="text-org-element-15">
+<p>
+A recent <i>preprint</i> (that is a piece of text formatted like a scientific
+article, but yet to be accepted by a peer reviewed journal) appeared
+recently,
+</p>
 </div>
 </div>
-<div id="outline-container-types-of-planets" class="outline-2">
-<h2 id="types-of-planets"><a href="#types-of-planets">Types of planets</a></h2>
-<div class="outline-text-2" id="text-types-of-planets">
 </div>
-<div id="outline-container-super-earths" class="outline-3">
-<h3 id="super-earths"><a href="#super-earths">Super-Earths</a></h3>
 </div>
-
-<div id="outline-container-mini-neptunes" class="outline-3">
-<h3 id="mini-neptunes"><a href="#mini-neptunes">Mini-Neptunes</a></h3>
+<div id="outline-container-from-individual-planets-to-populations" class="outline-2">
+<h2 id="from-individual-planets-to-populations"><a href="#from-individual-planets-to-populations">From individual planets to populations</a></h2>
+<div class="outline-text-2" id="text-org-element-16">
+<ul class="org-ul">
+<li>Kepler</li>
+<li>TESS</li>
+</ul>
 </div>
-
-<div id="outline-container-hot-jupiters" class="outline-3">
-<h3 id="hot-jupiters"><a href="#hot-jupiters">Hot-Jupiters</a></h3>
+<div id="outline-container-types-of-planets" class="outline-3">
+<h3 id="types-of-planets"><a href="#types-of-planets">Types of planets</a></h3>
+<div class="outline-text-3" id="text-types-of-planets">
+</div>
+<div id="outline-container-super-earths" class="outline-4">
+<h4 id="super-earths"><a href="#super-earths">Super-Earths</a></h4>
 </div>
 
-<div id="outline-container-free-floating-planets" class="outline-3">
-<h3 id="free-floating-planets"><a href="#free-floating-planets">Free-floating planets</a></h3>
+<div id="outline-container-mini-neptunes" class="outline-4">
+<h4 id="mini-neptunes"><a href="#mini-neptunes">Mini-Neptunes</a></h4>
+</div>
+
+<div id="outline-container-hot-jupiters" class="outline-4">
+<h4 id="hot-jupiters"><a href="#hot-jupiters">Hot-Jupiters</a></h4>
 </div>
 </div>
-<div id="outline-container-characterizing-distributions" class="outline-2">
-<h2 id="characterizing-distributions"><a href="#characterizing-distributions">Characterizing distributions</a></h2>
+<div id="outline-container-characterizing-distributions" class="outline-3">
+<h3 id="characterizing-distributions"><a href="#characterizing-distributions">Characterizing distributions</a></h3>
+<div class="outline-text-3" id="text-org-element-17">
+
+<figure id="org-element-18">
+<img src="./images/Exoplanet_types-summary.jpeg" alt="Exoplanet_types-summary.jpeg" width="100%">
+
+<figcaption><span class="figure-number">Figure 5: </span>NASA infographic sumarizing known exoplanet categories.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div id="outline-container-free-floating-planets" class="outline-2">
+<h2 id="free-floating-planets"><a href="#free-floating-planets">Free-floating planets</a></h2>
 </div>
 
 <div id="outline-container-planetary-atmospheres" class="outline-2">
