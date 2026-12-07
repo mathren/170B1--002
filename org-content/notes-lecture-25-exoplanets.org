@@ -620,10 +620,26 @@ As an example: HD224810 is an exoplanet orbiting a /binary star/ with a
 - On this planet, would the two stars ever appear far away on the sky?
 :end:
 
+
+/Gaia/ detects planets thanks to its extremely precise photometry (light
+curves during planets transits), and astrometry (astrometric wobble)
+
+#+HTML: <iframe width="560" height="315" src="https://www.youtube.com/embed/St8x_6jH_lI?si=QWvR8kvF_Ft4GCs9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 *** LLM-generated discovery
-A recent /preprint/ (that is a piece of text formatted like a scientific
+A [[https://arxiv.org/abs/2610.28575][recent]] /preprint/ (that is a piece of text formatted like a scientific
 article, but yet to be accepted by a peer reviewed journal) appeared
-recently,
+recently and was then withdrawn with one of many announcements of an
+automated AI discovery of a planet in a publicly available dataset (in
+this case from TESS).
+
+These submissions are now flooding journals, and are of questionable
+value (/we know of thousands of exoplanets, why is this one
+important?/). To me, they misinterpret the process of science --
+missing the /conversation/ among a community of scientists that aims at
+generating new /understanding/ and should not be reduced to a race to
+claims/records.
+
 
 * From individual planets to populations
 - Kepler
