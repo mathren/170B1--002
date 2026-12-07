@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- 2026-12-06 Sun 19:37 -->
+<!-- 2026-12-06 Sun 21:41 -->
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>ASTR170 Exoplanets</title>
@@ -138,11 +138,11 @@
 Top Hat:
 </p>
 <ul class="org-ul">
-<li>Q1: definition of planet</li>
+<li>Q1: Kepler laws</li>
 <li>Q2: orbit/CM (RV and astrometry)</li>
 </ul>
-<div id="outline-container-history-of-exoplanet-discoveries" class="outline-2">
-<h2 id="history-of-exoplanet-discoveries"><a href="#history-of-exoplanet-discoveries">History of exoplanet discoveries</a></h2>
+<div id="outline-container-exoplanet-discoveries" class="outline-2">
+<h2 id="exoplanet-discoveries"><a href="#exoplanet-discoveries">Exoplanet discoveries</a></h2>
 <div class="outline-text-2" id="text-org-element-1">
 <p>
 The discovery of planets orbiting stars other than the Sun, although
@@ -524,6 +524,7 @@ research field!
 <figcaption><span class="figure-number">Figure 1: </span>Artist impression of planets around a pulsar, with a beam of radiation. The planet in the foreground is depicted with a stron aurora: pulsars have strong magnetic fields (causing the beaming radiation).</figcaption>
 </figure>
 
+
 <div class="org-drawer-container">
   <button class="org-drawer-toggle" onclick="toggleDrawer('drawer-Recall-1')">Recall ▼</button>
   <div id="drawer-Recall-1" class="org-drawer-content" style="display: none;"><p>
@@ -785,11 +786,60 @@ bulk of the H<sub>2</sub>O on Earth).
 through radial velocity variations, and the eclipses requires 1%
 precision photometry to be detected.
 </p>
+
+<p>
+Much like for an <i>eclipsing</i> binary star, the depth and duration of the
+eclipses tell something about the surface properties of the two stars,
+we can learn about the planet size in <i>radius</i> from the depth of the
+eclipses. From the timing of the eclipses, and more in general the
+orbital period, we can constrain the masses.
+</p>
+
+
+<figure id="org-element-13">
+<img src="images/trappist.png" alt="trappist.png" width="100%">
+
+<figcaption><span class="figure-number">Figure 5: </span>The <a href="https://en.wikipedia.org/wiki/TRAPPIST-1">TRAPPIST-1</a> system is made of an M dwarf star with 7 planets with \(R\simeq R_{\rm Earth}\) within its <i>habitable zone</i>.</figcaption>
+</figure>
+
+<p>
+In the system above, the central star is an M dwarf, cooler in
+temperature and less bright than the Sun: the distance at which a
+rocky planet can have liquid H<sub>2</sub>O at the surface (so-called <i>habitable
+zone</i>) is much closer in!
+</p>
+
+
+<figure id="org-element-14">
+<img src="./images/trappist-1-size.jpg" alt="trappist-1-size.jpg" width="50%">
+
+<figcaption><span class="figure-number">Figure 6: </span>Size of the Trappist 1 system to scale with the solar system.</figcaption>
+</figure>
+</div>
+</div>
+<div id="outline-container-direct-imaging" class="outline-3">
+<h3 id="direct-imaging"><a href="#direct-imaging">Direct imaging</a></h3>
+<div class="outline-text-3" id="text-org-element-15">
+<p>
+For sufficiently wide orbits, we can block the light of the star with
+a <i>coronograph</i>, and directly image the planets. We can also use more
+advanced techniques to look for planets in the "residuals" in the
+differences between images o the same source with the telescope
+oriented differently: the <a href="notes-lecture-10-telescopes.html#org-element-16">point spread function</a> rotates with the
+telescope, the actual source (planet) does not!
+</p>
+
+
+<figure id="org-element-17">
+<img src="images/direct_imaging.png" alt="direct_imaging.png" width="100%">
+
+<figcaption><span class="figure-number">Figure 7: </span>Direct imaging of 4 planets around the star obscured by the coronograph.</figcaption>
+</figure>
 </div>
 </div>
 <div id="outline-container-exoplanet-discoveries-in-the-space-era" class="outline-3">
 <h3 id="exoplanet-discoveries-in-the-space-era"><a href="#exoplanet-discoveries-in-the-space-era">Exoplanet discoveries in the space era</a></h3>
-<div class="outline-text-3" id="text-org-element-13">
+<div class="outline-text-3" id="text-org-element-18">
 <p>
 Notably, going to space to observe increases dramatically the costs,
 but allows to avoid all the effects of the atmosphere. Space-based
@@ -807,12 +857,12 @@ planet <i>characterization</i>
 </div>
 <div id="outline-container-month-old-candidates-from-i-gaia-i-dr4" class="outline-4">
 <h4 id="month-old-candidates-from-i-gaia-i-dr4"><a href="#month-old-candidates-from-i-gaia-i-dr4">Month-old candidates from <i>Gaia</i> DR4</a></h4>
-<div class="outline-text-4" id="text-org-element-14">
+<div class="outline-text-4" id="text-org-element-19">
 
-<figure id="org-element-15">
+<figure id="org-element-20">
 <img src="./images/GaiaDR4_infographic_exoplanets_small.png" alt="GaiaDR4_infographic_exoplanets_small.png" width="100%">
 
-<figcaption><span class="figure-number">Figure 5: </span><i>Gaia</i> 4<sup>th</sup> Data release (DR4) infographics on the exoplanet discovery, this is a week old only as of typing!</figcaption>
+<figcaption><span class="figure-number">Figure 8: </span><i>Gaia</i> 4<sup>th</sup> Data release (DR4) infographics on the exoplanet discovery, this is a week old only as of typing!</figcaption>
 </figure>
 
 
@@ -848,7 +898,7 @@ curves during planets transits), and astrometry (astrometric wobble)
 </div>
 <div id="outline-container-llm-generated-discovery" class="outline-4">
 <h4 id="llm-generated-discovery"><a href="#llm-generated-discovery">LLM-generated discovery</a></h4>
-<div class="outline-text-4" id="text-org-element-16">
+<div class="outline-text-4" id="text-org-element-21">
 <p>
 A <a href="https://arxiv.org/abs/2610.28575">recent</a> <i>preprint</i> (that is a piece of text formatted like a scientific
 article, but yet to be accepted by a peer reviewed journal) appeared
@@ -871,7 +921,7 @@ claims/records.
 </div>
 <div id="outline-container-from-individual-planets-to-populations" class="outline-2">
 <h2 id="from-individual-planets-to-populations"><a href="#from-individual-planets-to-populations">From individual planets to populations</a></h2>
-<div class="outline-text-2" id="text-org-element-17">
+<div class="outline-text-2" id="text-org-element-22">
 <ul class="org-ul">
 <li>Kepler</li>
 <li>TESS</li>
@@ -880,13 +930,11 @@ claims/records.
 
 
 
-<figure id="org-element-18">
+<figure id="org-element-23">
 <img src="images/exoplanets-discovery-year.png" alt="exoplanets-discovery-year.png" width="100%">
 
-<figcaption><span class="figure-number">Figure 6: </span>Cumulative distribution of exoplanet discovered per year with various methods. The two big jumps correspond to data releases from space missions adding a large number of planets at once.</figcaption>
+<figcaption><span class="figure-number">Figure 9: </span>Cumulative distribution of exoplanet discovered per year with various methods. The two big jumps correspond to data releases from space missions adding a large number of planets at once.</figcaption>
 </figure>
-
-
 
 <p>
 Nasa maintains a public <a href="https://exoplanetarchive.ipac.caltech.edu/">archive of all known exoplanets</a>, to date we
@@ -897,12 +945,12 @@ can generate there plots of the distributions (<a href="https://exoplanetarchive
 </div>
 <div id="outline-container-types-of-planets" class="outline-3">
 <h3 id="types-of-planets"><a href="#types-of-planets">Types of planets</a></h3>
-<div class="outline-text-3" id="text-org-element-19">
+<div class="outline-text-3" id="text-org-element-24">
 
-<figure id="org-element-20">
+<figure id="org-element-25">
 <img src="./images/mpe_exoplanets.png" alt="mpe_exoplanets.png" width="100%">
 
-<figcaption><span class="figure-number">Figure 7: </span>Distribution of exoplanets known. Size of the dots \(\propto e\), color is the discovery method.</figcaption>
+<figcaption><span class="figure-number">Figure 10: </span>Distribution of exoplanets known. Size of the dots \(\propto e\), color is the discovery method.</figcaption>
 </figure>
 </div>
 <div id="outline-container-super-earths" class="outline-4">
@@ -919,12 +967,12 @@ can generate there plots of the distributions (<a href="https://exoplanetarchive
 </div>
 <div id="outline-container-characterizing-distributions" class="outline-3">
 <h3 id="characterizing-distributions"><a href="#characterizing-distributions">Characterizing distributions</a></h3>
-<div class="outline-text-3" id="text-org-element-21">
+<div class="outline-text-3" id="text-org-element-26">
 
-<figure id="org-element-22">
+<figure id="org-element-27">
 <img src="./images/Exoplanet_types-summary.jpeg" alt="Exoplanet_types-summary.jpeg" width="100%">
 
-<figcaption><span class="figure-number">Figure 8: </span>NASA infographic sumarizing known exoplanet categories.</figcaption>
+<figcaption><span class="figure-number">Figure 11: </span>NASA infographic sumarizing known exoplanet categories.</figcaption>
 </figure>
 </div>
 </div>
