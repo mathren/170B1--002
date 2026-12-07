@@ -748,7 +748,10 @@ claims/records.
 
 * From individual planets to populations
 
- [[https://science.nasa.gov/exoplanets/exoplanet-catalog/][NASA exoplanet catalog]]
+Thanks to the relatively young age of the field of exoplanet research,
+the data have been organized in many easy-to-visualize ways, and [[https://science.nasa.gov/exoplanets/exoplanet-catalog/][NASA
+maintains an up-to-date exoplanet catalog]] with artist impressions,
+infographics, and educational material.
 
 #+CAPTION: Cumulative distribution of exoplanet discovered per year with various methods. The two big jumps correspond to data releases from space missions adding a large number of planets at once.
 [[file:images/exoplanets-discovery-year.png]]
@@ -763,13 +766,23 @@ can generate there plots of the distributions ([[https://exoplanetarchive.ipac.c
 #+CAPTION: Distribution of exoplanets known. Size of the dots $\propto e$, color is the discovery method.
 [[./images/mpe_exoplanets.png]]
 
+With /populations/ of planets, we can start defining /classes/. These are
+typically based on the easiest empirical quantities to measure, namely
+mass (from Kepler's laws and orbital parameters) and radius (if the
+planet is transiting), rather than their chemical composition, which
+is still something we mostly infer indirectly (although see also
+below).
+
+#+CAPTION: Empirical mass-radius scatter plot for confirmed exoplanets.
+[[./images/mass_radius_planets.png]]
+
 *** Super-Earths
 
 *** Mini-Neptunes
 
 *** Hot-Jupiters
 
-** Characterizing distributions
+*** Summary
 
 #+CAPTION: NASA infographic sumarizing known exoplanet categories.
 [[./images/Exoplanet_types-summary.jpeg]]
@@ -777,3 +790,5 @@ can generate there plots of the distributions ([[https://exoplanetarchive.ipac.c
 * Free-floating planets
 
 * Planetary atmospheres
+
+See also [[file:notes-lecture-07-light-matter.org::*A more astrophysical example: exoplanet atmospheres][transmission spectroscopy]].
