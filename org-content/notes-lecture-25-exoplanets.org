@@ -756,10 +756,10 @@ infographics, and educational material.
 #+CAPTION: Cumulative distribution of exoplanet discovered per year with various methods. The two big jumps correspond to data releases from space missions adding a large number of planets at once.
 [[file:images/exoplanets-discovery-year.png]]
 
-Nasa maintains a public [[https://exoplanetarchive.ipac.caltech.edu/][archive of all known exoplanets]], to date we
+Nasa maintains the [[https://exoplanetarchive.ipac.caltech.edu/][data archive of all known exoplanets]], to date we
 have \sim6500 confirmed exoplanets and more than 17000 candidates! You
-can generate there plots of the distributions ([[https://exoplanetarchive.ipac.caltech.edu/HistogramPlot/][histograms]] and
-[[https://exoplanetarchive.ipac.caltech.edu/ScatterPlot/][scatter plots]], the plots below are made with this tool).
+can generate there plots of the distributions ([[https://exoplanetarchive.ipac.caltech.edu/HistogramPlot/][histograms]] and [[https://exoplanetarchive.ipac.caltech.edu/ScatterPlot/][scatter
+plots]], the plots below are made with this tool).
 
 ** Types of planets
 
@@ -776,11 +776,50 @@ below).
 #+CAPTION: Empirical mass-radius scatter plot for confirmed exoplanets. The size of the dots is $\propto P$.
 [[./images/mass_radius_planets.png]]
 
+#+CAPTION: Empirical radius-period scatter plot for confirmed exoplanets. The size of the points is $\propto$ the planet mass.
+[[./images/r_period_mass_planets.png]]
+
+Based on the properties that we can either directly measure or infer
+from the data, it is customary to divide exoplanets in classes
+
+
+#+CAPTION: Among the stars hosting planets, which percentage of planets is of each type
+[[file:images/planets_occurrences.png]]
+
 *** Super-Earths
 
-*** Mini-Neptunes
+See [[https://science.nasa.gov/exoplanets/super-earth/][here]] for a NASA summary.
 
-*** Hot-Jupiters
+With masses between Earth and 10\times he Earth and radii between Earth and
+Neptune, these are typically rocky planets (guessing from their $M(R)$
+relation) which may or may not retain a gas atmosphere.
+
+*** Neptune-like
+
+See [[https://science.nasa.gov/exoplanets/neptune-like/][here]] for a NASA summary.
+
+These are Neptune/Uranus like planets, so gas giants, typically
+orbiting on long periods/large separations. Some have rather small
+masses/radii (mini-Neptunes), some have migrated inward becoming
+"warmer" due to the star's proximity
+
+*** Gas giants
+See [[https://science.nasa.gov/exoplanets/gas-giant/][here]] for a NASA summary.
+
+These are Jupiter/Saturn sized, and while they were /expected/ on large
+orbital separations, they often turn out on short periods (hot
+jupiters, much like 51 Pegasi b). Because of their large mass these
+are often the easiest planets to find (especially if they are on short
+periods).
+
+*** Terrestrial planets
+
+See [[https://science.nasa.gov/exoplanets/terrestrial/][here]] for NASA summary.
+
+Earth-like ($0.5\lesssim r/R_{\rm Earth}\lesssim 2$) rocky planets within
+the habitable zone, these remain the prime target for exobiology
+searches given the analogy with the /only/ planet we know so far hosting
+life.
 
 *** Summary
 
