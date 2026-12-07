@@ -773,7 +773,7 @@ planet is transiting), rather than their chemical composition, which
 is still something we mostly infer indirectly (although see also
 below).
 
-#+CAPTION: Empirical mass-radius scatter plot for confirmed exoplanets.
+#+CAPTION: Empirical mass-radius scatter plot for confirmed exoplanets. The size of the dots is $\propto P$.
 [[./images/mass_radius_planets.png]]
 
 *** Super-Earths
