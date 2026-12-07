@@ -1,0 +1,246 @@
+#+title: ASTR170 Exoplanets
+#+author: Mathieu Renzo
+#+email: mrenzo@arizona.edu
+#+PREVIOUS_PAGE: notes-lecture-23-cosmology.org
+#+NEXT_PAGE: notes-lecture-24-astrobiology.org
+
+*Reading*: Chapter 13, [[https://science.nasa.gov/exoplanets/][relatively up-to-date NASA data]]
+
+Top Hat:
+- Q1: definition of planet
+- Q2: orbit/CM (RV and astrometry)
+
+* History of exoplanet discoveries
+The discovery of planets orbiting stars other than the Sun, although
+long theorized, is a relatively new /empirical/ discovery, with the
+first confirmed exoplanets in the early 1990s.
+
+** To find planets, you need to understand the host star
+
+As we will see, a common /theme/ to find planets is to infer their
+presence from the effect they have on their host star.
+The first effect is that as the planet orbit the star, the star orbits
+the planet.
+
+Therefore, studying exoplanets, requires understanding /binaries/
+(orbital motion and/or eclipses). only very recently (21^{st} century) we
+have started /imaging/ exoplanets by blocking the light of their host
+star, and with /JWST/ take /spectra/ of light from said host star
+filtering through the exoplanet's atmosphere. In both cases
+understanding extremely well the host star is key to be able to find
+and study the planet(s) orbiting it!
+
+Also, note all these rapid developments make exoplanets a very active research field.
+
+
+
+** The first one is always weird!
+1991: first [[https://en.wikipedia.org/wiki/Pulsar_planet][exoplanet around a pulsar]] reported by [[https://www.nature.com/articles/352311a0][Bailes et al. 1991]].
+
+#+CAPTION: Artist impression of planets around a pulsar, with a beam of radiation. The planet in the foreground is depicted with a stron aurora: pulsars have strong magnetic fields (causing the beaming radiation).
+#+ATTR_HTML: width 50%
+[[./images/artist_planet_psr.jpg]]
+
+:Recall:
++CAPTION: LGM-1 for "Little Green Men" was the first signal from a pulsar detected by Jocelyn Bell!
+#+ATTR_HTML: 50%
+[[./images/CP1919.png]]
+
+A pulsar is a periodic "flash" of light repeating with very high
+precision (comparable to atomic clocks), interpreted as a fast
+rotating neutron star periodically pointing a beam at our line of
+sight. Neutron stars are the remnant of stars that explode as
+supernovae.
+:end:
+
+A few of these are known today, including the smallest (in radius)
+exoplanet to date. These are generally found through the /delay/ in
+arrival time of the pulsar's pulses due to the /tiny/ orbital motion of
+the pulsar around the common center of mass of the planet.
+
+#+BEGIN_HTML
+<div>
+<style>
+.fig{position:relative;height:clamp(460px,68vh,680px);background:var(--panel);border-radius:14px}
+.fig>canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:12px;color:var(--mut);font-size:14px}
+button{font:inherit;font-size:16px;color:var(--ink);background:#1c2438;border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 18px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.key{display:inline-flex;align-items:center;gap:6px}.key i{width:14px;height:4px;border-radius:2px;display:inline-block}
+</style>
+<section class="band" style="padding-top:0">
+<div class="fig"><canvas id="cv" role="img" aria-label="Animation: two pulsars with rotating beams send pulses to a telescope. The pulsar without a planet produces evenly spaced pulses on the flux graph; the one with a planet wobbles, and its pulses drift early and late relative to the even ones."></canvas></div>
+<div class="ctl">
+<button id="pp" type="button">Pause</button>
+<span class="key"><i style="background:var(--s1)"></i>No planet</span>
+<span class="key"><i style="background:var(--s2)"></i>With planet</span>
+<span>Dashed lines: when evenly spaced pulses would arrive.</span>
+</div>
+</section>
+
+<style>
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 32px;padding-top:0}
+.notes h2{font-size:18px;margin:0 0 4px}.notes p{margin:0;color:var(--mut);font-size:15px}
+</style>
+<section class="band notes">
+<div><h2>Why the timing shifts</h2><p>The pulsar and planet orbit their common centre of mass. Light-travel time to Earth changes by Δt = (a<sub>psr</sub> sin i / c)·sin(2πt/P<sub>orb</sub>), so the pulse arrival times (residuals) trace a sinusoid with the orbital period.</p></div>
+<div><h2>What is exaggerated</h2><p>Spin period slowed from 0.33 s to 0.8 s, orbit shortened to 10 spins, and the delay made ±20% of a spin. The real 1991 claim was a ~10 Earth-mass planet on a ~6-month orbit.</p></div>
+<div><h2>The twist</h2><p>Bailes, Lyne &amp; Shemar announced the planet in 1991 and retracted it in 1992: the 6-month signal came from mis-modelling Earth's own slightly eccentric orbit, not a planet.</p></div>
+</section>
+
+<script>
+{
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d'),pp=document.getElementById('pp');
+const P=0.8,Porb=10*P,Om=2*Math.PI/Porb,TAU=0.2*P,T0=1.7,SIG=0.035;
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const C={s1:css('--s1'),s2:css('--s2'),ink:css('--ink'),mut:css('--mut'),line:css('--line')};
+let W=0,H=0,dpr=1,ts=9.2,last=null,run=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+pp.textContent=run?'Pause':'Play';
+function size(){const r=cv.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;if(!run)draw()}
+const ro=new ResizeObserver(size);ro.observe(cv);
+pp.addEventListener('click',()=>{run=!run;pp.textContent=run?'Pause':'Play';last=null;if(run)requestAnimationFrame(loop)});
+const tA1=k=>k*P+T0, tA2=k=>k*P+T0-TAU*Math.cos(Om*k*P);
+const noise=t=>{const x=Math.sin(t*1e3*12.9898)*43758.5453;return x-Math.floor(x)-0.5};
+function flux(t,f){const k0=Math.round((t-T0)/P);let s=0;for(let k=k0-1;k<=k0+1;k++){if(k<0)continue;const d=t-f(k);s+=Math.exp(-d*d/(2*SIG*SIG))}return s+0.07*noise(t)}
+function rr(x,y,w,h,r){ctx.beginPath();ctx.roundRect(x,y,w,h,r)}
+function txt(s,x,y,col,size,al,bold){ctx.fillStyle=col;ctx.font=`${bold?700:400} ${size}px "Atkinson Hyperlegible",system-ui,sans-serif`;ctx.textAlign=al||'left';ctx.fillText(s,x,y)}
+function dish(x,y,s){ctx.fillStyle=C.mut;ctx.beginPath();ctx.moveTo(x-s*0.2,y+s*1.1);ctx.lineTo(x+s*0.2,y+s*1.1);ctx.lineTo(x,y+s*0.2);ctx.fill();ctx.beginPath();ctx.ellipse(x,y,s*0.35,s*0.8,0,Math.PI*0.5,Math.PI*1.5);ctx.closePath();ctx.fillStyle=C.ink;ctx.fill()}
+function lane(cy,lh,col,planet,label){
+  const sm=W<600,x0=W*(sm?0.27:0.24),xD=W-Math.max(40,W*0.06),D=xD-x0,c=D/T0,A=TAU*c,Ap=2*A,b=lh*0.16;
+  ctx.save();ctx.beginPath();ctx.rect(0,cy-lh/2,W,lh);ctx.clip();
+  txt(label,14,cy-lh/2+22,C.ink,sm?13:15,'left',true);ctx.fillStyle=col;rr(14,cy-lh/2+30,22,4,2);ctx.fill();
+  ctx.setLineDash([4,6]);ctx.strokeStyle=C.line;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x0,cy);ctx.lineTo(xD,cy);ctx.stroke();ctx.setLineDash([]);
+  const ph=Om*ts;let px=x0,py=cy;
+  if(planet){
+    px=x0+A*Math.cos(ph);py=cy-b*(A/Ap)*Math.sin(ph);
+    ctx.setLineDash([3,5]);ctx.strokeStyle=C.mut;ctx.globalAlpha=.45;
+    ctx.beginPath();ctx.ellipse(x0,cy,Ap,b,0,0,7);ctx.stroke();ctx.beginPath();ctx.ellipse(x0,cy,A,b*A/Ap,0,0,7);ctx.stroke();
+    ctx.setLineDash([]);ctx.globalAlpha=1;
+    ctx.strokeStyle=C.mut;ctx.beginPath();ctx.moveTo(x0,cy-5);ctx.lineTo(x0,cy+5);ctx.stroke();
+  }
+  // pulses in flight
+  const kmax=Math.floor(ts/P);
+  for(let k=Math.max(0,kmax-4);k<=kmax;k++){
+    const te=k*P,xe=planet?x0+A*Math.cos(Om*te):x0,x=xe+c*(ts-te);
+    if(x>xD||x<xe)continue;
+    const g=ctx.createLinearGradient(x-34,0,x,0);g.addColorStop(0,col+'00');g.addColorStop(1,col);
+    ctx.strokeStyle=g;ctx.lineWidth=3;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(Math.max(xe,x-34),cy);ctx.lineTo(x,cy);ctx.stroke();
+    ctx.fillStyle=col;ctx.beginPath();ctx.arc(x,cy,4,0,7);ctx.fill();
+  }
+  // planet behind?
+  const plx=x0-Ap*Math.cos(ph),ply=cy+b*Math.sin(ph),behind=Math.sin(ph)<0;
+  const drawPlanet=()=>{ctx.fillStyle='#c7b7a3';ctx.beginPath();ctx.arc(plx,ply,sm?4:5,0,7);ctx.fill();txt('planet',plx,ply-10,C.mut,12,'center')};
+  if(planet&&behind)drawPlanet();
+  // beam
+  const th=2*Math.PI*ts/P,L=lh*0.42,hw=0.17;
+  for(const s of[0,Math.PI]){const a=th+s,g=ctx.createRadialGradient(px,py,0,px,py,L);g.addColorStop(0,col+'cc');g.addColorStop(1,col+'00');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(px,py);ctx.arc(px,py,L,a-hw,a+hw);ctx.closePath();ctx.fill()}
+  ctx.fillStyle=C.ink;ctx.beginPath();ctx.arc(px,py,sm?5:7,0,7);ctx.fill();
+  ctx.strokeStyle=col;ctx.lineWidth=2;ctx.stroke();
+  if(planet&&!behind)drawPlanet();
+  if(!planet)txt('pulsar',x0,cy+lh*0.36,C.mut,12,'center');
+  // telescope + hit glow
+  const f=planet?tA2:tA1,kh=Math.round((ts-T0)/P),dt=ts-f(kh);
+  if(dt>=0&&dt<0.18){ctx.globalAlpha=1-dt/0.18;ctx.fillStyle=col;ctx.beginPath();ctx.arc(xD,cy,14,0,7);ctx.fill();ctx.globalAlpha=1}
+  dish(xD+4,cy,lh*0.14);
+  if(!planet)txt('telescope',xD,cy+lh*0.36,C.mut,12,'center');
+  ctx.restore();
+}
+function graph(top,h){
+  const sm=W<600,gx=sm?14:84,gw=W-gx-16,win=sm?4:6,t0=ts-win,X=t=>gx+(t-t0)/win*gw;
+  const amp=h*0.32,b1=top+h*0.44,b2=top+h*0.92;
+  txt('Radio flux at the telescope',gx,top+4,C.ink,sm?13:15,'left',true);
+  // grid + axis
+  ctx.strokeStyle=C.line;ctx.lineWidth=1;
+  for(let s=Math.ceil(t0);s<=ts;s++){const x=X(s);ctx.beginPath();ctx.moveTo(x,top+14);ctx.lineTo(x,b2);ctx.stroke();txt(`${s} s`,x,b2+18,C.mut,12,'center')}
+  ctx.beginPath();ctx.moveTo(gx,b1);ctx.lineTo(gx+gw,b1);ctx.moveTo(gx,b2);ctx.lineTo(gx+gw,b2);ctx.stroke();
+  // expected-arrival guides
+  ctx.setLineDash([3,4]);ctx.strokeStyle=C.mut;ctx.globalAlpha=.55;
+  for(let k=Math.max(0,Math.ceil((t0-T0)/P));tA1(k)<=ts;k++){const x=X(tA1(k));ctx.beginPath();ctx.moveTo(x,b1-amp-4);ctx.lineTo(x,b2);ctx.stroke()}
+  ctx.setLineDash([]);ctx.globalAlpha=1;
+  // traces
+  for(const[f,b,col]of[[tA1,b1,C.s1],[tA2,b2,C.s2]]){
+    ctx.strokeStyle=col;ctx.lineWidth=2;ctx.lineJoin='round';ctx.beginPath();
+    for(let x=0;x<=gw;x+=1.5){const t=t0+x/gw*win,y=b-amp*Math.max(-0.1,flux(t,f));x?ctx.lineTo(gx+x,y):ctx.moveTo(gx+x,y)}
+    ctx.stroke();
+  }
+  // delay annotation on latest orange pulse
+  const k=Math.floor((ts-T0+TAU)/P);let kk=k;while(kk>=0&&tA2(kk)>ts)kk--;
+  if(kk>=0&&tA2(kk)>t0){
+    const xa=X(tA1(kk)),xb=X(tA2(kk)),d=tA2(kk)-tA1(kk),y=b2-amp-10;
+    ctx.strokeStyle=C.ink;ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(xa,y);ctx.lineTo(xb,y);ctx.moveTo(xa,y-4);ctx.lineTo(xa,y+4);ctx.moveTo(xb,y-4);ctx.lineTo(xb,y+4);ctx.stroke();
+    const lbl=Math.abs(d)<0.01?'on time':`${d<0?'early':'late'} ${Math.abs(d).toFixed(2)} s`;
+    txt(lbl,Math.min(Math.max((xa+xb)/2,gx+40),gx+gw-40),y-8,C.ink,13,'center',true);
+  }
+  if(!sm){txt('no planet',gx-6,b1-amp*0.5,C.mut,12,'right');txt('with',gx-6,b2-amp*0.6,C.mut,12,'right');txt('planet',gx-6,b2-amp*0.6+14,C.mut,12,'right')}
+}
+function draw(){
+  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+  const sh=H*0.5,lh=sh/2;
+  lane(lh*0.5,lh,C.s1,false,'No planet');
+  lane(lh*1.5,lh,C.s2,true,'With planet');
+  ctx.strokeStyle=C.line;ctx.beginPath();ctx.moveTo(14,sh);ctx.lineTo(W-14,sh);ctx.stroke();
+  graph(sh+24,H-sh-56);
+}
+function loop(now){if(!run)return;if(last!=null)ts+=Math.min(0.05,(now-last)/1000);last=now;draw();requestAnimationFrame(loop)}
+document.fonts?.ready.then(()=>{if(!run)draw()});
+size();if(run)requestAnimationFrame(loop);else draw();
+}
+</script>
+</div>
+#+END_HTML
+
+
+*Q*: How could these form?
+
+1. From the debris of the progenitor star of the pulsar
+(e.g., fallback material forms a disk -- if it has angular momentum,
+electromagnetic coupling in the plasma flow leads to the formation of
+a disk, and a planet forms in this disk).
+
+2. Alternatively, these could have /survived/ the explosion, and remain in
+an orbit, possibly largely perturbed.
+
+3. Finally, they could also be the rocky remnant of a bigger object
+(maybe a brown dwarf) who is being blasted by the pulsar and loses
+material.
+
+
+Top Hat:
+- Q3: Do these count as "planets"?
+
+** 51 Pegasi B
+1995: 51 Pegasi b ([[https://www.nobelprize.org/prizes/physics/2019/summary/][2019 Physics Nobel Prize in Physics]], which notably
+did /not/ consider planets around pulsars for the /first/ planet
+detection!)
+
+Note the nomenclature: this planet was discovered
+
+
+
+** From individual planets to populations
+- Kepler
+- TESS
+** Month-old candidates from /Gaia/ DR4
+- Gaia DR4!
+
+* To find planets, look for their impact on the host star
+
+** Radial velocity variations
+
+** Eclipses
+
+** Astrometric wobble
+
+* Types of planets
+
+** Super-Earths
+
+** Mini-Neptunes
+
+** Hot-Jupiters
+
+** Free-floating planets
+
+* Characterizing distributions
+
+* Planetary atmospheres
