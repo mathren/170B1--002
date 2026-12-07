@@ -22,11 +22,22 @@ presence from the effect they have on their host star. The first
 effect is that as the planet orbit the star, the star orbits the
 planet.
 
+The widget below (generated with Claude Opus 5.5) shows the orbital
+motion of two objects around their common center of mass. The sliders
+allow to change $q=M_{2}/M_{1}$, the eccentricity $e$ of the orbit, and the
+inclination angle of the line of sight.
+
+The bottom panels show how the radial velocities (measured from the
+doppler shift of a star) change in time, and the astrometric wobble of
+how each individual star moves, or the combined photocenter (in case
+the orbit is /not/ resolvable), assuming $L\propto M^{3}$ for the mass-luminosity
+relation of the sources, which is valid for stars, but not planets!
+
 #+COMMENT: Claude Opus 5.5 generated
 #+HTML: <!-- Binary orbit GIF animator. Paste this whole block where the widget should appear.
 #+HTML:      Optional attributes: q, e, inclination, scale, radius, width, height, period, frames,
-#+HTML:      mass-size, no-orbits, no-com, controls="false". -->
-#+HTML: <orbit-animator></orbit-animator>
+#+HTML:      mass-size, rv, astrometry, no-orbits, no-com, controls="false". -->
+#+HTML: <orbit-animator rv astrometry></orbit-animator>
 #+HTML: <script>
 #+HTML: (() => {
 #+HTML: let DL = null;
@@ -74,6 +85,8 @@ planet.
 #+HTML:       <label><input data-k="orb" type="checkbox">Orbits</label>
 #+HTML:       <label><input data-k="com" type="checkbox">Centre of mass</label>
 #+HTML:       <label><input data-k="msz" type="checkbox">Radius ∝ m<sup>1/3</sup></label>
+#+HTML:       <label><input data-k="rv" type="checkbox">RV curve</label>
+#+HTML:       <label><input data-k="ast" type="checkbox">Astrometry</label>
 #+HTML:     </div>
 #+HTML:     <h4>GIF</h4>
 #+HTML:     <div class="size">
@@ -103,8 +116,86 @@ planet.
 #+HTML:   }
 #+HTML:   return E;
 #+HTML: }
+#+HTML: const C1 = '#4da3ff', C2 = '#ff9f40', CP = '#ffe14d', FR = '#333', TX = '#aaa';
+#+HTML: // Height of the RV / astrometry strip below the orbit view
+#+HTML: function panelH(p){
+#+HTML:   if (!p.rv && !p.ast) return 0;
+#+HTML:   const w = p.rv && p.ast ? p.W/2 : p.W;
+#+HTML:   return Math.round(Math.max(140, Math.min(w*0.6, 320)));
+#+HTML: }
+#+HTML: // Relative orbit (a = 1) at phase ph: sky position (x, y) and line-of-sight velocity in units of 2πa/P
+#+HTML: function rstate(ph, p){
+#+HTML:   const e = p.e, E = kepler(2*Math.PI*ph, e), b = Math.sqrt(1-e*e), si = Math.sin(p.inc*Math.PI/180);
+#+HTML:   return {x: Math.cos(E)-e, y: b*Math.sin(E), v: si*b*Math.cos(E)/(1-e*Math.cos(E))};
+#+HTML: }
+#+HTML: function label(g, s, x, y, col, al){ g.fillStyle = col; g.font = '11px system-ui,sans-serif'; g.textAlign = al || 'left'; g.fillText(s, x, y); }
+#+HTML: function legend(g, xr, y, items){
+#+HTML:   g.font = '11px system-ui,sans-serif';
+#+HTML:   for (let i = items.length-1; i >= 0; i--){
+#+HTML:     const [s, col] = items[i], w = g.measureText(s).width;
+#+HTML:     label(g, s, xr, y, TX, 'right'); xr -= w + 8;
+#+HTML:     g.fillStyle = col; g.beginPath(); g.arc(xr, y-4, 3.5, 0, 2*Math.PI); g.fill(); xr -= 12;
+#+HTML:   }
+#+HTML: }
+#+HTML: function rvPanel(g, X0, Y0, w, h, ph, p){
+#+HTML:   const q = p.q, f1 = -q/(1+q), f2 = 1/(1+q), l = 30, r = 8, t = 24, bt = 20, pw = w-l-r, hh = h-t-bt, N = 200;
+#+HTML:   const v = [];
+#+HTML:   for (let k = 0; k <= N; k++) v.push(rstate(k/N, p).v);
+#+HTML:   let vm = Math.max(...v.map(Math.abs)) * Math.max(-f1, f2);
+#+HTML:   vm = vm < 1e-3 ? 0.1 : vm*1.15;
+#+HTML:   const X = s => X0+l+s*pw, Y = u => Y0+t+hh/2 - u/vm*hh/2;
+#+HTML:   g.strokeStyle = FR; g.lineWidth = 1; g.strokeRect(X0+l+.5, Y0+t+.5, pw, hh);
+#+HTML:   g.setLineDash([3,3]); g.beginPath(); g.moveTo(X(0), Y(0)); g.lineTo(X(1), Y(0)); g.stroke(); g.setLineDash([]);
+#+HTML:   label(g, 'RV [2πa/P]', X0+l, Y0+14, '#ddd');
+#+HTML:   legend(g, X0+w-r, Y0+14, [['M1',C1],['M2',C2]]);
+#+HTML:   label(g, (vm/1.15).toFixed(2), X0+l-3, Y(vm/1.15)+4, TX, 'right');
+#+HTML:   label(g, '0', X0+l-3, Y(0)+4, TX, 'right');
+#+HTML:   label(g, '0', X(0), Y0+h-6, TX, 'left'); label(g, 'phase', X(.5), Y0+h-6, TX, 'center'); label(g, '1', X(1), Y0+h-6, TX, 'right');
+#+HTML:   for (const [f,col] of [[f1,C1],[f2,C2]]){
+#+HTML:     g.strokeStyle = col; g.lineWidth = 1.5; g.beginPath();
+#+HTML:     for (let k = 0; k <= N; k++){ const xx = X(k/N), yy = Y(f*v[k]); k ? g.lineTo(xx,yy) : g.moveTo(xx,yy); }
+#+HTML:     g.stroke();
+#+HTML:   }
+#+HTML:   const s = rstate(ph, p);
+#+HTML:   g.strokeStyle = '#777'; g.beginPath(); g.moveTo(X(ph), Y0+t); g.lineTo(X(ph), Y0+t+hh); g.stroke();
+#+HTML:   for (const [f,col] of [[f1,C1],[f2,C2]]){ g.fillStyle = col; g.beginPath(); g.arc(X(ph), Y(f*s.v), 4, 0, 2*Math.PI); g.fill(); }
+#+HTML: }
+#+HTML: function astPanel(g, X0, Y0, w, h, ph, p){
+#+HTML:   const q = p.q, q3 = q*q*q, ci = Math.cos(p.inc*Math.PI/180);
+#+HTML:   const f1 = -q/(1+q), f2 = 1/(1+q), fp = (q3*f2 + f1)/(1+q3);   // photocentre with L1 = 1, L2 = q³
+#+HTML:   const t = 24, m = 8, pw = w-2*m, hh = h-t-m, cx = X0+m+pw/2, cy = Y0+t+hh/2, N = 200;
+#+HTML:   const pts = [];
+#+HTML:   for (let k = 0; k <= N; k++){ const s = rstate(k/N, p); pts.push([s.x, s.y*ci]); }
+#+HTML:   let mx = 1e-9, my = 1e-9;
+#+HTML:   for (const f of [f1,f2]) for (const [x,y] of pts){ mx = Math.max(mx, Math.abs(f*x)); my = Math.max(my, Math.abs(f*y)); }
+#+HTML:   const sc = 0.9*Math.min(pw/2/mx, hh/2/my);
+#+HTML:   g.strokeStyle = FR; g.lineWidth = 1; g.strokeRect(X0+m+.5, Y0+t+.5, pw, hh);
+#+HTML:   label(g, 'Astrometric wobble (L ∝ M³)', X0+m, Y0+14, '#ddd');
+#+HTML:   legend(g, X0+w-m, Y0+t+14, [['M1',C1],['M2',C2],['photocentre',CP]]);
+#+HTML:   g.strokeStyle = '#f00'; g.beginPath(); g.moveTo(cx-5,cy); g.lineTo(cx+5,cy); g.moveTo(cx,cy-5); g.lineTo(cx,cy+5); g.stroke();
+#+HTML:   const s = rstate(ph, p), cur = [s.x, s.y*ci];
+#+HTML:   for (const [f,col] of [[f1,C1],[f2,C2],[fp,CP]]){
+#+HTML:     g.strokeStyle = col; g.globalAlpha = 0.55; g.lineWidth = 1; g.beginPath();
+#+HTML:     pts.forEach(([x,y],k) => { const X = cx+f*x*sc, Y = cy-f*y*sc; k ? g.lineTo(X,Y) : g.moveTo(X,Y); });
+#+HTML:     g.stroke(); g.globalAlpha = 1;
+#+HTML:     g.fillStyle = col; g.beginPath(); g.arc(cx+f*cur[0]*sc, cy-f*cur[1]*sc, col === CP ? 3 : 4, 0, 2*Math.PI); g.fill();
+#+HTML:   }
+#+HTML: }
 #+HTML: function draw(g, W, H, ph, p){
-#+HTML:   g.fillStyle = '#000'; g.fillRect(0,0,W,H);
+#+HTML:   const PH = panelH(p);
+#+HTML:   g.fillStyle = '#000'; g.fillRect(0,0,W,H+PH);
+#+HTML:   if (PH){
+#+HTML:     const pw = p.rv && p.ast ? W/2 : W;
+#+HTML:     let x0 = 0;
+#+HTML:     if (p.rv){ rvPanel(g, x0, H, pw, PH, ph, p); x0 += pw; }
+#+HTML:     if (p.ast) astPanel(g, x0, H, pw, PH, ph, p);
+#+HTML:     g.strokeStyle = '#222'; g.beginPath(); g.moveTo(0, H+.5); g.lineTo(W, H+.5); g.stroke();
+#+HTML:   }
+#+HTML:   g.save(); g.beginPath(); g.rect(0,0,W,H); g.clip();
+#+HTML:   drawOrbit(g, W, H, ph, p);
+#+HTML:   g.restore();
+#+HTML: }
+#+HTML: function drawOrbit(g, W, H, ph, p){
 #+HTML:   const cx = W/2, cy = H/2, a = p.scale, e = p.e, q = p.q;
 #+HTML:   const ci = Math.cos(p.inc*Math.PI/180), b = a*Math.sqrt(1-e*e);
 #+HTML:   const f1 = -q/(1+q), f2 = 1/(1+q);
@@ -126,8 +217,9 @@ planet.
 #+HTML:   }
 #+HTML:   const [x,y] = rel(kepler(2*Math.PI*ph, e));
 #+HTML:   const r1 = p.rad, r2 = p.msz ? p.rad*Math.cbrt(q) : p.rad;
-#+HTML:   g.fillStyle = '#fff';
-#+HTML:   for (const [f,r] of [[f1,r1],[f2,r2]]){
+#+HTML:   const tint = p.rv || p.ast;   // colour-code stars to match the panels
+#+HTML:   for (const [f,r,col] of [[f1,r1,C1],[f2,r2,C2]]){
+#+HTML:     g.fillStyle = tint ? col : '#fff';
 #+HTML:     g.beginPath(); g.arc(cx+f*x, cy-f*y*ci, Math.max(r,0.75), 0, 2*Math.PI); g.fill();
 #+HTML:   }
 #+HTML: }
@@ -217,6 +309,8 @@ planet.
 #+HTML:     $('[data-k=orb]').checked = !this.hasAttribute('no-orbits');
 #+HTML:     $('[data-k=com]').checked = !this.hasAttribute('no-com');
 #+HTML:     $('[data-k=msz]').checked = this.hasAttribute('mass-size');
+#+HTML:     $('[data-k=rv]').checked = this.hasAttribute('rv');
+#+HTML:     $('[data-k=ast]').checked = this.hasAttribute('astrometry');
 #+HTML:     if (A('controls','true') === 'false') { $('.panel').hidden = true; }
 #+HTML:
 #+HTML:     this.playing = true; this.t0 = performance.now(); this.phase0 = 0; this.prevPer = +init.per;
@@ -241,7 +335,8 @@ planet.
 #+HTML:   _start(){
 #+HTML:     const loop = now => {
 #+HTML:       const p = this.params();
-#+HTML:       if (this.cv.width !== p.W || this.cv.height !== p.H){ this.cv.width = p.W; this.cv.height = p.H; }
+#+HTML:       const TH = p.H + panelH(p);
+#+HTML:       if (this.cv.width !== p.W || this.cv.height !== TH){ this.cv.width = p.W; this.cv.height = TH; }
 #+HTML:       draw(this.ctx, p.W, p.H, this.playing ? this._phase(now, p.per) : this.phase0, p);
 #+HTML:       this._raf = requestAnimationFrame(loop);
 #+HTML:     };
@@ -251,7 +346,7 @@ planet.
 #+HTML:     const v = k => this.$(`[data-k=${k}]`), n = k => +v(k).value, c = k => v(k).checked;
 #+HTML:     const clamp = (x, d) => Math.max(50, Math.min(1200, Math.round(x || d)));
 #+HTML:     return {q:n('q'), e:n('e'), inc:n('inc'), scale:n('scale'), rad:n('rad'),
-#+HTML:             orb:c('orb'), com:c('com'), msz:c('msz'),
+#+HTML:             orb:c('orb'), com:c('com'), msz:c('msz'), rv:c('rv'), ast:c('ast'),
 #+HTML:             W:clamp(n('W'),400), H:clamp(n('H'),200), per:n('per'), nf:n('nf')};
 #+HTML:   }
 #+HTML:   async makeGIF(){
@@ -259,11 +354,12 @@ planet.
 #+HTML:     const tick = () => new Promise(r => setTimeout(r));
 #+HTML:     btn.disabled = true; dl.hidden = true;
 #+HTML:     try {
-#+HTML:       const c = document.createElement('canvas'); c.width = p.W; c.height = p.H;
+#+HTML:       const TH = p.H + panelH(p);
+#+HTML:       const c = document.createElement('canvas'); c.width = p.W; c.height = TH;
 #+HTML:       const g = c.getContext('2d', {willReadFrequently:true}), raw = [];
 #+HTML:       for (let i = 0; i < p.nf; i++){
 #+HTML:         draw(g, p.W, p.H, i/p.nf, p);
-#+HTML:         raw.push(g.getImageData(0,0,p.W,p.H).data);
+#+HTML:         raw.push(g.getImageData(0,0,p.W,TH).data);
 #+HTML:         if (i % 10 === 0){ st.textContent = `Rendering frame ${i+1} / ${p.nf}`; await tick(); }
 #+HTML:       }
 #+HTML:       const pal = buildPalette(raw), lut = new Int16Array(32768).fill(-1), idx = [];
@@ -273,7 +369,7 @@ planet.
 #+HTML:       }
 #+HTML:       st.textContent = 'Encoding…'; await tick();
 #+HTML:       const delay = Math.max(2, Math.round(100*p.per/p.nf));
-#+HTML:       const bytes = encodeGIF(p.W, p.H, pal, idx, delay);
+#+HTML:       const bytes = encodeGIF(p.W, TH, pal, idx, delay);
 #+HTML:       if (this._url) URL.revokeObjectURL(this._url);
 #+HTML:       this._url = URL.createObjectURL(new Blob([bytes], {type:'image/gif'}));
 #+HTML:       $('.out img').src = this._url; $('.out').style.display = 'block';
@@ -284,7 +380,7 @@ planet.
 #+HTML:         ev.preventDefault();                  // inside a Claude artifact: use its download prompt
 #+HTML:         DL.save({filename: name, data: blob}).catch(() => { st.textContent = 'Download cancelled or unavailable; right-click the GIF to save it.'; });
 #+HTML:       };
-#+HTML:       st.textContent = `${p.W}×${p.H}, ${p.nf} frames, ${delay*10} ms/frame (period ${(delay*p.nf/100).toFixed(2)} s), ${(bytes.length/1024).toFixed(0)} KB`;
+#+HTML:       st.textContent = `${p.W}×${TH}, ${p.nf} frames, ${delay*10} ms/frame (period ${(delay*p.nf/100).toFixed(2)} s), ${(bytes.length/1024).toFixed(0)} KB`;
 #+HTML:       this.dispatchEvent(new CustomEvent('gif', {detail:{url:this._url, bytes}}));
 #+HTML:     } catch (err){
 #+HTML:       st.textContent = 'Failed: ' + (err && err.message || err);
@@ -295,7 +391,6 @@ planet.
 #+HTML: if (!customElements.get('orbit-animator')) customElements.define('orbit-animator', OrbitAnimator);
 #+HTML: })();
 #+HTML: </script>
-
 
 Therefore, studying exoplanets, requires understanding /binaries/
 (orbital motion and/or eclipses). only very recently (21^{st} century) we
