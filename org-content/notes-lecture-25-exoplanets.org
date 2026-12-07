@@ -4,7 +4,7 @@
 #+PREVIOUS_PAGE: notes-lecture-23-cosmology.org
 #+NEXT_PAGE: notes-lecture-24-astrobiology.org
 
-*Reading*: Chapter 13, [[https://science.nasa.gov/exoplanets/][relatively up-to-date NASA data]], [[https://science.nasa.gov/exoplanets/exoplanet-catalog/][NASA exoplanet catalog]]
+*Reading*: Chapter 13, [[https://science.nasa.gov/exoplanets/exoplanet-catalog/][NASA exoplanet catalog]], [[https://science.nasa.gov/exoplanets/discoveries-dashboard/][Exoplanets discovery dashboard]]
 
 Top Hat:
 - Q1: Kepler laws
@@ -518,8 +518,6 @@ the pulsar around the common center of mass of the planet.
 #+HTML: })();
 #+HTML: </script>
 
-
-
 *Q*: How could these form?
 
 1. From the debris of the progenitor star of the pulsar (e.g.,
@@ -570,7 +568,7 @@ The detection of planets like 51 Pegasi b was followed by an initial
 find relatively to other planets, and this also lead to the
 development of several models for their formation.
 
-A leading one is the idea of "jumping jupiters": when the star clears
+A leading one is the idea of *jumping jupiters*: when the star clears
 the gas in the disk (by a combination of accretion and
 mechanical/radiative feedback), this perturbs the orbits. The N-body
 problem (N being the number of planets around a star here) is /chaotic/,
@@ -623,16 +621,53 @@ telescope, the actual source (planet) does not!
 
 ** Exoplanet discoveries in the space era
 
-Notably, going to space to observe increases dramatically the costs,
-but allows to avoid all the effects of the atmosphere. Space-based
-missions dedicated to exoplanet searches have been flying since the
-90s. The scientific efforts have now moved from planet discovery to
-planet /characterization/
+Notably, going to space to observe increases dramatically the costs
+($\sim10-100\times$, although the costs are steadily going down), but allows
+to avoid all the effects of the atmosphere. Space-based missions
+dedicated to exoplanet searches have been flying since at least the
+1990s. The scientific efforts have now moved from planet discovery to
+planet /characterization/ to understand the distribution of /properties/
+of planets (radii, masses, distances, composition, presence/absence of
+cloud coverage, etc.).
+
+I list below some particularly impactful space missions for the field
+of exoplanetary sciences.
 
 *** [[https://science.nasa.gov/mission/kepler/][Kepler]]
 
-[[https://science.nasa.gov/exoplanets/discoveries-dashboard/][discovery dashboard]]
-***  TESS
+#+CAPTION: Rendering of the Kepler spacecraft.
+#+ATTR_HTML: :width 50%
+[[./images/kepler.jpg]]
+
+Launched in 2009 as the successor of CoRoT, this spacecraft stared at
+fixed locations in the sky to detect /transiting/ exoplanets. Its
+photometric precision was extremely high, allowing for the detection
+of very faint eclipses with small changes in planets.
+
+*N.B.:* The precise photometry of Kepler allowed also to detect any
+variation in luminosity from the stars, e.g., flares, oscillations due
+to pulsations, etc.
+
+The first Earth-like (in terms of mass an radius) planet was
+discovered by Kepler, which also provided the first large census of
+exoplanets in the Galaxy.
+
+Once one of the gyroscopes on board (which use conservation of angular
+momentum to keep track of directions and allow to point the telescope)
+broke, a "reboot" mission called K2 followed up with the same
+spacecraft, with more limited pointing abilities, but extending the
+baseline significantly.
+
+***  [[https://science.nasa.gov/mission/tess/][TESS]]
+
+#+CAPTION: Rendering of the TESS spacecraft.
+#+ATTR_HTML: :width 50%
+[[./images/tess.jpg]]
+
+The Transiting Exoplanet Space Survey is an /ongoing/ mission,
+
+
+
 
 *** Month-old candidates from /Gaia/ DR4
 
@@ -679,7 +714,6 @@ claims/records.
 * From individual planets to populations
 
  [[https://science.nasa.gov/exoplanets/exoplanet-catalog/][NASA exoplanet catalog]]
-
 
 #+CAPTION: Cumulative distribution of exoplanet discovered per year with various methods. The two big jumps correspond to data releases from space missions adding a large number of planets at once.
 [[file:images/exoplanets-discovery-year.png]]
