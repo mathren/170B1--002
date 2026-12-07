@@ -602,8 +602,23 @@ planet /characterization/
 - The future: Plato
 
 *** Month-old candidates from /Gaia/ DR4
-- Gaia DR4!
 
+#+CAPTION: /Gaia/ 4^{th} Data release (DR4) infographics on the exoplanet discovery, this is a week old only as of typing!
+[[./images/GaiaDR4_infographic_exoplanets_small.png]]
+
+
+[[https://www.cosmos.esa.int/web/gaia/dr4-exoplanets][Gaia DR4 contains \ge8000 exoplanet candidates]] detected through the
+induced astrometric wobble of the host star. Candidate here means that
+these detections need confirmation, still, this is bound to increase
+by a significant factor ($\sim2\times$) the known number of exoplanets.
+
+As an example: HD224810 is an exoplanet orbiting a /binary star/ with a
+\sim35 year orbital period.
+#+HTML: <iframe width="560" height="315" src="https://www.youtube.com/embed/ASUt7uAc_2U?si=8mSnoLdn3klFq071" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+:Question:
+- On this planet, would the two stars ever appear far away on the sky?
+:end:
 
 *** LLM-generated discovery
 A recent /preprint/ (that is a piece of text formatted like a scientific
