@@ -519,8 +519,8 @@ the pulsar around the common center of mass of the planet.
 #+HTML: })();
 #+HTML: </script>
 :Question:
-How could these planets form around a "dead" star, when the star's
-death was a violent supernova explosion?
+- How could these planets form around a "dead" star, when the star's
+  death was a violent supernova explosion?
 :end:
 1. From the debris of the progenitor star of the pulsar (e.g.,
    fallback material forms a disk -- if it has angular momentum,
@@ -672,13 +672,20 @@ the same patch. The aim is once again to detect photometrically
 eclipsing planets.
 
 
-
-
 *** Month-old candidates from /Gaia/ DR4
 
 #+CAPTION: /Gaia/ 4^{th} Data release (DR4) infographics on the exoplanet discovery, this is a week old only as of typing!
 [[./images/GaiaDR4_infographic_exoplanets_small.png]]
 
+
+Even /Gaia/, which is a just-finished mission which aimed at precise
+astrometric and parallax measurements (a priori not focusing on
+exoplanet detection) has the ability of detecting planets through the
+orbital motion induced on their host star. /Gaia/ detects planets thanks
+to its extremely precise photometry (light curves during planets
+transits), and astrometry (astrometric wobble) Last week, /Gaia/
+released the 4^{th} data catalog, the first using the entire nominal 5
+year baseline of observations.
 
 [[https://www.cosmos.esa.int/web/gaia/dr4-exoplanets][Gaia DR4 contains \ge8000 exoplanet candidates]] detected through the
 induced astrometric wobble of the host star. Candidate here means that
@@ -693,13 +700,34 @@ As an example: HD224810 is an exoplanet orbiting a /binary star/ with a
 - On this planet, would the two stars ever appear far away on the sky?
 :end:
 
-
-/Gaia/ detects planets thanks to its extremely precise photometry (light
-curves during planets transits), and astrometry (astrometric wobble)
-
 #+HTML: <iframe width="560" height="315" src="https://www.youtube.com/embed/St8x_6jH_lI?si=QWvR8kvF_Ft4GCs9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-*** The future: Plato
 
+*** The future: [[https://www.esa.int/missions/about-us/directorates/science/plato][Plato]], [[https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/][HWO]], ground-based extremely large telescopes
+
+#+CAPTION: Plato spacecraft assembled and ready to launch.
+[[./images/plato_spacecraft.webp]]
+
+Although we have more than 6000 /confirmed/ exoplanets, the search
+continues! Plato is an ESA mission planned to launch
+next year, with exoplanet discovery (specifically Earth-like ones) and
+characterization as a primary objective.
+
+In the farther future, NASA is planning the Habitable Worlds
+Observatory, a multiwavelength spacecraft which will target exoplanet
+atmosphere's spectroscopy, with biosignatures as one of the main
+deliverables!
+
+
+We discuss here only major "flagship" space missions, but these do /not/
+exhaust the ongoing developments relevant to the study and
+characterization of exoplanets. From the ground, the design of
+high-precision spectroscopes capable of measuring $\mathrm{cm s^{-1}}$
+Doppler shifts can probe the presence of smaller and father planets,
+the 30m-class telescopes (up from the current record holders of \sim10m
+size) promises to characterize exoplanets atmospheres from the ground.
+As examples, both the ELT (extremely large telescope, 30m diameter)
+and the GMT (Giant Magellan Telescope) in Chile are advancing
+steadily.
 
 *** The present: LLM-generated "discoveries"
 A [[https://arxiv.org/abs/2610.28575][recent]] /preprint/ (that is a piece of text formatted like a scientific
