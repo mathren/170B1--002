@@ -635,7 +635,7 @@ cloud coverage, etc.).
 I list below some particularly impactful space missions for the field
 of exoplanetary sciences.
 
-*** [[https://science.nasa.gov/mission/kepler/][Kepler]]
+*** KEPLER
 
 #+CAPTION: Rendering of the Kepler spacecraft.
 #+ATTR_HTML: :width 50%
@@ -660,17 +660,20 @@ broke, a "reboot" mission called K2 followed up with the same
 spacecraft, with more limited pointing abilities, but extending the
 baseline significantly.
 
-***  [[https://science.nasa.gov/mission/tess/][TESS]]
+See [[https://science.nasa.gov/mission/kepler/][here]] for more info on KEPLER.
+
+***  TESS
 
 #+CAPTION: Rendering of the TESS spacecraft.
 #+ATTR_HTML: :width 50%
 [[./images/tess.jpg]]
 
-The Transiting Exoplanet Space Survey is an /ongoing/ mission, launched
+The /Transiting Exoplanet Space Survey/ is an /ongoing/ mission, launched
 in 2018, which scans the whole sky staring for long time (\sim months) to
 the same patch. The aim is once again to detect photometrically
 eclipsing planets.
 
+See [[https://science.nasa.gov/mission/tess/][here]] for more info on TESS.
 
 *** Month-old candidates from /Gaia/ DR4
 
@@ -702,7 +705,7 @@ As an example: HD224810 is an exoplanet orbiting a /binary star/ with a
 
 #+HTML: <iframe width="560" height="315" src="https://www.youtube.com/embed/St8x_6jH_lI?si=QWvR8kvF_Ft4GCs9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-*** The future: [[https://www.esa.int/missions/about-us/directorates/science/plato][Plato]], [[https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/][HWO]], ground-based extremely large telescopes
+*** The future: Plato, HWO, ground-based extremely large telescopes
 
 #+CAPTION: Plato spacecraft assembled and ready to launch.
 [[./images/plato_spacecraft.webp]]
@@ -715,8 +718,7 @@ characterization as a primary objective.
 In the farther future, NASA is planning the Habitable Worlds
 Observatory, a multiwavelength spacecraft which will target exoplanet
 atmosphere's spectroscopy, with biosignatures as one of the main
-deliverables!
-
+deliverables! See [[https://www.esa.int/missions/about-us/directorates/science/plato][here]] for more info on Plato and [[https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/][here]] for HWO.
 
 We discuss here only major "flagship" space missions, but these do /not/
 exhaust the ongoing developments relevant to the study and
