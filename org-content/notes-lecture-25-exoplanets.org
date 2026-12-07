@@ -645,7 +645,22 @@ claims/records.
 - Kepler
 - TESS
 
+
+
+#+CAPTION: Cumulative distribution of exoplanet discovered per year with various methods. The two big jumps correspond to data releases from space missions adding a large number of planets at once.
+[[file:images/exoplanets-discovery-year.png]]
+
+
+
+Nasa maintains a public [[https://exoplanetarchive.ipac.caltech.edu/][archive of all known exoplanets]], to date we
+have \sim6500 confirmed exoplanets and more than 17000 candidates! You
+can generate there plots of the distributions ([[https://exoplanetarchive.ipac.caltech.edu/HistogramPlot/][histograms]] and
+[[https://exoplanetarchive.ipac.caltech.edu/ScatterPlot/][scatter plots]])
+
 ** Types of planets
+
+#+CAPTION: Distribution of exoplanets known. Size of the dots $\propto e$, color is the discovery method.
+[[./images/mpe_exoplanets.png]]
 
 *** Super-Earths
 
