@@ -828,6 +828,28 @@ life.
 
 * Free-floating planets
 
+Embedded in the definition of planet is the condition that the body
+orbits a star (and not another planet, which would make them
+satellites). However, in the evolution of a planetary system, there
+may be occasions to /lose/ a planet into space!
+
+We have already discussed the [[file:notes-lecture-12-planet-formation.org::*The role of gravitational dynamics][role of gravitational dynamics]] in the
+formation of the solar system, and for the idea of [[*A gas giant so close to the star?!][jumping jupiters]].
+These chaotic N body interactions can eject planets! The Mars-sized
+body that collided with Earth causing the formation of the Moon
+(according to our current models) left the solar system, and is
+presumably floating along its trajectory through the galaxy, unbound
+from any star.
+
+These /free-floating/ planets may populate the galaxy, and are hard to
+detect, except with microlensing when they serendipitously pass in
+front of a star. Campaigns to monitor crowded areas of stars (e.g.,
+the galactic center) to look for these have been carried out.
+
+Technically, these are only /planetary-mass objects/ and /not/ planet
+because of their orbits.
+
+
 * Planetary atmospheres
 
 See also [[file:notes-lecture-07-light-matter.org::*A more astrophysical example: exoplanet atmospheres][transmission spectroscopy]].
