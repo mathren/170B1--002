@@ -841,6 +841,10 @@ body that collided with Earth causing the formation of the Moon
 presumably floating along its trajectory through the galaxy, unbound
 from any star.
 
+Alternatively, free-floating planets may form in isolation, without
+ever reaching brown dwarf or star status because of the lack of gas to
+supply the accretion.
+
 These /free-floating/ planets may populate the galaxy, and are hard to
 detect, except with microlensing when they serendipitously pass in
 front of a star. Campaigns to monitor crowded areas of stars (e.g.,
