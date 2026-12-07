@@ -6,9 +6,7 @@
 
 *Reading*: Chapter 13, [[https://science.nasa.gov/exoplanets/exoplanet-catalog/][NASA exoplanet catalog]], [[https://science.nasa.gov/exoplanets/discoveries-dashboard/][Exoplanets discovery dashboard]]
 
-Top Hat:
-- Q1: Kepler laws
-- Q2: orbit/CM (RV and astrometry)
+- Top Hat Q1, Q2
 
 * Exoplanet discoveries
 The discovery of planets orbiting stars other than the Sun, although
@@ -532,8 +530,7 @@ the pulsar around the common center of mass of the planet.
    (maybe a brown dwarf) who is being blasted by the pulsar and loses
    material.
 
-Top Hat:
-- Q3: Do these count as "planets"?
+- Top Hat: Q3
 
 ** 51 Pegasi B
 1995: 51 Pegasi b was discovered through radial velocity variations of
