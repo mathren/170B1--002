@@ -22,6 +22,281 @@ presence from the effect they have on their host star. The first
 effect is that as the planet orbit the star, the star orbits the
 planet.
 
+#+COMMENT: Claude Opus 5.5 generated
+#+HTML: <!-- Binary orbit GIF animator. Paste this whole block where the widget should appear.
+#+HTML:      Optional attributes: q, e, inclination, scale, radius, width, height, period, frames,
+#+HTML:      mass-size, no-orbits, no-com, controls="false". -->
+#+HTML: <orbit-animator></orbit-animator>
+#+HTML: <script>
+#+HTML: (() => {
+#+HTML: let DL = null;
+#+HTML: if (window.claude && window.claude.use) window.claude.use('downloads').then(d => { DL = d; }).catch(() => {});
+#+HTML: const CSS = `
+#+HTML: :host{display:block;font:14px/1.5 system-ui,sans-serif;color:#e8e6e3;--acc:#d8322a}
+#+HTML: *{box-sizing:border-box;min-width:0}
+#+HTML: .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;background:#0b0b0c;padding:12px;border-radius:8px}
+#+HTML: .stage{background:#000;flex:1 1 300px;display:flex;justify-content:center;align-items:center;padding:8px;border-radius:6px;overflow:auto}
+#+HTML: canvas{display:block;max-width:100%;height:auto}
+#+HTML: .panel{flex:0 1 320px;background:#141413;border:1px solid #2a2826;border-radius:6px;padding:12px}
+#+HTML: .row{display:grid;grid-template-columns:110px minmax(0,1fr) 50px;align-items:center;gap:8px;margin:4px 0}
+#+HTML: .row span{color:#9a9690}
+#+HTML: output{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#+HTML: input[type=range]{width:100%;accent-color:var(--acc)}
+#+HTML: input[type=number]{width:100%;font:14px system-ui,sans-serif;background:#000;color:#e8e6e3;border:1px solid #2a2826;border-radius:4px;padding:4px 6px}
+#+HTML: .size{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}
+#+HTML: .size label{color:#9a9690}
+#+HTML: .checks{display:flex;flex-wrap:wrap;gap:4px 14px;margin:8px 0}
+#+HTML: .checks label{display:flex;gap:6px;align-items:center;cursor:pointer}
+#+HTML: .checks input{accent-color:var(--acc)}
+#+HTML: h4{font-size:12px;color:#9a9690;font-weight:600;margin:10px 0 2px}
+#+HTML: .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#+HTML: button,a.btn{font:600 14px system-ui,sans-serif;padding:8px 14px;border-radius:5px;border:1px solid #2a2826;background:#1f1e1c;color:#e8e6e3;cursor:pointer;text-decoration:none}
+#+HTML: .pri{background:var(--acc)!important;border-color:var(--acc)!important;color:#fff!important}
+#+HTML: button:disabled{opacity:.5;cursor:default}
+#+HTML: .status{color:#9a9690;font-size:13px;min-height:20px;margin-top:8px}
+#+HTML: .out{flex:1 1 100%;display:none}
+#+HTML: .out img{max-width:100%;border:1px solid #2a2826;background:#000}
+#+HTML: [hidden]{display:none!important}
+#+HTML: `;
+#+HTML:
+#+HTML: const HTML = `
+#+HTML: <div class="wrap">
+#+HTML:   <div class="stage"><canvas></canvas></div>
+#+HTML:   <div class="panel">
+#+HTML:     <h4>Physics</h4>
+#+HTML:     <label class="row"><span>m₂ / m₁</span><input data-k="q" type="range" min="0.01" max="1" step="0.01"><output data-o="q"></output></label>
+#+HTML:     <label class="row"><span>Eccentricity</span><input data-k="e" type="range" min="0" max="0.95" step="0.01"><output data-o="e"></output></label>
+#+HTML:     <label class="row"><span>Inclination °</span><input data-k="inc" type="range" min="0" max="85" step="1"><output data-o="inc"></output></label>
+#+HTML:     <h4>Display</h4>
+#+HTML:     <label class="row"><span>Scale (a, px)</span><input data-k="scale" type="range" min="20" max="800" step="1"><output data-o="scale"></output></label>
+#+HTML:     <label class="row"><span>Body radius</span><input data-k="rad" type="range" min="2" max="40" step="1"><output data-o="rad"></output></label>
+#+HTML:     <div class="checks">
+#+HTML:       <label><input data-k="orb" type="checkbox">Orbits</label>
+#+HTML:       <label><input data-k="com" type="checkbox">Centre of mass</label>
+#+HTML:       <label><input data-k="msz" type="checkbox">Radius ∝ m<sup>1/3</sup></label>
+#+HTML:     </div>
+#+HTML:     <h4>GIF</h4>
+#+HTML:     <div class="size">
+#+HTML:       <label>Width px<input data-k="W" type="number" min="50" max="1200"></label>
+#+HTML:       <label>Height px<input data-k="H" type="number" min="50" max="1200"></label>
+#+HTML:     </div>
+#+HTML:     <label class="row"><span>Period (s)</span><input data-k="per" type="range" min="0.5" max="10" step="0.1"><output data-o="per"></output></label>
+#+HTML:     <label class="row"><span>Frames</span><input data-k="nf" type="range" min="12" max="240" step="1"><output data-o="nf"></output></label>
+#+HTML:     <div class="btns">
+#+HTML:       <button class="play">Pause</button>
+#+HTML:       <button class="mk pri">Make GIF</button>
+#+HTML:       <a class="btn dl" hidden>Download GIF</a>
+#+HTML:     </div>
+#+HTML:     <div class="status"></div>
+#+HTML:   </div>
+#+HTML:   <div class="out"><h4>Generated GIF</h4><img alt="Generated binary orbit GIF"></div>
+#+HTML: </div>`;
+#+HTML:
+#+HTML: const FMT = {q:v=>(+v).toFixed(2), e:v=>(+v).toFixed(2), inc:v=>v+'°', scale:v=>v, rad:v=>v, per:v=>(+v).toFixed(1)+' s', nf:v=>v};
+#+HTML:
+#+HTML: // ---------- physics + drawing ----------
+#+HTML: function kepler(M, e){
+#+HTML:   let E = e < 0.8 ? M : Math.PI;
+#+HTML:   for (let i = 0; i < 50; i++){
+#+HTML:     const d = (E - e*Math.sin(E) - M) / (1 - e*Math.cos(E));
+#+HTML:     E -= d; if (Math.abs(d) < 1e-12) break;
+#+HTML:   }
+#+HTML:   return E;
+#+HTML: }
+#+HTML: function draw(g, W, H, ph, p){
+#+HTML:   g.fillStyle = '#000'; g.fillRect(0,0,W,H);
+#+HTML:   const cx = W/2, cy = H/2, a = p.scale, e = p.e, q = p.q;
+#+HTML:   const ci = Math.cos(p.inc*Math.PI/180), b = a*Math.sqrt(1-e*e);
+#+HTML:   const f1 = -q/(1+q), f2 = 1/(1+q);
+#+HTML:   const rel = E => [a*(Math.cos(E)-e), b*Math.sin(E)];
+#+HTML:   if (p.orb){
+#+HTML:     g.strokeStyle = '#a00'; g.lineWidth = 1;
+#+HTML:     for (const f of [f1,f2]){
+#+HTML:       g.beginPath();
+#+HTML:       for (let k = 0; k <= 240; k++){
+#+HTML:         const [x,y] = rel(2*Math.PI*k/240), X = cx + f*x, Y = cy - f*y*ci;
+#+HTML:         k ? g.lineTo(X,Y) : g.moveTo(X,Y);
+#+HTML:       }
+#+HTML:       g.stroke();
+#+HTML:     }
+#+HTML:   }
+#+HTML:   if (p.com){
+#+HTML:     g.strokeStyle = '#f00'; g.lineWidth = 1.5; g.beginPath();
+#+HTML:     g.moveTo(cx-6,cy); g.lineTo(cx+6,cy); g.moveTo(cx,cy-6); g.lineTo(cx,cy+6); g.stroke();
+#+HTML:   }
+#+HTML:   const [x,y] = rel(kepler(2*Math.PI*ph, e));
+#+HTML:   const r1 = p.rad, r2 = p.msz ? p.rad*Math.cbrt(q) : p.rad;
+#+HTML:   g.fillStyle = '#fff';
+#+HTML:   for (const [f,r] of [[f1,r1],[f2,r2]]){
+#+HTML:     g.beginPath(); g.arc(cx+f*x, cy-f*y*ci, Math.max(r,0.75), 0, 2*Math.PI); g.fill();
+#+HTML:   }
+#+HTML: }
+#+HTML:
+#+HTML: // ---------- GIF encoder ----------
+#+HTML: function buildPalette(frames){
+#+HTML:   const hist = new Uint32Array(32768);
+#+HTML:   for (const d of frames) for (let i = 0; i < d.length; i += 4)
+#+HTML:     hist[((d[i]>>3)<<10)|((d[i+1]>>3)<<5)|(d[i+2]>>3)]++;
+#+HTML:   const keys = [];
+#+HTML:   for (let k = 0; k < 32768; k++) if (hist[k]) keys.push(k);
+#+HTML:   keys.sort((x,y) => hist[y]-hist[x]);
+#+HTML:   const c = v => (v<<3)|(v>>2);
+#+HTML:   const pal = keys.slice(0,256).map(k => [c(k>>10), c((k>>5)&31), c(k&31)]);
+#+HTML:   while (pal.length < 256) pal.push([0,0,0]);
+#+HTML:   return pal;
+#+HTML: }
+#+HTML: function indexFrame(d, pal, lut){
+#+HTML:   const n = d.length/4, out = new Uint8Array(n);
+#+HTML:   for (let i = 0, j = 0; j < n; i += 4, j++){
+#+HTML:     const k = ((d[i]>>3)<<10)|((d[i+1]>>3)<<5)|(d[i+2]>>3);
+#+HTML:     let v = lut[k];
+#+HTML:     if (v < 0){
+#+HTML:       const r = (k>>10)<<3, gg = ((k>>5)&31)<<3, b = (k&31)<<3;
+#+HTML:       let best = 0, bd = 1e9;
+#+HTML:       for (let p = 0; p < 256; p++){
+#+HTML:         const dr = pal[p][0]-r, dg = pal[p][1]-gg, db = pal[p][2]-b, dd = dr*dr+dg*dg+db*db;
+#+HTML:         if (dd < bd){ bd = dd; best = p; }
+#+HTML:       }
+#+HTML:       v = lut[k] = best;
+#+HTML:     }
+#+HTML:     out[j] = v;
+#+HTML:   }
+#+HTML:   return out;
+#+HTML: }
+#+HTML: function lzw(idx, minCode){
+#+HTML:   const clear = 1<<minCode, eoi = clear+1, out = [];
+#+HTML:   let size = minCode+1, next = eoi+1, dict = new Map(), cur = 0, nb = 0;
+#+HTML:   const emit = c => { cur |= c<<nb; nb += size; while (nb >= 8){ out.push(cur&255); cur >>>= 8; nb -= 8; } };
+#+HTML:   emit(clear);
+#+HTML:   let pre = idx[0];
+#+HTML:   for (let i = 1; i < idx.length; i++){
+#+HTML:     const k = idx[i], key = (pre<<8)|k, v = dict.get(key);
+#+HTML:     if (v !== undefined){ pre = v; continue; }
+#+HTML:     emit(pre);
+#+HTML:     if (next === 4096){ emit(clear); dict = new Map(); size = minCode+1; next = eoi+1; }
+#+HTML:     else { if (next >= (1<<size)) size++; dict.set(key, next++); }
+#+HTML:     pre = k;
+#+HTML:   }
+#+HTML:   emit(pre); emit(eoi);
+#+HTML:   if (nb > 0) out.push(cur&255);
+#+HTML:   return out;
+#+HTML: }
+#+HTML: function encodeGIF(W, H, pal, frames, delay){
+#+HTML:   const b = [];
+#+HTML:   const s = str => { for (const ch of str) b.push(ch.charCodeAt(0)); };
+#+HTML:   const w16 = v => b.push(v&255, (v>>8)&255);
+#+HTML:   s('GIF89a'); w16(W); w16(H); b.push(0xF7, 0, 0);
+#+HTML:   for (const c of pal) b.push(c[0], c[1], c[2]);
+#+HTML:   b.push(0x21,0xFF,0x0B); s('NETSCAPE2.0'); b.push(3,1,0,0,0);
+#+HTML:   for (const f of frames){
+#+HTML:     b.push(0x21,0xF9,4,0); w16(delay); b.push(0,0);
+#+HTML:     b.push(0x2C); w16(0); w16(0); w16(W); w16(H); b.push(0, 8);
+#+HTML:     const data = lzw(f, 8);
+#+HTML:     for (let i = 0; i < data.length; i += 255){
+#+HTML:       const n = Math.min(255, data.length-i); b.push(n);
+#+HTML:       for (let j = 0; j < n; j++) b.push(data[i+j]);
+#+HTML:     }
+#+HTML:     b.push(0);
+#+HTML:   }
+#+HTML:   b.push(0x3B);
+#+HTML:   return new Uint8Array(b);
+#+HTML: }
+#+HTML:
+#+HTML: // ---------- component ----------
+#+HTML: class OrbitAnimator extends HTMLElement {
+#+HTML:   connectedCallback(){
+#+HTML:     if (this._root) { this._start(); return; }
+#+HTML:     const root = this._root = this.attachShadow({mode:'open'});
+#+HTML:     root.innerHTML = `<style>${CSS}</style>${HTML}`;
+#+HTML:     const $ = sel => root.querySelector(sel);
+#+HTML:     this.$ = $; this.cv = $('canvas'); this.ctx = this.cv.getContext('2d');
+#+HTML:     const A = (n, d) => this.hasAttribute(n) ? this.getAttribute(n) : d;
+#+HTML:     const init = {q:A('q',1), e:A('e',0.5), inc:A('inclination',40), scale:A('scale',230), rad:A('radius',14),
+#+HTML:                   W:A('width',400), H:A('height',200), per:A('period',3), nf:A('frames',60)};
+#+HTML:     for (const [k,v] of Object.entries(init)) $(`[data-k=${k}]`).value = v;
+#+HTML:     $('[data-k=orb]').checked = !this.hasAttribute('no-orbits');
+#+HTML:     $('[data-k=com]').checked = !this.hasAttribute('no-com');
+#+HTML:     $('[data-k=msz]').checked = this.hasAttribute('mass-size');
+#+HTML:     if (A('controls','true') === 'false') { $('.panel').hidden = true; }
+#+HTML:
+#+HTML:     this.playing = true; this.t0 = performance.now(); this.phase0 = 0; this.prevPer = +init.per;
+#+HTML:     for (const k of Object.keys(FMT)){
+#+HTML:       const el = $(`[data-k=${k}]`), o = $(`[data-o=${k}]`), upd = () => o.textContent = FMT[k](el.value);
+#+HTML:       el.addEventListener('input', () => {
+#+HTML:         if (k === 'per' && this.playing){ const now = performance.now(); this.phase0 = this._phase(now, this.prevPer); this.t0 = now; }
+#+HTML:         upd(); this.prevPer = +$('[data-k=per]').value;
+#+HTML:       });
+#+HTML:       upd();
+#+HTML:     }
+#+HTML:     $('.play').onclick = () => {
+#+HTML:       const now = performance.now();
+#+HTML:       if (this.playing) this.phase0 = this._phase(now, this.params().per); else this.t0 = now;
+#+HTML:       this.playing = !this.playing; $('.play').textContent = this.playing ? 'Pause' : 'Play';
+#+HTML:     };
+#+HTML:     $('.mk').onclick = () => this.makeGIF();
+#+HTML:     this._start();
+#+HTML:   }
+#+HTML:   disconnectedCallback(){ cancelAnimationFrame(this._raf); }
+#+HTML:   _phase(now, per){ return (this.phase0 + (now - this.t0)/1000/per) % 1; }
+#+HTML:   _start(){
+#+HTML:     const loop = now => {
+#+HTML:       const p = this.params();
+#+HTML:       if (this.cv.width !== p.W || this.cv.height !== p.H){ this.cv.width = p.W; this.cv.height = p.H; }
+#+HTML:       draw(this.ctx, p.W, p.H, this.playing ? this._phase(now, p.per) : this.phase0, p);
+#+HTML:       this._raf = requestAnimationFrame(loop);
+#+HTML:     };
+#+HTML:     this._raf = requestAnimationFrame(loop);
+#+HTML:   }
+#+HTML:   params(){
+#+HTML:     const v = k => this.$(`[data-k=${k}]`), n = k => +v(k).value, c = k => v(k).checked;
+#+HTML:     const clamp = (x, d) => Math.max(50, Math.min(1200, Math.round(x || d)));
+#+HTML:     return {q:n('q'), e:n('e'), inc:n('inc'), scale:n('scale'), rad:n('rad'),
+#+HTML:             orb:c('orb'), com:c('com'), msz:c('msz'),
+#+HTML:             W:clamp(n('W'),400), H:clamp(n('H'),200), per:n('per'), nf:n('nf')};
+#+HTML:   }
+#+HTML:   async makeGIF(){
+#+HTML:     const $ = this.$, p = this.params(), st = $('.status'), btn = $('.mk'), dl = $('.dl');
+#+HTML:     const tick = () => new Promise(r => setTimeout(r));
+#+HTML:     btn.disabled = true; dl.hidden = true;
+#+HTML:     try {
+#+HTML:       const c = document.createElement('canvas'); c.width = p.W; c.height = p.H;
+#+HTML:       const g = c.getContext('2d', {willReadFrequently:true}), raw = [];
+#+HTML:       for (let i = 0; i < p.nf; i++){
+#+HTML:         draw(g, p.W, p.H, i/p.nf, p);
+#+HTML:         raw.push(g.getImageData(0,0,p.W,p.H).data);
+#+HTML:         if (i % 10 === 0){ st.textContent = `Rendering frame ${i+1} / ${p.nf}`; await tick(); }
+#+HTML:       }
+#+HTML:       const pal = buildPalette(raw), lut = new Int16Array(32768).fill(-1), idx = [];
+#+HTML:       for (let i = 0; i < raw.length; i++){
+#+HTML:         idx.push(indexFrame(raw[i], pal, lut));
+#+HTML:         if (i % 10 === 0){ st.textContent = `Quantising frame ${i+1} / ${p.nf}`; await tick(); }
+#+HTML:       }
+#+HTML:       st.textContent = 'Encoding…'; await tick();
+#+HTML:       const delay = Math.max(2, Math.round(100*p.per/p.nf));
+#+HTML:       const bytes = encodeGIF(p.W, p.H, pal, idx, delay);
+#+HTML:       if (this._url) URL.revokeObjectURL(this._url);
+#+HTML:       this._url = URL.createObjectURL(new Blob([bytes], {type:'image/gif'}));
+#+HTML:       $('.out img').src = this._url; $('.out').style.display = 'block';
+#+HTML:       const name = `orbit_q${p.q.toFixed(2)}_e${p.e.toFixed(2)}.gif`, blob = new Blob([bytes], {type:'image/gif'});
+#+HTML:       dl.href = this._url; dl.download = name; dl.hidden = false;
+#+HTML:       dl.onclick = ev => {
+#+HTML:         if (!DL) return;                      // normal page: the link downloads
+#+HTML:         ev.preventDefault();                  // inside a Claude artifact: use its download prompt
+#+HTML:         DL.save({filename: name, data: blob}).catch(() => { st.textContent = 'Download cancelled or unavailable; right-click the GIF to save it.'; });
+#+HTML:       };
+#+HTML:       st.textContent = `${p.W}×${p.H}, ${p.nf} frames, ${delay*10} ms/frame (period ${(delay*p.nf/100).toFixed(2)} s), ${(bytes.length/1024).toFixed(0)} KB`;
+#+HTML:       this.dispatchEvent(new CustomEvent('gif', {detail:{url:this._url, bytes}}));
+#+HTML:     } catch (err){
+#+HTML:       st.textContent = 'Failed: ' + (err && err.message || err);
+#+HTML:     }
+#+HTML:     btn.disabled = false;
+#+HTML:   }
+#+HTML: }
+#+HTML: if (!customElements.get('orbit-animator')) customElements.define('orbit-animator', OrbitAnimator);
+#+HTML: })();
+#+HTML: </script>
+
+
 Therefore, studying exoplanets, requires understanding /binaries/
 (orbital motion and/or eclipses). only very recently (21^{st} century) we
 have started /imaging/ exoplanets by blocking the light of their host
@@ -187,16 +462,15 @@ the pulsar around the common center of mass of the planet.
 
 *Q*: How could these form?
 
-1. From the debris of the progenitor star of the pulsar
-(e.g., fallback material forms a disk -- if it has angular momentum,
-electromagnetic coupling in the plasma flow leads to the formation of
-a disk, and a planet forms in this disk).
-2. Alternatively, these could have /survived/ the explosion, and remain in
-an orbit, possibly largely perturbed.
+1. From the debris of the progenitor star of the pulsar (e.g.,
+   fallback material forms a disk -- if it has angular momentum,
+   electromagnetic coupling in the plasma flow leads to the formation
+   of a disk, and a planet forms in this disk).
+2. Alternatively, these could have /survived/ the explosion, and remain
+   in orbit, possibly largely perturbed (e.g., very eccentric).
 3. Finally, they could also be the rocky remnant of a bigger object
-(maybe a brown dwarf) who is being blasted by the pulsar and loses
-material.
-
+   (maybe a brown dwarf) who is being blasted by the pulsar and loses
+   material.
 
 Top Hat:
 - Q3: Do these count as "planets"?
