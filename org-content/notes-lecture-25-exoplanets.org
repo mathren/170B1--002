@@ -378,7 +378,7 @@ research field!
 
 
 :Recall:
-+CAPTION: LGM-1 for "Little Green Men" was the first signal from a pulsar detected by Jocelyn Bell!
+#+CAPTION: LGM-1 for "Little Green Men" was the first signal from a pulsar detected by Jocelyn Bell!
 #+ATTR_HTML: 50%
 [[./images/CP1919.png]]
 
