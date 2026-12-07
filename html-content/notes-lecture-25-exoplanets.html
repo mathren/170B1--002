@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- 2026-12-06 Sun 18:15 -->
+<!-- 2026-12-06 Sun 18:32 -->
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>ASTR170 Exoplanets</title>
@@ -12,6 +12,38 @@
 <meta name="keywords" content="Mathieu, Renzo, Mathieu Renzo,
 			       stellar evolution, ASTR170B1, University of
 			       Arizona, Steward Observatory">
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
 </head>
 <body>
 <div id="preamble" class="status">
@@ -324,14 +356,12 @@ customElements.define('psr-timing-widget',W);
 electromagnetic coupling in the plasma flow leads to the formation of
 a disk, and a planet forms in this disk).
 </p>
-
 <ol class="org-ol">
 <li>Alternatively, these could have <i>survived</i> the explosion, and remain in</li>
 </ol>
 <p>
 an orbit, possibly largely perturbed.
 </p>
-
 <ol class="org-ol">
 <li>Finally, they could also be the rocky remnant of a bigger object</li>
 </ol>
@@ -358,14 +388,70 @@ did <i>not</i> consider planets around pulsars for the <i>first</i> planet
 detection!)
 </p>
 
+
+
+<figure id="org-element-7">
+<img src="images/51pegb_RV.png" alt="51pegb_RV.png" width="50%">
+
+<figcaption><span class="figure-number">Figure 2: </span>Radial velocity as a function of orbital phase &Phi; detected from the Doppler shift of the spectral lines of 51 Peg. From <a href="https://www.nature.com/articles/Art1">Mayor &amp; Queloz 1995</a>. Note the units: \(\mathrm{m\ s^{-1}}\), today a factor of \(\sim100\times\) better if possible.</figcaption>
+</figure>
+
+
 <p>
-Note the nomenclature: this planet was discovered
+On this planet, the whole <i>year</i> (time it takes to go around the star 51
+Pegasi) only 4 of Earth's days: it orbits closest in than Mercury, but
+has a mass larger than Jupiter! This maximizes the motion of the star
+in the planet-star binary, because it pulls away from the center of
+mass of the system from the geometric center of the star.
 </p>
+
+
+<figure id="org-element-8">
+<img src="./images/51Pegb.jpg" alt="51Pegb.jpg" width="100%">
+
+<figcaption><span class="figure-number">Figure 3: </span>51 Pegasi b compared to Jupiter and the Sun.</figcaption>
+</figure>
+
+<p>
+Note the nomenclature: this planet was discovered around the star 51
+Pegasi, and was thus called <code>same-as-the-host-star-star</code> + <code>b</code>: the
+initial signal suggested and object of <i>planet-sized mass</i> perturbing
+the orbit of the star.
+</p>
+</div>
+<div id="outline-container-a-gas-giant-so-close-to-the-star" class="outline-4">
+<h4 id="a-gas-giant-so-close-to-the-star"><a href="#a-gas-giant-so-close-to-the-star">A gas giant so close to the star?!</a></h4>
+<div class="outline-text-4" id="text-org-element-9">
+<p>
+The mass (&gt; Jupiter) and distance from the star (&le; Mercury's to the
+Sun) pose a challenge to<a href="notes-lecture-12-planet-formation.html#org-element-10"> planet formation</a> models: giant planets are
+supposed to form where large icy cores form <i>beyond</i> the snow line!
+</p>
+
+<p>
+The detection of planets like 51 Pegasi b was followed by an initial
+<i>overpopulation</i> of so-called "hot Jupiters" because they are easier to
+find relatively to other planets, and this also lead to the
+development of several models for their formation.
+</p>
+
+<p>
+A leading one is the idea of "jumping jupiters": when the star clears
+the gas in the disk (by a combination of accretion and
+mechanical/radiative feedback), this perturbs the orbits. The N-body
+problem (N being the number of planets around a star here) is <i>chaotic</i>,
+that is very sensitive to the initial conditions: it appears in some
+cases the perturbations induced by the loss of mass of the disk causes
+inward motion of some far away gas giants. Even in the Solar system
+this may have happened (roughly at the same time comets rained the
+bulk of the H<sub>2</sub>O on Earth).
+</p>
+</div>
 </div>
 </div>
 <div id="outline-container-from-individual-planets-to-populations" class="outline-3">
 <h3 id="from-individual-planets-to-populations"><a href="#from-individual-planets-to-populations">From individual planets to populations</a></h3>
-<div class="outline-text-3" id="text-org-element-7">
+<div class="outline-text-3" id="text-org-element-11">
 <ul class="org-ul">
 <li>Kepler</li>
 <li>TESS</li>
@@ -374,7 +460,7 @@ Note the nomenclature: this planet was discovered
 </div>
 <div id="outline-container-month-old-candidates-from-i-gaia-i-dr4" class="outline-3">
 <h3 id="month-old-candidates-from-i-gaia-i-dr4"><a href="#month-old-candidates-from-i-gaia-i-dr4">Month-old candidates from <i>Gaia</i> DR4</a></h3>
-<div class="outline-text-3" id="text-org-element-8">
+<div class="outline-text-3" id="text-org-element-12">
 <ul class="org-ul">
 <li>Gaia DR4!</li>
 </ul>

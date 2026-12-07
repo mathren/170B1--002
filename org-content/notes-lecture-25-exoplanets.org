@@ -58,6 +58,7 @@ exoplanet to date. These are generally found through the /delay/ in
 arrival time of the pulsar's pulses due to the /tiny/ orbital motion of
 the pulsar around the common center of mass of the planet.
 
+#+COMMENT: Claude Opus 5.5 generated
 #+HTML: <!-- PSR 1829-10 pulse-timing widget. Paste this whole block where the widget should appear.
 #+HTML:      Options: theme="dark" (default) or theme="light"; height="480" (px, default scales with width). -->
 #+HTML: <psr-timing-widget theme="dark"></psr-timing-widget>
@@ -190,10 +191,8 @@ the pulsar around the common center of mass of the planet.
 (e.g., fallback material forms a disk -- if it has angular momentum,
 electromagnetic coupling in the plasma flow leads to the formation of
 a disk, and a planet forms in this disk).
-
 2. Alternatively, these could have /survived/ the explosion, and remain in
 an orbit, possibly largely perturbed.
-
 3. Finally, they could also be the rocky remnant of a bigger object
 (maybe a brown dwarf) who is being blasted by the pulsar and loses
 material.
@@ -207,8 +206,46 @@ Top Hat:
 did /not/ consider planets around pulsars for the /first/ planet
 detection!)
 
-Note the nomenclature: this planet was discovered
 
+#+CAPTION: Radial velocity as a function of orbital phase \Phi detected from the Doppler shift of the spectral lines of 51 Peg. From [[https://www.nature.com/articles/Art1][Mayor & Queloz 1995]]. Note the units: $\mathrm{m\ s^{-1}}$, today a factor of $\sim100\times$ better if possible.
+#+ATTR_HTML: :width 50%
+[[file:images/51pegb_RV.png]]
+
+
+On this planet, the whole /year/ (time it takes to go around the star 51
+Pegasi) only 4 of Earth's days: it orbits closest in than Mercury, but
+has a mass larger than Jupiter! This maximizes the motion of the star
+in the planet-star binary, because it pulls away from the center of
+mass of the system from the geometric center of the star.
+
+#+CAPTION: 51 Pegasi b compared to Jupiter and the Sun.
+[[./images/51Pegb.jpg]]
+
+Note the nomenclature: this planet was discovered around the star 51
+Pegasi, and was thus called =same-as-the-host-star-star= + =b=: the
+initial signal suggested and object of /planet-sized mass/ perturbing
+the orbit of the star.
+
+*** A gas giant so close to the star?!
+
+The mass (\gt Jupiter) and distance from the star (\le Mercury's to the
+Sun) pose a challenge to[[file:notes-lecture-12-planet-formation.org::*Current models of planet formation][ planet formation]] models: giant planets are
+supposed to form where large icy cores form /beyond/ the snow line!
+
+The detection of planets like 51 Pegasi b was followed by an initial
+/overpopulation/ of so-called "hot Jupiters" because they are easier to
+find relatively to other planets, and this also lead to the
+development of several models for their formation.
+
+A leading one is the idea of "jumping jupiters": when the star clears
+the gas in the disk (by a combination of accretion and
+mechanical/radiative feedback), this perturbs the orbits. The N-body
+problem (N being the number of planets around a star here) is /chaotic/,
+that is very sensitive to the initial conditions: it appears in some
+cases the perturbations induced by the loss of mass of the disk causes
+inward motion of some far away gas giants. Even in the Solar system
+this may have happened (roughly at the same time comets rained the
+bulk of the H_{2}O on Earth).
 
 
 ** From individual planets to populations
