@@ -759,7 +759,7 @@ infographics, and educational material.
 Nasa maintains a public [[https://exoplanetarchive.ipac.caltech.edu/][archive of all known exoplanets]], to date we
 have \sim6500 confirmed exoplanets and more than 17000 candidates! You
 can generate there plots of the distributions ([[https://exoplanetarchive.ipac.caltech.edu/HistogramPlot/][histograms]] and
-[[https://exoplanetarchive.ipac.caltech.edu/ScatterPlot/][scatter plots]])
+[[https://exoplanetarchive.ipac.caltech.edu/ScatterPlot/][scatter plots]], the plots below are made with this tool).
 
 ** Types of planets
 
