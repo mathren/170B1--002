@@ -2,7 +2,7 @@
 #+author: Mathieu Renzo
 #+email: mrenzo@arizona.edu
 #+PREVIOUS_PAGE: notes-lecture-26-astrobiology.org
-#+NEXT_PAGE: index.org
+#+NEXT_PAGE: index.org  # loop to start
 
 * Study guide for final exam
 
