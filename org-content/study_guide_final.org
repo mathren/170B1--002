@@ -1,0 +1,155 @@
+#+title: ASTR170 Study guide final
+#+author: Mathieu Renzo
+#+email: mrenzo@arizona.edu
+#+PREVIOUS_PAGE: notes-lecture-26-astrobiology.org
+#+NEXT_PAGE: index.org
+
+* Study guide for final exam
+
+The final will be administered in our usual classroom (N210) via
+TopHat and is *closed book*. You will be allowed one 3” x 5” notecard
+(double sided).
+
+The final will cover everything that we have done in class. In
+particular, study:
+- Reading materials listed below
+- Lecture notes
+- Mastering Astronomy homework (the Study Area is very useful)
+- Midterm solutions – review your midterm results on Top Hat if you
+  haven’t and make sure you understand the questions you got wrong!
+
+The material that was not tested on Midterms 1 and 2 (i.e. Chapters
+13, 18-24) will be more heavily emphasized, but the whole semester
+will be represented in the final.
+
+* Key Concepts
+
+Chapters 1-12, 14-17: See study guides for [[./study_guide_midterm1.org][Midterms 1]] & [[./study_guide_midterm2.org][2]]
+
+
+** Week 12
+Chapters 19, 20
+
+*** Questions/concepts:
+- White Dwarfs: What are they made of and what supports them against gravity?
+- How big are they?
+- What happens to their size as they gain mass?
+- Why is there a limit on the mass of a white dwarf?
+- How can a white dwarf gain mass?
+- What is the difference between the supernovae from massive stars and
+  white dwarfs?
+- Neutron Stars: What are they? How are they made? What supports them against gravity?
+- What is a pulsar?
+- Black Holes: What are they? What recent evidence do we have of their existence?
+- How do the sizes of black holes, neutron stars, and white dwarfs compare?
+- What observations have we made of black holes? How is this possible?
+- What causes gamma-ray bursts? What happens when neutron stars merge?
+- When black holes merge?
+
+** Week 13
+Chapters 21, 22
+
+*** Questions/concepts:
+Milky Way
+- What are the structural components of the Milky Way galaxy?
+- How do stars orbit in each component?
+- What types of stars are found in each?
+- Where does star formation occur?
+- What is an ionization nebula? What does it signify in a galaxy?
+Galactic recycling
+- What are the stages in the life cycle of gas in the interstellar medium?
+- Where in a galaxy does star formation occur?
+Galaxy formation
+- How do stars in the halo/bulge differ from those in the disk? Why?
+- How does a spiral galaxy form?
+- What is the evidence for a black hole at our galaxy’s center?
+
+** Week 14
+Chapters 21, 22
+
+*** Questions/concepts:
+Galaxy types
+- What are the three types of galaxies?
+- How are they different? Which form stars? Which have gas/dust?
+- What is the “tuning fork” diagram? Do galaxies evolve across it?
+Distance ladder
+- What different distance measurement techniques exist to determine
+  distances to stars and galaxies?
+- What is a “standard candle”? Why are they important?
+- What are examples of standard candles?
+- What is a Cepheid variable star? Why are they useful for measuring
+  distances to faraway galaxies?
+- Why are type Ia supernovae useful for measuring distances?
+Expansion of the universe
+- If the universe is expanding, where is the center (or is there one)?
+- What is the “cosmological principle”?
+- How do we infer the age of the universe from Hubble’s Law and the
+  expansion of the universe?
+- What is the “lookback time” to an object?
+- What is “cosmological redshift”? How does it differ from a simple
+  Doppler shift?
+
+** Week 15
+Chapters 22, 23
+
+*** Questions/concepts
+Cosmology
+- How do we study galaxy formation and observe galaxy evolution?
+- Why do galaxies differ?
+- How does gas cycle through galaxies?
+- Do supermassive black holes regulate galaxy evolution?
+Big Bang History
+- What happens to light, particles, and forces in the early universe?
+- What are the four forces in the universe? How were they different
+- early in the history of the universe?
+- In which order do important events like these happen? CMB released,
+- inflation, nucleosynthesis, antimatter annihilation, galaxy formation
+Cosmic Microwave Background
+- What is the Cosmic Microwave Background?
+- Where does the CMB come from? When does the CMB come from?
+- Why is it so faint now?
+- What controversy did the discovery of the CMB resolve?
+- What does the spectrum of the CMB look like? Why is this important?
+- Why is it a problem that the CMB is so uniform?
+Big Bang Nucleosynthesis
+- Why is the universe 25% Helium?
+Inflation
+- What is Inflation? When did it happen?
+- What three mysteries about the Big Bang are solved by inflation?
+- What does it mean for the universe to be flat?
+- How do we know the universe is flat?
+Dark Matter
+- What is a rotation curve? How does it tell us about dark matter?
+- What does the rotation curve of the Milky Way or other nearby
+  galaxies look like? How does it differ from the rotation curve of the
+  Solar System?
+- How did Zwicky infer the existence of dark matter in galaxy clusters?
+- What is gravitational lensing? What does it tell us about dark matter
+  in galaxy clusters?
+Dark Energy
+- What determines the expansion history of the universe?
+- What will the expansion history look like in a universe with very low
+  energy density? In a very high density universe? (Ignoring dark
+  energy for now)
+- How was the universe found to be accelerating?
+- What is the fate of the universe?
+
+** Week 16
+Chapters 13, 24
+
+Planet Finding
+- Can we directly observe planets around stars? Why is it hard?
+- Why does a planet make a star wobble?
+- How can we find planets with stellar spectra? What kinds of planets
+  does this find? Why?
+- How do we find planets that pass in front of their star?
+- What techniques have found the most planets?
+- What approach did the Kepler satellite use?
+- How do the planets we have found compare to those in
+  our Solar System? Why are they so different?
+- How common are planets?
+Life
+- When did life arise on Earth?
+- What makes a planet habitable? What is the “habitable zone”?
+- What is the Drake Equation? What does it imply about the number of
+  extraterrestrial civilizations out there?

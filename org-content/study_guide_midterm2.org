@@ -47,7 +47,6 @@ represented by the lectures*. In particular, study:
 - Moons of the solar system
 - minor bodies of the solar system (asteroids, comets, Kuiper belt)
 
-
 ** Week 8
 *Reading*: Chapters 11, 12, 14
 
@@ -59,7 +58,6 @@ represented by the lectures*. In particular, study:
 - planet migration
 - proto-planetary disk evolution
 - planetary interiors
-
 
 ** Week 9
 *Reading*: Chapter 14, 15
