@@ -31,16 +31,19 @@ Chapters 1-12, 14-17: See study guides for [[./study_guide_midterm1.org][Midterm
 Chapters 19, 20
 
 *** Questions/concepts:
-- White Dwarfs: What are they made of and what supports them against gravity?
+*White Dwarfs*
+- What are they made of and what supports them against gravity?
 - How big are they?
 - What happens to their size as they gain mass?
 - Why is there a limit on the mass of a white dwarf?
 - How can a white dwarf gain mass?
 - What is the difference between the supernovae from massive stars and
   white dwarfs?
-- Neutron Stars: What are they? How are they made? What supports them against gravity?
+*Neutron Stars*
+- What are they? How are they made? What supports them against gravity?
 - What is a pulsar?
-- Black Holes: What are they? What recent evidence do we have of their existence?
+*Black Holes*
+- What are they? What recent evidence do we have of their existence?
 - How do the sizes of black holes, neutron stars, and white dwarfs compare?
 - What observations have we made of black holes? How is this possible?
 - What causes gamma-ray bursts? What happens when neutron stars merge?
@@ -50,16 +53,16 @@ Chapters 19, 20
 Chapters 21, 22
 
 *** Questions/concepts:
-Milky Way
+*Milky Way*
 - What are the structural components of the Milky Way galaxy?
 - How do stars orbit in each component?
 - What types of stars are found in each?
 - Where does star formation occur?
 - What is an ionization nebula? What does it signify in a galaxy?
-Galactic recycling
+*Galactic recycling*
 - What are the stages in the life cycle of gas in the interstellar medium?
 - Where in a galaxy does star formation occur?
-Galaxy formation
+*Galaxy formation*
 - How do stars in the halo/bulge differ from those in the disk? Why?
 - How does a spiral galaxy form?
 - What is the evidence for a black hole at our galaxy’s center?
@@ -68,11 +71,11 @@ Galaxy formation
 Chapters 21, 22
 
 *** Questions/concepts:
-Galaxy types
+*Galaxy types*
 - What are the three types of galaxies?
 - How are they different? Which form stars? Which have gas/dust?
 - What is the “tuning fork” diagram? Do galaxies evolve across it?
-Distance ladder
+*Distance ladder*
 - What different distance measurement techniques exist to determine
   distances to stars and galaxies?
 - What is a “standard candle”? Why are they important?
@@ -80,7 +83,7 @@ Distance ladder
 - What is a Cepheid variable star? Why are they useful for measuring
   distances to faraway galaxies?
 - Why are type Ia supernovae useful for measuring distances?
-Expansion of the universe
+*Expansion of the universe*
 - If the universe is expanding, where is the center (or is there one)?
 - What is the “cosmological principle”?
 - How do we infer the age of the universe from Hubble’s Law and the
@@ -93,32 +96,32 @@ Expansion of the universe
 Chapters 22, 23
 
 *** Questions/concepts
-Cosmology
+*Cosmology*
 - How do we study galaxy formation and observe galaxy evolution?
 - Why do galaxies differ?
 - How does gas cycle through galaxies?
 - Do supermassive black holes regulate galaxy evolution?
-Big Bang History
+*Big Bang History*
 - What happens to light, particles, and forces in the early universe?
 - What are the four forces in the universe? How were they different
 - early in the history of the universe?
 - In which order do important events like these happen? CMB released,
 - inflation, nucleosynthesis, antimatter annihilation, galaxy formation
-Cosmic Microwave Background
+*Cosmic Microwave Background*
 - What is the Cosmic Microwave Background?
 - Where does the CMB come from? When does the CMB come from?
 - Why is it so faint now?
 - What controversy did the discovery of the CMB resolve?
 - What does the spectrum of the CMB look like? Why is this important?
 - Why is it a problem that the CMB is so uniform?
-Big Bang Nucleosynthesis
+*Big Bang Nucleosynthesis*
 - Why is the universe 25% Helium?
-Inflation
+*Inflation*
 - What is Inflation? When did it happen?
 - What three mysteries about the Big Bang are solved by inflation?
 - What does it mean for the universe to be flat?
 - How do we know the universe is flat?
-Dark Matter
+*Dark Matter*
 - What is a rotation curve? How does it tell us about dark matter?
 - What does the rotation curve of the Milky Way or other nearby
   galaxies look like? How does it differ from the rotation curve of the
@@ -126,7 +129,7 @@ Dark Matter
 - How did Zwicky infer the existence of dark matter in galaxy clusters?
 - What is gravitational lensing? What does it tell us about dark matter
   in galaxy clusters?
-Dark Energy
+*Dark Energy*
 - What determines the expansion history of the universe?
 - What will the expansion history look like in a universe with very low
   energy density? In a very high density universe? (Ignoring dark
@@ -137,7 +140,7 @@ Dark Energy
 ** Week 16
 Chapters 13, 24
 
-Planet Finding
+*Planet Finding*
 - Can we directly observe planets around stars? Why is it hard?
 - Why does a planet make a star wobble?
 - How can we find planets with stellar spectra? What kinds of planets
@@ -148,7 +151,7 @@ Planet Finding
 - How do the planets we have found compare to those in
   our Solar System? Why are they so different?
 - How common are planets?
-Life
+*Astrobiology*
 - When did life arise on Earth?
 - What makes a planet habitable? What is the “habitable zone”?
 - What is the Drake Equation? What does it imply about the number of
