@@ -11,7 +11,7 @@
 
 * Astrobiology
 
-This is a recently developed cross-disciplinary field that started in
+This is a recently developed multidisciplinary field that started in
 the late 20^{th} century (recall that the [[file:notes-lecture-24-exoplanets.org::*History of exoplanet discoveries][first detections of exoplanets]]
 are from the 1990s!), which combines astronomy, biology, planetary
 sciences (think geology) and aims at the detection of /biosignatures/
@@ -128,6 +128,20 @@ biological material even older than 3.5 billion years.
 
 #+CAPTION: Nodules containing high $^{12}\mathrm{C}/^{13}\mathrm{C}$ ratio in a rock from Labrador in Canada.
 [[file:images/labrador_rock.png]]
+
+** Sometimes it's the small things that have the largest impact
+A classic biosignature to look for is high abundance of O_{2} molecules
+(21% of Earth's atmosphere). This high and stable percentage of oxygen
+molecules on Earth is maintained by photosynthetic processes done by
+cyanobacteria
+
+#+CAPTION: Microscopic photo of modern-day cyanobacteria. Their ancestors may have established the high O_{2} abundance in the Earth's atmosphere and they keep maintaining it.
+[[file:images/cyanobacteria.png]]
+
+
+Therefore, spectroscopy of planets atmosphere (through /transmission
+spectroscopy/ now possible with /JWST/) to detect O_{2} lines is a prime
+tool for astrobiology.
 
 
 ** Extremophiles
@@ -347,8 +361,7 @@ a promising location for life to develop. Tectonic activity may be a
 key ingredient to kick start the formation of the molecular building
 blocks of life.
 
-
-* SETI
+* Search for Extraterrestrial Intelligence (SETI)
 
 - Top Hat: Q3
 
