@@ -74,12 +74,10 @@ We saw that the late 1800-early 1900 saw a debate between biologists,
 geologists, and astrophysicists on the age of the Earth and Sun. The
 geological evidence requires billions of years to shape the Earth's
 surface like we see it, and such time would allow for evolutionary
-processes to shape the Earth's biome.
-
-When (and where) did life arise on Earth? This is still a topic of
-research, but the oldest fossil evidence comes from Ocean floors is \sim
->3.5 billion years old, just 1 billion years after the formation of
-the Earth.
+processes to shape the Earth's biome. When (and where) did life arise
+on Earth? This is still a topic of research, but the oldest fossil
+evidence comes from Ocean floors is \sim >3.5 billion years old, just 1
+billion years after the formation of the Earth.
 
 
 #+CAPTION: Example of a \sim 3.5 billion-years-old microfossil from Australia. Note that this is already a complex multi-cellular organism.
