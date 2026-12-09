@@ -6,7 +6,6 @@
 
 *Reading*: Chapter 24, [[https://science.nasa.gov/universe/search-for-life/life-on-other-planets-what-is-life-and-what-does-it-need/][NASA astrobiology page]], [[https://www.science.org/doi/10.1126/science.131.3414.1667][Freeman Dyson original (tongue-in-cheek) article on alien super-structures]]
 
-- Top Hat
 
 * Astrobiology
 
@@ -35,7 +34,8 @@ To understand what we can look for, we only know of one celestial body
 that /for sure/ hosts life: the Earth! Therefore, it is useful to think
 of /what signals detectable from other planets does life on Earth
 produce/? Here other planets includes both within the solar system and
-exoplanets.
+exoplanets. As often in astrophysics, comparative studies (in this
+case of Earth with other hypothetical planets) are important.
 
 * Definition of life
 
@@ -60,6 +60,32 @@ which just means it's not a good definition.
 - Top Hat: are viruses alive?
 
 * Life on Earth
+
+
+#+CAPTION: Timeline of the evolution of Earth from a biological point of view.
+[[file:images/earth_bio_timeline.png]]
+
+
+
+We saw that the late 1800-early 1900 saw a debate between biologists,
+geologists, and astrophysicists on the age of the Earth and Sun. The
+geological evidence requires billions of years to shape the Earth's
+surface like we see it, and such time would allow for evolutionary
+processes to shape the Earth's biome.
+
+When (and where) did life arise on Earth? This is still a topic of
+research, but the oldest fossil evidence comes from Ocean floors is \sim
+3.5 billion years old, just 1 billion years after the formation of the
+Earth.
+
+
+#+CAPTION: Example of a \sim 3.5 billion-years-old microfossil from Australia. Note that this is already a complex multi-cellular organism.
+[[file:images/Microfossil.png]]
+
+Note that the times closer to use are probed with much more detail
+than older times: this is an effect of erosion and tectonics on Earth
+that churn the surface rocks wiping away evidence much older than the
+timescale for these processes.
 
 
 ** Habitable zone
@@ -101,6 +127,17 @@ minor body generating dusty clouds of material orbiting the star. This was also 
 
 * Fermi paradox
 
+Given the vast number of stars and potentially habitable planets in
+our observable Universe, /why is there no clear evidence of
+extraterrestrial civilizations?/
+
+This question was asked (in the form of "But where is everybody?") by
+[[https://en.wikipedia.org/wiki/Enrico_Fermi][Enrico Fermi]], and it is often referred to as a /paradox/, although
+technically there are many /non-paradoxical/ solutions.
+
+** Life is rare
+
+** Great firewall
 
 * Drake equation
 
