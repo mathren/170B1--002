@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- 2026-12-09 Wed 10:05 -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ASTR170 Exoplanets</title>
+<meta name="author" content="Mathieu Renzo" />
+<meta name="generator" content="Org Mode" />
+<link rel="stylesheet" href="./css/style.css" />
+<link rel="stylesheet" href="./fontawesome-free-6.7.2-web/css/all.min.css">
+<meta name="keywords" content="Mathieu, Renzo, Mathieu Renzo,
+			       stellar evolution, ASTR170B1, University of
+			       Arizona, Steward Observatory">
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="preamble" class="status">
+<!-- Preamble -->
+<!-- The header -->
+<div class="header">
+
+  <!-- The site name -->
+  <div class="site-name">
+    <a id="top" href="./index.html">ASTR170B1</a>
+  </div>
+
+  <!-- The hamburger -->
+  <div class="hamburger">
+    <div id="myLinks" class="menu">
+      <a href="./index.html">Home</a>
+      <a href="./syllabus170B1.html">Syllabus</a>
+      <a href="./access_howto.html">How to</a>
+      <a href="./schedule.html">Schedule</a>
+      <!-- <a href="./projects.html">Projects</a> -->
+    </div>
+    <a  href="javascript:void(0);" class="icon" onclick="HamburgerMenuFunction()">
+      <i class="fa fa-bars"></i>
+    </a>
+  </div>
+
+  <div class="navbar">
+    <a href="./syllabus170B1.html">Syllabus</a>
+    <a href="./access_howto.html">How to access</a>
+    <a href="./schedule.html">Schedule</a>
+    <!-- <a href="./projects.html">Projects</a> -->
+  </div>
+</div>
+
+<!-- scripts -->
+<!-- menu  -->
+<script>
+  function HamburgerMenuFunction() {
+      var x = document.getElementById("myLinks");
+      if (x.style.display === "block") {
+	  x.style.display = "none";
+      } else {
+	  x.style.display = "block";
+      }
+  }
+</script>
+
+<!-- toggle drawers -->
+<script>
+  function toggleDrawer(id) {
+      const drawer = document.getElementById(id);
+      drawer.style.display = drawer.style.display === "none" ? "block" : "none";
+  }
+</script>
+
+<!-- toggle dark mode -->
+<script>
+  window.onload = () => {
+      const toggleButton = document.getElementById("light-dark-toggle");
+      const body = document.body;
+      const html = document.documentElement;
+
+
+      // Check localStorage for user preference
+      if (localStorage.getItem("theme") === "dark") {
+          body.classList.add("dark-mode");
+	  html.classList.toggle("dark-mode");
+      }
+
+      // Toggle theme on click
+      toggleButton.addEventListener("click", () => {
+          body.classList.toggle("dark-mode");
+  html.classList.toggle("dark-mode");
+
+          // Save user preference
+          if (body.classList.contains("dark-mode")) {
+              localStorage.setItem("theme", "dark");
+          } else {
+              localStorage.setItem("theme", "light");
+          }
+      });
+  };
+</script>
+<!-- end scripts-->
+</div>
+<div id="content" class="content">
+<p>
+<b>Reading</b>: Chapter 13, <a href="https://science.nasa.gov/exoplanets/">relatively up-to-date NASA data</a>
+</p>
+
+<p>
+Top Hat:
+</p>
+<ul class="org-ul">
+<li>Q1: definition of planet</li>
+<li>Q2: orbit/CM (RV and astrometry)</li>
+</ul>
+<div id="outline-container-history-of-exoplanet-discoveries" class="outline-2">
+<h2 id="history-of-exoplanet-discoveries"><a href="#history-of-exoplanet-discoveries">History of exoplanet discoveries</a></h2>
+<div class="outline-text-2" id="text-org-element-1">
+<p>
+The discovery of planets orbiting stars other than the Sun, although
+long theorized, is a relatively new <i>empirical</i> discovery, with the
+first confirmed exoplanets in the early 1990s.
+</p>
+</div>
+<div id="outline-container-to-find-planets-you-need-to-understand-the-host-star" class="outline-3">
+<h3 id="to-find-planets-you-need-to-understand-the-host-star"><a href="#to-find-planets-you-need-to-understand-the-host-star">To find planets, you need to understand the host star</a></h3>
+<div class="outline-text-3" id="text-org-element-2">
+<p>
+As we will see, a common <i>theme</i> to find planets is to infer their
+presence from the effect they have on their host star.
+The first effect is that as the planet orbit the star, the star orbits
+the planet.
+</p>
+
+<p>
+Therefore, studying exoplanets, requires understanding <i>binaries</i>
+(orbital motion and/or eclipses). only very recently (21<sup>st</sup> century) we
+have started <i>imaging</i> exoplanets by blocking the light of their host
+star, and with <i>JWST</i> take <i>spectra</i> of light from said host star
+filtering through the exoplanet's atmosphere. In both cases
+understanding extremely well the host star is key to be able to find
+and study the planet(s) orbiting it!
+</p>
+
+<p>
+Also, note all these rapid developments make exoplanets a very active research field.
+</p>
+</div>
+</div>
+<div id="outline-container-the-first-one-is-always-weird" class="outline-3">
+<h3 id="the-first-one-is-always-weird"><a href="#the-first-one-is-always-weird">The first one is always weird!</a></h3>
+<div class="outline-text-3" id="text-org-element-3">
+<p>
+1991: first <a href="https://en.wikipedia.org/wiki/Pulsar_planet">exoplanet around a pulsar</a> reported by <a href="https://www.nature.com/articles/352311a0">Bailes et al. 1991</a>.
+</p>
+
+
+<figure id="org-element-4">
+<img src="./images/artist_planet_psr.jpg" alt="artist_planet_psr.jpg" width="100%">
+
+<figcaption><span class="figure-number">Figure 1: </span>Artist impression of planets around a pulsar, with a beam of radiation. The planet in the foreground is depicted with a stron aurora: pulsars have strong magnetic fields (causing the beaming radiation).</figcaption>
+</figure>
+
+<div class="org-drawer-container">
+  <button class="org-drawer-toggle" onclick="toggleDrawer('drawer-Recall-1')">Recall ▼</button>
+  <div id="drawer-Recall-1" class="org-drawer-content" style="display: none;"><p>
++CAPTION: LGM-1 for "Little Green Men" was the first signal from a pulsar detected by Jocelyn Bell!
+</p>
+
+<figure id="org-element-5">
+<img src="./images/CP1919.png" alt="CP1919.png" width="100%">
+
+</figure>
+
+<p>
+A pulsar is a periodic "flash" of light repeating with very high
+precision (comparable to atomic clocks), interpreted as a fast
+rotating neutron star periodically pointing a beam at our line of
+sight. Neutron stars are the remnant of stars that explode as
+supernovae.
+</p>
+</div>
+</div>
+
+<p>
+A few of these are known today, including the smallest (in radius)
+exoplanet to date. These are generally found through the <i>delay</i> in
+arrival time of the pulsar's pulses due to the <i>tiny</i> orbital motion of
+the pulsar around the common center of mass of the planet.
+</p>
+
+<div class="HTML" id="org-element-6">
+<p>
+&lt;div&gt;
+&lt;style&gt;
+.fig{position:relative;height:clamp(460px,68vh,680px);background:var(&#x2013;panel);border-radius:14px}
+.fig&gt;canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:12px;color:var(&#x2013;mut);font-size:14px}
+button{font:inherit;font-size:16px;color:var(&#x2013;ink);background:#1c2438;border:1px solid var(&#x2013;line);border-radius:10px;min-height:44px;padding:0 18px;cursor:pointer}
+button:focus-visible{outline:2px solid var(&#x2013;s1);outline-offset:2px}
+.key{display:inline-flex;align-items:center;gap:6px}.key i{width:14px;height:4px;border-radius:2px;display:inline-block}
+&lt;/style&gt;
+&lt;section class="band" style="padding-top:0"&gt;
+&lt;div class="fig"&gt;&lt;canvas id="cv" role="img" aria-label="Animation: two pulsars with rotating beams send pulses to a telescope. The pulsar without a planet produces evenly spaced pulses on the flux graph; the one with a planet wobbles, and its pulses drift early and late relative to the even ones."&gt;&lt;/canvas&gt;&lt;/div&gt;
+&lt;div class="ctl"&gt;
+&lt;button id="pp" type="button"&gt;Pause&lt;/button&gt;
+&lt;span class="key"&gt;&lt;i style="background:var(&#x2013;s1)"&gt;&lt;/i&gt;No planet&lt;/span&gt;
+&lt;span class="key"&gt;&lt;i style="background:var(&#x2013;s2)"&gt;&lt;/i&gt;With planet&lt;/span&gt;
+&lt;span&gt;Dashed lines: when evenly spaced pulses would arrive.&lt;/span&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+</p>
+
+<p>
+&lt;style&gt;
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 32px;padding-top:0}
+.notes h2{font-size:18px;margin:0 0 4px}.notes p{margin:0;color:var(&#x2013;mut);font-size:15px}
+&lt;/style&gt;
+&lt;section class="band notes"&gt;
+&lt;div&gt;&lt;h2&gt;Why the timing shifts&lt;/h2&gt;&lt;p&gt;The pulsar and planet orbit their common centre of mass. Light-travel time to Earth changes by Δt = (a&lt;sub&gt;psr&lt;/sub&gt; sin i / c)·sin(2πt/P&lt;sub&gt;orb&lt;/sub&gt;), so the pulse arrival times (residuals) trace a sinusoid with the orbital period.&lt;/p&gt;&lt;/div&gt;
+&lt;div&gt;&lt;h2&gt;What is exaggerated&lt;/h2&gt;&lt;p&gt;Spin period slowed from 0.33 s to 0.8 s, orbit shortened to 10 spins, and the delay made ±20% of a spin. The real 1991 claim was a ~10 Earth-mass planet on a ~6-month orbit.&lt;/p&gt;&lt;/div&gt;
+&lt;div&gt;&lt;h2&gt;The twist&lt;/h2&gt;&lt;p&gt;Bailes, Lyne &amp;amp; Shemar announced the planet in 1991 and retracted it in 1992: the 6-month signal came from mis-modelling Earth's own slightly eccentric orbit, not a planet.&lt;/p&gt;&lt;/div&gt;
+&lt;/section&gt;
+</p>
+
+<p>
+&lt;script&gt;
+{
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d'),pp=document.getElementById('pp');
+const P=0.8,Porb=10*P,Om=2*Math.PI/Porb,TAU=0.2*P,T0=1.7,SIG=0.035;
+const css=n=&gt;getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const C={s1:css('&#x2013;s1'),s2:css('&#x2013;s2'),ink:css('&#x2013;ink'),mut:css('&#x2013;mut'),line:css('&#x2013;line')};
+let W=0,H=0,dpr=1,ts=9.2,last=null,run=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+pp.textContent=run?'Pause':'Play';
+function size(){const r=cv.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;if(!run)draw()}
+const ro=new ResizeObserver(size);ro.observe(cv);
+pp.addEventListener('click',()=&gt;{run=!run;pp.textContent=run?'Pause':'Play';last=null;if(run)requestAnimationFrame(loop)});
+const tA1=k=&gt;k*P+T0, tA2=k=&gt;k*P+T0-TAU*Math.cos(Om*k*P);
+const noise=t=&gt;{const x=Math.sin(t*1e3*12.9898)*43758.5453;return x-Math.floor(x)-0.5};
+function flux(t,f){const k0=Math.round((t-T0)/P);let s=0;for(let k=k0-1;k&lt;=k0+1;k++){if(k&lt;0)continue;const d=t-f(k);s+=Math.exp(-d*d/(2*SIG*SIG))}return s+0.07*noise(t)}
+function rr(x,y,w,h,r){ctx.beginPath();ctx.roundRect(x,y,w,h,r)}
+function txt(s,x,y,col,size,al,bold){ctx.fillStyle=col;ctx.font=`${bold?700:400} \({size}px "Atkinson Hyperlegible",system-ui,sans-serif`;ctx.textAlign=al||'left';ctx.fillText(s,x,y)}
+function dish(x,y,s){ctx.fillStyle=C.mut;ctx.beginPath();ctx.moveTo(x-s*0.2,y+s*1.1);ctx.lineTo(x+s*0.2,y+s*1.1);ctx.lineTo(x,y+s*0.2);ctx.fill();ctx.beginPath();ctx.ellipse(x,y,s*0.35,s*0.8,0,Math.PI*0.5,Math.PI*1.5);ctx.closePath();ctx.fillStyle=C.ink;ctx.fill()}
+function lane(cy,lh,col,planet,label){
+  const sm=W<600,x0=W*(sm?0.27:0.24),xD=W-Math.max(40,W*0.06),D=xD-x0,c=D/T0,A=TAU*c,Ap=2*A,b=lh*0.16;
+  ctx.save();ctx.beginPath();ctx.rect(0,cy-lh/2,W,lh);ctx.clip();
+  txt(label,14,cy-lh/2+22,C.ink,sm?13:15,'left',true);ctx.fillStyle=col;rr(14,cy-lh/2+30,22,4,2);ctx.fill();
+  ctx.setLineDash([4,6]);ctx.strokeStyle=C.line;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x0,cy);ctx.lineTo(xD,cy);ctx.stroke();ctx.setLineDash([]);
+  const ph=Om*ts;let px=x0,py=cy;
+  if(planet){
+    px=x0+A*Math.cos(ph);py=cy-b*(A/Ap)*Math.sin(ph);
+    ctx.setLineDash([3,5]);ctx.strokeStyle=C.mut;ctx.globalAlpha=.45;
+    ctx.beginPath();ctx.ellipse(x0,cy,Ap,b,0,0,7);ctx.stroke();ctx.beginPath();ctx.ellipse(x0,cy,A,b*A/Ap,0,0,7);ctx.stroke();
+    ctx.setLineDash([]);ctx.globalAlpha=1;
+    ctx.strokeStyle=C.mut;ctx.beginPath();ctx.moveTo(x0,cy-5);ctx.lineTo(x0,cy+5);ctx.stroke();
+  }
+  // pulses in flight
+  const kmax=Math.floor(ts/P);
+  for(let k=Math.max(0,kmax-4);k<=kmax;k++){
+    const te=k*P,xe=planet?x0+A*Math.cos(Om*te):x0,x=xe+c*(ts-te);
+    if(x>xD||x<xe)continue;
+    const g=ctx.createLinearGradient(x-34,0,x,0);g.addColorStop(0,col+'00');g.addColorStop(1,col);
+    ctx.strokeStyle=g;ctx.lineWidth=3;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(Math.max(xe,x-34),cy);ctx.lineTo(x,cy);ctx.stroke();
+    ctx.fillStyle=col;ctx.beginPath();ctx.arc(x,cy,4,0,7);ctx.fill();
+  }
+  // planet behind?
+  const plx=x0-Ap*Math.cos(ph),ply=cy+b*Math.sin(ph),behind=Math.sin(ph)<0;
+  const drawPlanet=()=>{ctx.fillStyle='#c7b7a3';ctx.beginPath();ctx.arc(plx,ply,sm?4:5,0,7);ctx.fill();txt('planet',plx,ply-10,C.mut,12,'center')};
+  if(planet&&behind)drawPlanet();
+  // beam
+  const th=2*Math.PI*ts/P,L=lh*0.42,hw=0.17;
+  for(const s of[0,Math.PI]){const a=th+s,g=ctx.createRadialGradient(px,py,0,px,py,L);g.addColorStop(0,col+'cc');g.addColorStop(1,col+'00');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(px,py);ctx.arc(px,py,L,a-hw,a+hw);ctx.closePath();ctx.fill()}
+  ctx.fillStyle=C.ink;ctx.beginPath();ctx.arc(px,py,sm?5:7,0,7);ctx.fill();
+  ctx.strokeStyle=col;ctx.lineWidth=2;ctx.stroke();
+  if(planet&&!behind)drawPlanet();
+  if(!planet)txt('pulsar',x0,cy+lh*0.36,C.mut,12,'center');
+  // telescope + hit glow
+  const f=planet?tA2:tA1,kh=Math.round((ts-T0)/P),dt=ts-f(kh);
+  if(dt>=0&&dt<0.18){ctx.globalAlpha=1-dt/0.18;ctx.fillStyle=col;ctx.beginPath();ctx.arc(xD,cy,14,0,7);ctx.fill();ctx.globalAlpha=1}
+  dish(xD+4,cy,lh*0.14);
+  if(!planet)txt('telescope',xD,cy+lh*0.36,C.mut,12,'center');
+  ctx.restore();
+}
+function graph(top,h){
+  const sm=W<600,gx=sm?14:84,gw=W-gx-16,win=sm?4:6,t0=ts-win,X=t=>gx+(t-t0)/win*gw;
+  const amp=h*0.32,b1=top+h*0.44,b2=top+h*0.92;
+  txt('Radio flux at the telescope',gx,top+4,C.ink,sm?13:15,'left',true);
+  // grid + axis
+  ctx.strokeStyle=C.line;ctx.lineWidth=1;
+  for(let s=Math.ceil(t0);s<=ts;s++){const x=X(s);ctx.beginPath();ctx.moveTo(x,top+14);ctx.lineTo(x,b2);ctx.stroke();txt(`\){s} s`,x,b2+18,C.mut,12,'center')}
+  ctx.beginPath();ctx.moveTo(gx,b1);ctx.lineTo(gx+gw,b1);ctx.moveTo(gx,b2);ctx.lineTo(gx+gw,b2);ctx.stroke();
+  <i>/ expected-arrival guides
+  ctx.setLineDash([3,4]);ctx.strokeStyle=C.mut;ctx.globalAlpha=.55;
+  for(let k=Math.max(0,Math.ceil((t0-T0)/P));tA1(k)&lt;=ts;k++){const x=X(tA1(k));ctx.beginPath();ctx.moveTo(x,b1-amp-4);ctx.lineTo(x,b2);ctx.stroke()}
+  ctx.setLineDash([]);ctx.globalAlpha=1;
+  /</i> traces
+  for(const[f,b,col]of[[tA1,b1,C.s1],[tA2,b2,C.s2]]){
+    ctx.strokeStyle=col;ctx.lineWidth=2;ctx.lineJoin='round';ctx.beginPath();
+    for(let x=0;x&lt;=gw;x+=1.5){const t=t0+x/gw*win,y=b-amp*Math.max(-0.1,flux(t,f));x?ctx.lineTo(gx+x,y):ctx.moveTo(gx+x,y)}
+    ctx.stroke();
+  }
+  // delay annotation on latest orange pulse
+  const k=Math.floor((ts-T0+TAU)/P);let kk=k;while(kk&gt;=0&amp;&amp;tA2(kk)&gt;ts)kk&#x2013;;
+  if(kk&gt;=0&amp;&amp;tA2(kk)&gt;t0){
+    const xa=X(tA1(kk)),xb=X(tA2(kk)),d=tA2(kk)-tA1(kk),y=b2-amp-10;
+    ctx.strokeStyle=C.ink;ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(xa,y);ctx.lineTo(xb,y);ctx.moveTo(xa,y-4);ctx.lineTo(xa,y+4);ctx.moveTo(xb,y-4);ctx.lineTo(xb,y+4);ctx.stroke();
+    const lbl=Math.abs(d)&lt;0.01?'on time':`${d&lt;0?'early':'late'} ${Math.abs(d).toFixed(2)} s`;
+    txt(lbl,Math.min(Math.max((xa+xb)/2,gx+40),gx+gw-40),y-8,C.ink,13,'center',true);
+  }
+  if(!sm){txt('no planet',gx-6,b1-amp*0.5,C.mut,12,'right');txt('with',gx-6,b2-amp*0.6,C.mut,12,'right');txt('planet',gx-6,b2-amp*0.6+14,C.mut,12,'right')}
+}
+function draw(){
+  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+  const sh=H*0.5,lh=sh/2;
+  lane(lh*0.5,lh,C.s1,false,'No planet');
+  lane(lh*1.5,lh,C.s2,true,'With planet');
+  ctx.strokeStyle=C.line;ctx.beginPath();ctx.moveTo(14,sh);ctx.lineTo(W-14,sh);ctx.stroke();
+  graph(sh+24,H-sh-56);
+}
+function loop(now){if(!run)return;if(last!=null)ts+=Math.min(0.05,(now-last)/1000);last=now;draw();requestAnimationFrame(loop)}
+document.fonts?.ready.then(()=&gt;{if(!run)draw()});
+size();if(run)requestAnimationFrame(loop);else draw();
+}
+&lt;/script&gt;
+&lt;/div&gt;
+</p>
+
+</div>
+
+
+<p>
+<b>Q</b>: How could these form?
+</p>
+
+<ol class="org-ol">
+<li>From the debris of the progenitor star of the pulsar</li>
+</ol>
+<p>
+(e.g., fallback material forms a disk &#x2013; if it has angular momentum,
+electromagnetic coupling in the plasma flow leads to the formation of
+a disk, and a planet forms in this disk).
+</p>
+
+<ol class="org-ol">
+<li>Alternatively, these could have <i>survived</i> the explosion, and remain in</li>
+</ol>
+<p>
+an orbit, possibly largely perturbed.
+</p>
+
+<ol class="org-ol">
+<li>Finally, they could also be the rocky remnant of a bigger object</li>
+</ol>
+<p>
+(maybe a brown dwarf) who is being blasted by the pulsar and loses
+material.
+</p>
+
+
+<p>
+Top Hat:
+</p>
+<ul class="org-ul">
+<li>Q3: Do these count as "planets"?</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-51-pegasi-b" class="outline-3">
+<h3 id="51-pegasi-b"><a href="#51-pegasi-b">51 Pegasi B</a></h3>
+<div class="outline-text-3" id="text-org-element-7">
+<p>
+1995: 51 Pegasi b (<a href="https://www.nobelprize.org/prizes/physics/2019/summary/">2019 Physics Nobel Prize in Physics</a>, which notably
+did <i>not</i> consider planets around pulsars for the <i>first</i> planet
+detection!)
+</p>
+
+<p>
+Note the nomenclature: this planet was discovered
+</p>
+</div>
+</div>
+<div id="outline-container-from-individual-planets-to-populations" class="outline-3">
+<h3 id="from-individual-planets-to-populations"><a href="#from-individual-planets-to-populations">From individual planets to populations</a></h3>
+<div class="outline-text-3" id="text-org-element-8">
+<ul class="org-ul">
+<li>Kepler</li>
+<li>TESS</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-month-old-candidates-from-i-gaia-i-dr4" class="outline-3">
+<h3 id="month-old-candidates-from-i-gaia-i-dr4"><a href="#month-old-candidates-from-i-gaia-i-dr4">Month-old candidates from <i>Gaia</i> DR4</a></h3>
+<div class="outline-text-3" id="text-org-element-9">
+<ul class="org-ul">
+<li>Gaia DR4!</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-to-find-planets-look-for-their-impact-on-the-host-star" class="outline-2">
+<h2 id="to-find-planets-look-for-their-impact-on-the-host-star"><a href="#to-find-planets-look-for-their-impact-on-the-host-star">To find planets, look for their impact on the host star</a></h2>
+<div class="outline-text-2" id="text-to-find-planets-look-for-their-impact-on-the-host-star">
+</div>
+<div id="outline-container-radial-velocity-variations" class="outline-3">
+<h3 id="radial-velocity-variations"><a href="#radial-velocity-variations">Radial velocity variations</a></h3>
+</div>
+
+<div id="outline-container-eclipses" class="outline-3">
+<h3 id="eclipses"><a href="#eclipses">Eclipses</a></h3>
+</div>
+
+<div id="outline-container-astrometric-wobble" class="outline-3">
+<h3 id="astrometric-wobble"><a href="#astrometric-wobble">Astrometric wobble</a></h3>
+</div>
+</div>
+<div id="outline-container-types-of-planets" class="outline-2">
+<h2 id="types-of-planets"><a href="#types-of-planets">Types of planets</a></h2>
+<div class="outline-text-2" id="text-types-of-planets">
+</div>
+<div id="outline-container-super-earths" class="outline-3">
+<h3 id="super-earths"><a href="#super-earths">Super-Earths</a></h3>
+</div>
+
+<div id="outline-container-mini-neptunes" class="outline-3">
+<h3 id="mini-neptunes"><a href="#mini-neptunes">Mini-Neptunes</a></h3>
+</div>
+
+<div id="outline-container-hot-jupiters" class="outline-3">
+<h3 id="hot-jupiters"><a href="#hot-jupiters">Hot-Jupiters</a></h3>
+</div>
+
+<div id="outline-container-free-floating-planets" class="outline-3">
+<h3 id="free-floating-planets"><a href="#free-floating-planets">Free-floating planets</a></h3>
+</div>
+</div>
+<div id="outline-container-characterizing-distributions" class="outline-2">
+<h2 id="characterizing-distributions"><a href="#characterizing-distributions">Characterizing distributions</a></h2>
+</div>
+
+<div id="outline-container-planetary-atmospheres" class="outline-2">
+<h2 id="planetary-atmospheres"><a href="#planetary-atmospheres">Planetary atmospheres</a></h2>
+</div>
+</div>
+<div id="postamble" class="status">
+<div class="footer">
+  <hr>
+  <a href="#light-dark-toggle"><i id="light-dark-toggle"><i class="fa-solid fa-circle-half-stroke"></i></a>&emsp;&emsp;&emsp;&emsp;<a href="notes-lecture-23-cosmology.html"><i class="fa-solid fa-arrow-left" style="font-size:16px"></i></a>&emsp;&emsp;&emsp;&emsp;<a href="#top"><i class="fa-solid fa-arrow-up" style="font-size:16px"></i></a>&emsp;&emsp;&emsp;&emsp;<a href="notes-lecture-25-astrobiology.html"><i class="fa-solid fa-arrow-right" style="font-size:16px"></i></a>&emsp;&emsp;&emsp;&emsp;<a href="https://github.com/mathren/170B1--002"><i class="fa-brands fa-github" style="font-size:16px"></i></a><hr>
+  <br>
+  Last updated on 9 December 2026 <br>
+  Made with Emacs 30.1 - Org mode 9.7.11
+  <br>
+</div>
+</div>
+</body>
+</html>

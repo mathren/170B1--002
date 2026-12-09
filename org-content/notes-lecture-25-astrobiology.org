@@ -1,0 +1,84 @@
+#+title: ASTR170 Astrobiology
+#+author: Mathieu Renzo
+#+email: mrenzo@arizona.edu
+#+PREVIOUS_PAGE: notes-lecture-24-exoplanets.org
+#+NEXT_PAGE: study_guide_final.org
+
+*Reading*: Chapter 24, [[https://science.nasa.gov/universe/search-for-life/life-on-other-planets-what-is-life-and-what-does-it-need/][NASA astrobiology page]], [[https://www.science.org/doi/10.1126/science.131.3414.1667][Freeman Dyson original (tongue-in-cheek) article on alien super-structures]]
+
+- Top Hat
+
+* Astrobiology
+
+This is a recently developed cross-disciplinary field that started in
+the late 20^{th} century (recall that the [[file:notes-lecture-24-exoplanets.org::*History of exoplanet discoveries][first detections of exoplanets]]
+are from the 1990s!), which combines astronomy, biology, planetary
+sciences (think geology) and aims at the detection of /biosignatures/
+and maybe eventually "intelligent" extraterrestrial life.
+
+** Biosignatures
+By biosignature, we typically mean any /empirically detectable/ evidence
+of biological processes occurring on a celestial body /other than
+Earth/. Ideally, we want something that can /only/ be interpreted as the
+outcome of a biological process, however many potential biosignatures
+may be produced also through non-biological processes which creates
+confounding factors.
+
+Biosignatures can be anything in principle:
+- spectroscopic signals (e.g., overabundance of specific molecules such as O_{2})
+- photometric signals (e.g., an alien civilization building a
+  structure around their host star causing it to dim progressively,
+  i.e., a Dyson Sphere)
+- ...?
+
+To understand what we can look for, we only know of one celestial body
+that /for sure/ hosts life: the Earth! Therefore, it is useful to think
+of /what signals detectable from other planets does life on Earth
+produce/? Here other planets includes both within the solar system and
+exoplanets.
+
+* Definition of life
+
+NASA’s less-than-formal, non-binding but still helpful working
+definition of life [sic.] was developed in the 1990s by working groups
+(see [[https://astrobiology.nasa.gov/news/forming-a-definition-for-life/][this interview to one of the key participants]]): *Life is
+self-sustaining chemical system capable of Darwinian evolution.*
+
+The part I like best of this definition is that it is /non-binding/:
+Darwinian evolution is by today's standard a rudimentary description
+of evolution -- there is epigenetics (in a sense reviving Lamark's
+idea with a genetic basis), eusociality of many species. In general
+the field of Biology has significantly refined its understanding of
+evolution since Charles Darwin initial theory, so in my opinion the
+"Darwinian" adjective here is misplaced and a symptom of modern
+separations of sphere of knowledge.
+
+Even on Earth, evolution is not strictly /Darwinian/ so by NASA's
+definition taken strictly there is no life anywhere in the Universe,
+which just means it's not a good definition.
+
+- Top Hat: are viruses alive?
+
+* Life on Earth
+
+
+** Habitable zone
+
+* Evidence for extraterrestrial life
+
+* SETI
+
+* Drake equation
+
+* How will extraterrestrial life be found (if it is)?
+Because of the difficulty of detecting unambiguous biosignatures, any
+/first/ detection is bound to be controversial, with alternative
+interpretations of any hypothetical signal following any announcement.
+A definitive claim likely will take several years of mounting,
+independent, multi-faceted evidence (a concordance picture!).
+
+This is /not uncommon/ in science: the scientific process relies on the
+understanding by a community. Claims and counterclaims drive the
+scientific discussion until a new consensus can emerge: the detection
+of extraterrestrial life, if it happens, is very likely to follow the
+same pattern.
