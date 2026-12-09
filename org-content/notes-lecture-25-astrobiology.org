@@ -211,7 +211,7 @@ origin.
 These kind of studies suggests there may have been a common ancestor
 to all life. The basic mechanism of evolution through random
 mutations + natural selection requires genetic material, ultimately
-encoded in aminoacids, which are complex organic molecules.
+encoded in amino-acids, which are complex organic molecules.
 
 The question becomes how did the building block of life formed
 (chemically) and how did they transition from pure chemical processes
@@ -224,15 +224,18 @@ system!
 
 Modern theories prefer an intermediate step where RNA (slightly
 simpler molecule still used in DNA replication within our cells) forms
-first, the details are now yet known.
+first, the details are now yet known. The formation of these molecules
+may be triggered by energy injection (e.g., lightning), and this can
+be attempted in a laboratory setting:
 
 #+CAPTION: Sketch of the possible steps from the formation of life's building blocks, enclosure into a system separate from the environment, and ultimately evolution into a cell.
 [[file:images/evol.png]]
 
-*N.B.:* In vitro experiments trying to reproduce the "primordial soup"
-in which these chemical and later biological processes occurred have
-succeeded in showing the spontaneous formation of RNA molecules
-isolated from the rest of the environment by some membrane.
+*N.B.:* In vitro experiments since the 1950s trying to reproduce the
+"primordial soup" in which these chemical and later biological
+processes occurred have succeeded in showing the spontaneous formation
+of RNA molecules isolated from the rest of the environment by some
+membrane.
 
 
 #+CAPTION: The red is a bundle of short strands of RNA enclosed by a membrane which developed spontaneously in the Miller-Urey experiment.
