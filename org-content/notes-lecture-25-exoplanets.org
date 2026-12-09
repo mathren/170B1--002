@@ -823,6 +823,7 @@ life.
 #+CAPTION: NASA infographic sumarizing known exoplanet categories.
 [[./images/Exoplanet_types-summary.jpeg]]
 
+
 * Free-floating planets
 
 Embedded in the definition of planet is the condition that the body

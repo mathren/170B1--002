@@ -384,10 +384,31 @@ may be possible elsewhere too.
 
 - Top Hat: Q3
 
-On Earth, if we define "intelligence" to include human societies
+On Earth, if we define "intelligence" to include human societies,
+despite the genus homo being around for \sim 3 million years, we have
+only very recently started producing signals that travel outside of
+the Earth (radio telecommunication, started, generously, about 150
+years ago), and even more recently sent out spacecrafts that have
+reached beyond the edge of the solar system.
 
 #+CAPTION: Sketch of the 5 human-made spacecrafts that have left or are about to leave the solar system (by some definition of the solar system edge).
 [[./images/spacecraft_outside_ss.jpg]]
+
+
+The [[https://www.seti.org/][SETI]] institute was founded in 1984 to drive the search for not
+only /biosignatures/, but messages from an "intelligent" alien
+civilization, either targeting us, broadcasted at large with no
+target, or by eavesdropping their communications not intended for our
+detection. We have already encountered signals sent /by humans/, maybe
+other civilizations do to!
+
+#+CAPTION: Graphic message encoded in binary sent from Arecibo by humans.
+[[./images/arecibo_message.svg]]
+
+This is primarily but not exclusively done with radio-telescopes:
+radio wavelengths are the longest, and hardest for matter in the
+universe to stop!
+
 
 
 
