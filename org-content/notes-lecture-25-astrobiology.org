@@ -471,9 +471,23 @@ obtain the number of presently detectable civilizations as:
 #+CAPTION: NASA infographic on the Drake equation.
 [[./images/drake_eq.jpg]]
 
+Note how the factors in the Drake equation as represented above are
+ordered from well known to completely unknown: we can measure the star
+formation rate in the galaxy, and in the past \sim30 years we have
+started measuring the fraction of stars that have planets and the
+number of "habitable" planets (with possible liquid water on the
+surface). All the other factors are basically unconstrained between
+0<f_{i}\le1.
 
+:Question:
+- Why can't any of the f_{i} factors in the Drake equation be zero?
+:end:
 
-
+This equation is important /not/ because it provides a concrete mean to
+calculate the number N of advanced civilizations, but because it
+showcases a typical scientific approach: take an apparently
+intractable problem (how many alien advanced civilizations) and break
+it down in manageable pieces to be tackled one-by-one!
 
 * Fermi paradox
 
