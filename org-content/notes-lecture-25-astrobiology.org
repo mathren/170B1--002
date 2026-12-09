@@ -171,6 +171,74 @@ celestial body to the next hitching a ride on comets, asteroids
 #+CAPTION: Artist's impression of panspermia.
 [[./images/panspermia.svg]]
 
+However, the panspermia paradigm only opens the possibility that life
+may not develop first necessarily in conditions that have occurred on
+Earth throughout its history, but it doesn't really explain how life
+may arise or where, which makes this framework less than satisfying.
+
+We don't have the time or space to do justice to biology, but from the
+observations of Charles Darwin which lead to the idea of evolution
+through natural selection, biology is now grounded in genetics (my
+issue with NASA's definition of life).
+
+The core idea is that /random/ mutation in the genome lead to a variety
+of traits in individuals, and only individuals that are /good enough/ to
+live to reproductive age can pass those genes (and maybe associated
+phenotypes) to the next generation. The /random/ nature of the mutation
+process is what requires the long timescale we now know is fully
+compatible with the evolution of the Sun (and geological evidence).
+
+This also means that evolutionary bottlenecks can wipe out entire
+genes from a population, leading to less genetic diversity in
+populations that have experienced more bottlenecks.
+
+*N.B.:* There is an interesting analogy with /linguistics/ here: the
+variety of sounds/phonemes/words used in a language narrows down and
+specializes as human populations migrate, and we can use this to
+trace, for example, the expansion of the Bantu people through
+sub-saharan Africa, and find the region of origin looking at the
+languages which retain the highest diversity!
+
+Thanks to this evolutionary genetic framework, we can use DNA analysis
+(deoxyribonucleic acid, the molecule that encodes the genetic
+information) to trace the evolutionary tree of life and elucidate its
+origin.
+
+
+#+CAPTION: Simplified sketch of the tree of life of all living things on Earth.
+[[file:images/tree_of_life.png]]
+
+These kind of studies suggests there may have been a common ancestor
+to all life. The basic mechanism of evolution through random
+mutations + natural selection requires genetic material, ultimately
+encoded in aminoacids, which are complex organic molecules.
+
+The question becomes how did the building block of life formed
+(chemically) and how did they transition from pure chemical processes
+to biological processes?
+
+The building blocks themselves (organic molecules, which just means
+carbon-based molecules!) are often found in astrophysical settings,
+either through spectroscopy, or even direct probes within the solar
+system!
+
+Modern theories prefer an intermediate step where RNA (slightly
+simpler molecule still used in DNA replication within our cells) forms
+first, the details are now yet known.
+
+#+CAPTION: Sketch of the possible steps from the formation of life's building blocks, enclosure into a system separate from the environment, and ultimately evolution into a cell.
+[[file:images/evol.png]]
+
+*N.B.:* In vitro experiments trying to reproduce the "primordial soup"
+in which these chemical and later biological processes occurred have
+succeeded in showing the spontaneous formation of RNA molecules
+isolated from the rest of the environment by some membrane.
+
+
+#+CAPTION: The red is a bundle of short strands of RNA enclosed by a membrane which developed spontaneously in the Miller-Urey experiment.
+[[file:images/RNAenclosed.png]]
+
+
 
 * Life in the Solar system
 
