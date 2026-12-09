@@ -62,9 +62,8 @@ which just means it's not a good definition.
 * Life on Earth
 
 
-#+CAPTION: Timeline of the evolution of Earth from a biological point of view.
+#+CAPTION: Timeline of the evolution of Earth from a biological point of view. Note that the times closer to use are probed with much more detail than older times: this is an effect of erosion and tectonics on Earth that churn the surface rocks wiping away evidence much older than the timescale for these processes.
 [[file:images/earth_bio_timeline.png]]
-
 
 
 We saw that the late 1800-early 1900 saw a debate between biologists,
@@ -75,20 +74,72 @@ processes to shape the Earth's biome.
 
 When (and where) did life arise on Earth? This is still a topic of
 research, but the oldest fossil evidence comes from Ocean floors is \sim
-3.5 billion years old, just 1 billion years after the formation of the
-Earth.
+>3.5 billion years old, just 1 billion years after the formation of
+the Earth.
 
 
 #+CAPTION: Example of a \sim 3.5 billion-years-old microfossil from Australia. Note that this is already a complex multi-cellular organism.
 [[file:images/Microfossil.png]]
 
-Note that the times closer to use are probed with much more detail
-than older times: this is an effect of erosion and tectonics on Earth
-that churn the surface rocks wiping away evidence much older than the
-timescale for these processes.
+Typically, the oldest fossils are /stromatolites/ or in other words,
+fossilized /colonies/ of bacteria.
+
+
+#+CAPTION: Example of stromatolites.
+[[file:images/stomatolites.png]]
+
+But how do we know the age of a fossil? These are structures where
+minerals have progressively substituted the organic decomposing
+material maintaining the structure.
+
+** Carbon-dating
+To date /organic/ material (material that was part of a biological
+system), we can use isotopes of carbon, that is nuclei that have the
+same number of protons (6, thus when neutral in atomic form, there are
+6 electrons to keep charge neutrality), but differing in number of
+neutrons.
+
+#+CAPTION: Common isotopes of carbon.
+[[file:images/carbon_isotopes.png]]
+
+In nature, $^{12}\mathrm{C}$ is much more abundant than $^{13}\mathrm{C}$,
+and the ratio of the two in inorganic material is roughly set by their
+availability on Earth. But biological systems tend to prefer using
+$^{12}\mathrm{C}$, so while they are alive they actively maintain a
+slightly higher ratio than inorganic material due to this preference.
+When a system dies, it stops curating it's carbon intake and
+preferring the lighter more stable: from this point onwards, the ratio
+changes in time /only/ because $^{13}\mathrm{C}$ decays in time.
+
+Therefore, knowing the biological ratio preferred (i.e., the initial
+value) and the decay rate of $^{13}\mathrm{C}$ we can design a clock.
+
+While fossil evidence from individual organisms (or colonies of
+organisms) go as far back as >3.5 billion years ago, using the carbon
+ratio measured in old rocks (which have been reprocessed too much by
+geological processes for us to find fossils) we can find some with
+excess $^{12}\mathrm{C}$ suggesting that they may contain a lot of
+biological material even older than 3.5 billion years.
+
+
+#+CAPTION: Nodules containing high $^{12}\mathrm{C}/^{13}\mathrm{C}$ ratio in a rock from Labrador in Canada.
+[[file:images/labrador_rock.png]]
+
+
+** Extremophiles
+Wherever we look for life on Earth, we tend to find it. The most
+extreme biological systems are called /extremophiles/ and they often
+rely on bio-chemical mechanisms that allow them to survive and thrive
+in conditions that would be deadly for most other forms of life.
+
+#+CAPTION: Volcanic vents on the ocean floors (way below where sunlight can reach) host bacteria that feed on the chemicals spilled by the vent, and genetic evidence suggests these bacteria are less evolved than most other living things on Earth, hinting at a possible origin of life.
+#+ATTR_HTML: :width 50%
+[[file:images/volcanic_vent.png]]
 
 
 ** Habitable zone
+
+
 
 * Evidence for extraterrestrial life
 

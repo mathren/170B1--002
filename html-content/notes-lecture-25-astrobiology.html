@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- 2026-12-09 Wed 10:42 -->
+<!-- 2026-12-09 Wed 10:59 -->
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>ASTR170 Astrobiology</title>
@@ -12,6 +12,38 @@
 <meta name="keywords" content="Mathieu, Renzo, Mathieu Renzo,
 			       stellar evolution, ASTR170B1, University of
 			       Arizona, Steward Observatory">
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
 </head>
 <body>
 <div id="preamble" class="status">
@@ -185,9 +217,8 @@ which just means it's not a good definition.
 <figure id="org-element-6">
 <img src="images/earth_bio_timeline.png" alt="earth_bio_timeline.png" width="100%">
 
-<figcaption><span class="figure-number">Figure 1: </span>Timeline of the evolution of Earth from a biological point of view.</figcaption>
+<figcaption><span class="figure-number">Figure 1: </span>Timeline of the evolution of Earth from a biological point of view. Note that the times closer to use are probed with much more detail than older times: this is an effect of erosion and tectonics on Earth that churn the surface rocks wiping away evidence much older than the timescale for these processes.</figcaption>
 </figure>
-
 
 
 <p>
@@ -201,8 +232,8 @@ processes to shape the Earth's biome.
 <p>
 When (and where) did life arise on Earth? This is still a topic of
 research, but the oldest fossil evidence comes from Ocean floors is &sim;
-3.5 billion years old, just 1 billion years after the formation of the
-Earth.
+&gt;3.5 billion years old, just 1 billion years after the formation of
+the Earth.
 </p>
 
 
@@ -214,11 +245,93 @@ Earth.
 </figure>
 
 <p>
-Note that the times closer to use are probed with much more detail
-than older times: this is an effect of erosion and tectonics on Earth
-that churn the surface rocks wiping away evidence much older than the
-timescale for these processes.
+Typically, the oldest fossils are <i>stromatolites</i> or in other words,
+fossilized <i>colonies</i> of bacteria.
 </p>
+
+
+
+<figure id="org-element-8">
+<img src="images/stomatolites.png" alt="stomatolites.png" width="100%">
+
+<figcaption><span class="figure-number">Figure 3: </span>Example of stromatolites.</figcaption>
+</figure>
+
+<p>
+But how do we know the age of a fossil? These are structures where
+minerals have progressively substituted the organic decomposing
+material maintaining the structure.
+</p>
+</div>
+<div id="outline-container-carbon-dating" class="outline-3">
+<h3 id="carbon-dating"><a href="#carbon-dating">Carbon-dating</a></h3>
+<div class="outline-text-3" id="text-org-element-9">
+<p>
+To date <i>organic</i> material (material that was part of a biological
+system), we can use isotopes of carbon, that is nuclei that have the
+same number of protons (6, thus when neutral in atomic form, there are
+6 electrons to keep charge neutrality), but differing in number of
+neutrons.
+</p>
+
+
+<figure id="org-element-10">
+<img src="images/carbon_isotopes.png" alt="carbon_isotopes.png" width="100%">
+
+<figcaption><span class="figure-number">Figure 4: </span>Common isotopes of carbon.</figcaption>
+</figure>
+
+<p>
+In nature, \(^{12}\mathrm{C}\) is much more abundant than \(^{13}\mathrm{C}\),
+and the ratio of the two in inorganic material is roughly set by their
+availability on Earth. But biological systems tend to prefer using
+\(^{12}\mathrm{C}\), so while they are alive they actively maintain a
+slightly higher ratio than inorganic material due to this preference.
+When a system dies, it stops curating it's carbon intake and
+preferring the lighter more stable: from this point onwards, the ratio
+changes in time <i>only</i> because \(^{13}\mathrm{C}\) decays in time.
+</p>
+
+<p>
+Therefore, knowing the biological ratio preferred (i.e., the initial
+value) and the decay rate of \(^{13}\mathrm{C}\) we can design a clock.
+</p>
+
+<p>
+While fossil evidence from individual organisms (or colonies of
+organisms) go as far back as &gt;3.5 billion years ago, using the carbon
+ratio measured in old rocks (which have been reprocessed too much by
+geological processes for us to find fossils) we can find some with
+excess \(^{12}\mathrm{C}\) suggesting that they may contain a lot of
+biological material even older than 3.5 billion years.
+</p>
+
+
+
+<figure id="org-element-11">
+<img src="images/labrador_rock.png" alt="labrador_rock.png" width="100%">
+
+<figcaption><span class="figure-number">Figure 5: </span>Nodules containing high \(^{12}\mathrm{C}/^{13}\mathrm{C}\) ratio in a rock from Labrador in Canada.</figcaption>
+</figure>
+</div>
+</div>
+<div id="outline-container-extremophiles" class="outline-3">
+<h3 id="extremophiles"><a href="#extremophiles">Extremophiles</a></h3>
+<div class="outline-text-3" id="text-org-element-12">
+<p>
+Wherever we look for life on Earth, we tend to find it. The most
+extreme biological systems are called <i>extremophiles</i> and they often
+rely on bio-chemical mechanisms that allow them to survive and thrive
+in conditions that would be deadly for most other forms of life.
+</p>
+
+
+<figure id="org-element-13">
+<img src="images/volcanic_vent.png" alt="volcanic_vent.png" width="50%">
+
+<figcaption><span class="figure-number">Figure 6: </span>Volcanic vents on the ocean floors (way below where sunlight can reach) host bacteria that feed on the chemicals spilled by the vent, and genetic evidence suggests these bacteria are less evolved than most other living things on Earth, hinting at a possible origin of life.</figcaption>
+</figure>
+</div>
 </div>
 <div id="outline-container-habitable-zone" class="outline-3">
 <h3 id="habitable-zone"><a href="#habitable-zone">Habitable zone</a></h3>
@@ -238,7 +351,7 @@ timescale for these processes.
 
 <div id="outline-container-dyson-spheres" class="outline-3">
 <h3 id="dyson-spheres"><a href="#dyson-spheres">Dyson spheres</a></h3>
-<div class="outline-text-3" id="text-org-element-8">
+<div class="outline-text-3" id="text-org-element-14">
 <p>
 <a href="https://en.wikipedia.org/wiki/Freeman_Dyson">Freeman Dyson</a> (who late in his career had quite controversial and
 minoritarian positions on, for instance, the anthropic causes of
@@ -248,10 +361,10 @@ harvesting most or all of the energy produced by their host star.
 </p>
 
 
-<figure id="org-element-9">
+<figure id="org-element-15">
 <img src="./images/Dyson_sphere.png" alt="Dyson_sphere.png" width="100%">
 
-<figcaption><span class="figure-number">Figure 3: </span>Artist's impression of a Dyson sphere, not as a single structure, but a swarm of panels orbiting a star.</figcaption>
+<figcaption><span class="figure-number">Figure 7: </span>Artist's impression of a Dyson sphere, not as a single structure, but a swarm of panels orbiting a star.</figcaption>
 </figure>
 
 <p>
@@ -283,7 +396,7 @@ minor body generating dusty clouds of material orbiting the star. This was also 
 </div>
 <div id="outline-container-fermi-paradox" class="outline-2">
 <h2 id="fermi-paradox"><a href="#fermi-paradox">Fermi paradox</a></h2>
-<div class="outline-text-2" id="text-org-element-10">
+<div class="outline-text-2" id="text-org-element-16">
 <p>
 Given the vast number of stars and potentially habitable planets in
 our observable Universe, <i>why is there no clear evidence of
@@ -310,7 +423,7 @@ technically there are many <i>non-paradoxical</i> solutions.
 
 <div id="outline-container-how-will-extraterrestrial-life-be-found-if-it-is" class="outline-2">
 <h2 id="how-will-extraterrestrial-life-be-found-if-it-is"><a href="#how-will-extraterrestrial-life-be-found-if-it-is">How will extraterrestrial life be found (if it is)?</a></h2>
-<div class="outline-text-2" id="text-org-element-11">
+<div class="outline-text-2" id="text-org-element-17">
 <p>
 Because of the difficulty of detecting unambiguous biosignatures, any
 <i>first</i> detection is bound to be controversial, with alternative
