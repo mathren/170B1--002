@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- 2026-12-09 Wed 10:22 -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ASTR170 Astrobiology</title>
+<meta name="author" content="Mathieu Renzo" />
+<meta name="generator" content="Org Mode" />
+<link rel="stylesheet" href="./css/style.css" />
+<link rel="stylesheet" href="./fontawesome-free-6.7.2-web/css/all.min.css">
+<meta name="keywords" content="Mathieu, Renzo, Mathieu Renzo,
+			       stellar evolution, ASTR170B1, University of
+			       Arizona, Steward Observatory">
+</head>
+<body>
+<div id="preamble" class="status">
+<!-- Preamble -->
+<!-- The header -->
+<div class="header">
+
+  <!-- The site name -->
+  <div class="site-name">
+    <a id="top" href="./index.html">ASTR170B1</a>
+  </div>
+
+  <!-- The hamburger -->
+  <div class="hamburger">
+    <div id="myLinks" class="menu">
+      <a href="./index.html">Home</a>
+      <a href="./syllabus170B1.html">Syllabus</a>
+      <a href="./access_howto.html">How to</a>
+      <a href="./schedule.html">Schedule</a>
+      <!-- <a href="./projects.html">Projects</a> -->
+    </div>
+    <a  href="javascript:void(0);" class="icon" onclick="HamburgerMenuFunction()">
+      <i class="fa fa-bars"></i>
+    </a>
+  </div>
+
+  <div class="navbar">
+    <a href="./syllabus170B1.html">Syllabus</a>
+    <a href="./access_howto.html">How to access</a>
+    <a href="./schedule.html">Schedule</a>
+    <!-- <a href="./projects.html">Projects</a> -->
+  </div>
+</div>
+
+<!-- scripts -->
+<!-- menu  -->
+<script>
+  function HamburgerMenuFunction() {
+      var x = document.getElementById("myLinks");
+      if (x.style.display === "block") {
+	  x.style.display = "none";
+      } else {
+	  x.style.display = "block";
+      }
+  }
+</script>
+
+<!-- toggle drawers -->
+<script>
+  function toggleDrawer(id) {
+      const drawer = document.getElementById(id);
+      drawer.style.display = drawer.style.display === "none" ? "block" : "none";
+  }
+</script>
+
+<!-- toggle dark mode -->
+<script>
+  window.onload = () => {
+      const toggleButton = document.getElementById("light-dark-toggle");
+      const body = document.body;
+      const html = document.documentElement;
+
+
+      // Check localStorage for user preference
+      if (localStorage.getItem("theme") === "dark") {
+          body.classList.add("dark-mode");
+	  html.classList.toggle("dark-mode");
+      }
+
+      // Toggle theme on click
+      toggleButton.addEventListener("click", () => {
+          body.classList.toggle("dark-mode");
+  html.classList.toggle("dark-mode");
+
+          // Save user preference
+          if (body.classList.contains("dark-mode")) {
+              localStorage.setItem("theme", "dark");
+          } else {
+              localStorage.setItem("theme", "light");
+          }
+      });
+  };
+</script>
+<!-- end scripts-->
+</div>
+<div id="content" class="content">
+<p>
+<b>Reading</b>: Chapter 24, <a href="https://science.nasa.gov/universe/search-for-life/life-on-other-planets-what-is-life-and-what-does-it-need/">NASA astrobiology page</a>, <a href="https://www.science.org/doi/10.1126/science.131.3414.1667">Freeman Dyson original (tongue-in-cheek) article on alien super-structures</a>
+</p>
+
+<ul class="org-ul">
+<li>Top Hat</li>
+</ul>
+<div id="outline-container-astrobiology" class="outline-2">
+<h2 id="astrobiology"><a href="#astrobiology">Astrobiology</a></h2>
+<div class="outline-text-2" id="text-org-element-1">
+<p>
+This is a recently developed cross-disciplinary field that started in
+the late 20<sup>th</sup> century (recall that the <a href="notes-lecture-24-exoplanets.html#org-element-2">first detections of exoplanets</a>
+are from the 1990s!), which combines astronomy, biology, planetary
+sciences (think geology) and aims at the detection of <i>biosignatures</i>
+and maybe eventually "intelligent" extraterrestrial life.
+</p>
+</div>
+<div id="outline-container-biosignatures" class="outline-3">
+<h3 id="biosignatures"><a href="#biosignatures">Biosignatures</a></h3>
+<div class="outline-text-3" id="text-org-element-3">
+<p>
+By biosignature, we typically mean any <i>empirically detectable</i> evidence
+of biological processes occurring on a celestial body <i>other than
+Earth</i>. Ideally, we want something that can <i>only</i> be interpreted as the
+outcome of a biological process, however many potential biosignatures
+may be produced also through non-biological processes which creates
+confounding factors.
+</p>
+
+<p>
+Biosignatures can be anything in principle:
+</p>
+<ul class="org-ul">
+<li>spectroscopic signals (e.g., overabundance of specific molecules such as O<sub>2</sub>)</li>
+<li>photometric signals (e.g., an alien civilization building a
+structure around their host star causing it to dim progressively,
+i.e., a Dyson Sphere)</li>
+<li>&#x2026;?</li>
+</ul>
+
+<p>
+To understand what we can look for, we only know of one celestial body
+that <i>for sure</i> hosts life: the Earth! Therefore, it is useful to think
+of <i>what signals detectable from other planets does life on Earth
+produce</i>? Here other planets includes both within the solar system and
+exoplanets.
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-definition-of-life" class="outline-2">
+<h2 id="definition-of-life"><a href="#definition-of-life">Definition of life</a></h2>
+<div class="outline-text-2" id="text-org-element-4">
+<p>
+NASA’s less-than-formal, non-binding but still helpful working
+definition of life [sic.] was developed in the 1990s by working groups
+(see <a href="https://astrobiology.nasa.gov/news/forming-a-definition-for-life/">this interview to one of the key participants</a>): <b>Life is
+self-sustaining chemical system capable of Darwinian evolution.</b>
+</p>
+
+<p>
+The part I like best of this definition is that it is <i>non-binding</i>:
+Darwinian evolution is by today's standard a rudimentary description
+of evolution &#x2013; there is epigenetics (in a sense reviving Lamark's
+idea with a genetic basis), eusociality of many species. In general
+the field of Biology has significantly refined its understanding of
+evolution since Charles Darwin initial theory, so in my opinion the
+"Darwinian" adjective here is misplaced and a symptom of modern
+separations of sphere of knowledge.
+</p>
+
+<p>
+Even on Earth, evolution is not strictly <i>Darwinian</i> so by NASA's
+definition taken strictly there is no life anywhere in the Universe,
+which just means it's not a good definition.
+</p>
+
+<ul class="org-ul">
+<li>Top Hat: are viruses alive?</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-life-on-earth" class="outline-2">
+<h2 id="life-on-earth"><a href="#life-on-earth">Life on Earth</a></h2>
+<div class="outline-text-2" id="text-life-on-earth">
+</div>
+<div id="outline-container-habitable-zone" class="outline-3">
+<h3 id="habitable-zone"><a href="#habitable-zone">Habitable zone</a></h3>
+</div>
+</div>
+<div id="outline-container-evidence-for-extraterrestrial-life" class="outline-2">
+<h2 id="evidence-for-extraterrestrial-life"><a href="#evidence-for-extraterrestrial-life">Evidence for extraterrestrial life</a></h2>
+</div>
+
+<div id="outline-container-seti" class="outline-2">
+<h2 id="seti"><a href="#seti">SETI</a></h2>
+<div class="outline-text-2" id="text-seti">
+</div>
+<div id="outline-container-civilization-classes" class="outline-3">
+<h3 id="civilization-classes"><a href="#civilization-classes">Civilization classes</a></h3>
+</div>
+
+<div id="outline-container-dyson-spheres" class="outline-3">
+<h3 id="dyson-spheres"><a href="#dyson-spheres">Dyson spheres</a></h3>
+<div class="outline-text-3" id="text-org-element-5">
+<p>
+<a href="https://en.wikipedia.org/wiki/Freeman_Dyson">Freeman Dyson</a> (who late in his career had quite controversial and
+minoritarian positions on, for instance, the anthropic causes of
+global warming) in a 1960s article proposed <i>as a joke</i> to look for
+structures made by an advanced alien civilization capable of
+harvesting most or all of the energy produced by their host star.
+</p>
+
+
+<figure id="org-element-6">
+<img src="./images/Dyson_sphere.png" alt="Dyson_sphere.png" width="100%">
+
+<figcaption><span class="figure-number">Figure 1: </span>Artist's impression of a Dyson sphere, not as a single structure, but a swarm of panels orbiting a star.</figcaption>
+</figure>
+
+<p>
+This would cause the star to appear dimmer at all wavelength, and
+potentially brighter in the IR due to the thermal losses of this
+hypothetical sphere.
+</p>
+
+<p>
+As recently as 2015, an F-type stars with abrupt fading was claimed as
+a potential detection of a Dyson sphere, although this extraordinary
+claim did not have the extraordinary support necessary to believe it.
+</p>
+
+<p>
+First, it would require technology that we can only imagine (science
+fiction more than science), and do not know if it can even exist. This
+was the punch line of Dyson's joke that has been lost in time.
+</p>
+
+<p>
+Secondly, and more importantly, simpler explanations of the light
+curve of this star exist and fit better the data without extraordinary
+hypothesis: the dimming appears to be due to the tidal disruption of a
+minor body generating dusty clouds of material orbiting the star. This was also confirmed
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-fermi-paradox" class="outline-2">
+<h2 id="fermi-paradox"><a href="#fermi-paradox">Fermi paradox</a></h2>
+</div>
+
+
+<div id="outline-container-drake-equation" class="outline-2">
+<h2 id="drake-equation"><a href="#drake-equation">Drake equation</a></h2>
+</div>
+
+<div id="outline-container-how-will-extraterrestrial-life-be-found-if-it-is" class="outline-2">
+<h2 id="how-will-extraterrestrial-life-be-found-if-it-is"><a href="#how-will-extraterrestrial-life-be-found-if-it-is">How will extraterrestrial life be found (if it is)?</a></h2>
+<div class="outline-text-2" id="text-org-element-7">
+<p>
+Because of the difficulty of detecting unambiguous biosignatures, any
+<i>first</i> detection is bound to be controversial, with alternative
+interpretations of any hypothetical signal following any announcement.
+A definitive claim likely will take several years of mounting,
+independent, multi-faceted evidence (a concordance picture!).
+</p>
+
+<p>
+This is <i>not uncommon</i> in science: the scientific process relies on the
+understanding by a community. Claims and counterclaims drive the
+scientific discussion until a new consensus can emerge: the detection
+of extraterrestrial life, if it happens, is very likely to follow the
+same pattern.
+</p>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<div class="footer">
+  <hr>
+  <a href="#light-dark-toggle"><i id="light-dark-toggle"><i class="fa-solid fa-circle-half-stroke"></i></a>&emsp;&emsp;&emsp;&emsp;<a href="notes-lecture-24-exoplanets.html"><i class="fa-solid fa-arrow-left" style="font-size:16px"></i></a>&emsp;&emsp;&emsp;&emsp;<a href="#top"><i class="fa-solid fa-arrow-up" style="font-size:16px"></i></a>&emsp;&emsp;&emsp;&emsp;<a href="study_guide_final.html"><i class="fa-solid fa-arrow-right" style="font-size:16px"></i></a>&emsp;&emsp;&emsp;&emsp;<a href="https://github.com/mathren/170B1--002"><i class="fa-brands fa-github" style="font-size:16px"></i></a><hr>
+  <br>
+  Last updated on 9 December 2026 <br>
+  Made with Emacs 30.1 - Org mode 9.7.11
+  <br>
+</div>
+</div>
+</body>
+</html>

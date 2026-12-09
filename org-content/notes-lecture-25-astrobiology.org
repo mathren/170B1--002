@@ -68,6 +68,40 @@ which just means it's not a good definition.
 
 * SETI
 
+** Civilization classes
+
+** Dyson spheres
+
+[[https://en.wikipedia.org/wiki/Freeman_Dyson][Freeman Dyson]] (who late in his career had quite controversial and
+minoritarian positions on, for instance, the anthropic causes of
+global warming) in a 1960s article proposed /as a joke/ to look for
+structures made by an advanced alien civilization capable of
+harvesting most or all of the energy produced by their host star.
+
+#+CAPTION: Artist's impression of a Dyson sphere, not as a single structure, but a swarm of panels orbiting a star.
+[[./images/Dyson_sphere.png]]
+
+This would cause the star to appear dimmer at all wavelength, and
+potentially brighter in the IR due to the thermal losses of this
+hypothetical sphere.
+
+As recently as 2015, an F-type stars with abrupt fading was claimed as
+a potential detection of a Dyson sphere, although this extraordinary
+claim did not have the extraordinary support necessary to believe it.
+
+First, it would require technology that we can only imagine (science
+fiction more than science), and do not know if it can even exist. This
+was the punch line of Dyson's joke that has been lost in time.
+
+Secondly, and more importantly, simpler explanations of the light
+curve of this star exist and fit better the data without extraordinary
+hypothesis: the dimming appears to be due to the tidal disruption of a
+minor body generating dusty clouds of material orbiting the star. This was also confirmed
+
+
+* Fermi paradox
+
+
 * Drake equation
 
 * How will extraterrestrial life be found (if it is)?
