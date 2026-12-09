@@ -4,7 +4,8 @@
 #+PREVIOUS_PAGE: notes-lecture-24-exoplanets.org
 #+NEXT_PAGE: study_guide_final.org
 
-*Reading*: Chapter 24, [[https://science.nasa.gov/universe/search-for-life/life-on-other-planets-what-is-life-and-what-does-it-need/][NASA astrobiology page]], [[https://www.science.org/doi/10.1126/science.131.3414.1667][Freeman Dyson original (tongue-in-cheek) article on alien super-structures]]
+*Reading*: Chapter 24, [[https://science.nasa.gov/universe/search-for-life/life-on-other-planets-what-is-life-and-what-does-it-need/][NASA astrobiology page]], [[https://www.science.org/doi/10.1126/science.131.3414.1667][Freeman Dyson original
+(tongue-in-cheek) article on alien super-structures]], [[https://www.britannica.com/science/Fermi-paradox][Fermi paradox]]
 
 
 * Astrobiology
@@ -148,8 +149,6 @@ Moon, where they probably still are in their "sugar-crystal" state.
 #+ATTR_HTML: :width 50%
 [[file:images/tardigrade.png]]
 
-In summary, the evidence on Earth is very clear: /life develops
-quickly and even in the most extreme conditions/.
 
 ** Origin of life on Earth
 We have seen that the dynamical phase of evolution of the solar system
@@ -241,19 +240,88 @@ membrane.
 #+CAPTION: The red is a bundle of short strands of RNA enclosed by a membrane which developed spontaneously in the Miller-Urey experiment.
 [[file:images/RNAenclosed.png]]
 
+** Summary
 
+In summary, the evidence on Earth is very clear: /life develops quickly
+and even in the most extreme conditions/. Genetic evidence suggests a
+common ancestor, capable of replicating and passing along genetic
+material (in the form of RNA and/or DNA).
+
+By definition life requires a source of energy to sustain a metabolism
+of the live thing, and on Earth it /requires/ liquid water. Note however
+that one could conceive non-carbon-based (e.g., silicon based!) life
+forms at least theoretically, which may still transition from
+self-replicating chemicals to biological systems without requiring the
+same conditions.
 
 * Life in the Solar system
 
 ** Habitable zone
-
+Despite the variety and complexity of life where we know it,
+astrophysicists have long defined a simplistic concept of /habitable
+zone/ as the region around a star where the surface temperature on a
+hypothetical planet would allow for liquid water.
 
 #+CAPTION: Cartoon showing the habitable zone around stars of different mass (hence luminosity) to scale.
 [[file:images/habitable_zone.png]]
 
+We have already seen that this is a very limited definition: many
+extremophiles on Earth live /not/ on the surface, life may not even
+require liquid water, and viceversa having liquid water does not imply
+having life! Nevertheless, this definition is a simple starting point
+to focus on the most promising celestial bodies.
+
+This definition also misses the fact that the surface temperature of a
+planet depends on (i) what is considered the surface (for the Earth:
+is it the top of the atmosphere? the sea level? for any other body, at
+which wavelength are we seeing it and how deep can this wavelength of
+light penetrate?) and most importantly (ii) presence/absence of
+greenhouse gasses.
+
+For example, in the Solar system, even Mars and Venus are nominally in
+the habitable zone, but Venus has too much greenhouse gases (CH_{4}
+specifically) to host liquid water, viceversa Mars has almost no
+atmosphere left, and its surface is now way too cold (but most likely
+it had liquid water in the past as proven by the geological features
+of its surface).
+
+#+CAPTION: Depiction of dark lanes on Mars initially interpreted as canals made by intelligent life (we now know that these are water-made features, but without any need for planning/intelligence).
+[[./images/Mars_canals.jpg]]
+
+Even as recently as 2020, claims of the detection of fragile molecules
+(phosphine) in Venus' atmosphere by [[https://www.nature.com/articles/s41550-020-1174-4][Greaves et al. 2020]] where
+suggested as an indirect biosignature: these molecules are so fragile
+that for us to find them in Venus' spectra they would need to be
+constantly produced, and the claim was that only biological processes
+can make that particular molecule. Both the detection and its
+interpretation have been heavily criticized, and did not hold the
+community scrutiny.
+
+Different stars (specifically, of different luminosity and
+temperature) have their nominal habitable zones at different
+distances: when looking for exoplanets that can host life, we need to
+know which star they orbit first!
+
+** Life /not/ on planets
+But who said life should be on a /planet/? We only know of it on a
+planet (the Earth), but in the right conditions life could in
+principle occur elsewhere.
+
+In the solar system, there are many satellites that may host the right
+conditions for biology to emerge (whatever these are).
+
+Prime candidates are the moons of Saturn Titan and Enceladus
+
+#+CAPTION: Titan poster by NASA.
+#+ATTR_HTML: :width 50%
+[[./images/titan.jpg]]
+
+#+CAPTION: Enceladus poster by NASA.
+#+ATTR_HTML: :width 50%
+[[./images/enceladus.jpg]]
 
 
-* Evidence for extraterrestrial life
+
 
 * SETI
 
