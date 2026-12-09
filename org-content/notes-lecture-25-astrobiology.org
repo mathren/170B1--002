@@ -136,8 +136,49 @@ in conditions that would be deadly for most other forms of life.
 #+ATTR_HTML: :width 50%
 [[file:images/volcanic_vent.png]]
 
+Particularly famous extremophiles are the /tardigrades/, small animals
+that can resist extreme conditions by turning their blood into a sugar
+cristal, and stay without any food, air for extremely long times.
+These are also used as experimental subjects for astrobiology
+experiments (e.g., in microgravity on the international space
+station), and in [[https://en.wikipedia.org/wiki/Tardigrades_in_space][2019 a lunar lander crashed]] spraying them on the
+Moon, where they probably still are in their "sugar-crystal" state.
+
+#+CAPTION: Colorized electron microscope image of a tardigrade.
+#+ATTR_HTML: :width 50%
+[[file:images/tardigrade.png]]
+
+In summary, the evidence on Earth is very clear: /life develops
+quickly and even in the most extreme conditions/.
+
+** Origin of life on Earth
+We have seen that the dynamical phase of evolution of the solar system
+following the clearing of the protoplanetary gas in the disk resulted
+in a heavy [[file:notes-lecture-13-planetary-geology.org::*The role of collisions in Earth's history][bombardment]] of comets on the inner solar system. Each
+incoming comet would have deposited energy on the planet (which we can
+estimate with the moon's cater), possibly enough to vaporize all the
+liquid water on the surface and act as a sterilizing effect. However,
+life (e.g., extremophiles deep in the crust) may have survived this
+period.
+
+The impact collisions with other minor bodies could also have "seeded"
+life on earth, which is the core tenant of /panspermia/ paradigm. In
+this paradigm life or its building blocks at least can hop from one
+celestial body to the next hitching a ride on comets, asteroids
+(lithopanspermia), or even just pushed around by radiation pressure
+(radiopanspermia).
+
+#+CAPTION: Artist's impression of panspermia.
+[[./images/panspermia.svg]]
+
+
+* Life in the Solar system
 
 ** Habitable zone
+
+
+#+CAPTION: Cartoon showing the habitable zone around stars of different mass (hence luminosity) to scale.
+[[file:images/habitable_zone.png]]
 
 
 

@@ -1,0 +1,2685 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.0"
+   width="500"
+   height="300"
+   id="svg2">
+  <defs
+     id="defs5">
+    <linearGradient
+       id="linearGradient4010">
+      <stop
+         id="stop4012"
+         style="stop-color:#a42f00;stop-opacity:1"
+         offset="0" />
+      <stop
+         id="stop4022"
+         style="stop-color:#955e00;stop-opacity:0.70588237"
+         offset="0.5" />
+      <stop
+         id="stop4024"
+         style="stop-color:#c38e55;stop-opacity:0.60000002"
+         offset="0.75" />
+      <stop
+         id="stop4014"
+         style="stop-color:#ffffff;stop-opacity:0"
+         offset="1" />
+    </linearGradient>
+    <filter
+       x="-0.28397936"
+       y="-0.24287236"
+       width="1.5679587"
+       height="1.4857447"
+       color-interpolation-filters="sRGB"
+       id="filter3660">
+      <feGaussianBlur
+         id="feGaussianBlur3662"
+         stdDeviation="17.314673" />
+    </filter>
+    <filter
+       x="-0.11232305"
+       y="-0.14498831"
+       width="1.2246461"
+       height="1.2899766"
+       color-interpolation-filters="sRGB"
+       id="filter4034">
+      <feGaussianBlur
+         stdDeviation="1.5161193"
+         id="feGaussianBlur4036" />
+    </filter>
+    <linearGradient
+       id="linearGradient4038">
+      <stop
+         id="stop4040"
+         style="stop-color:#fffad1;stop-opacity:0.89444447"
+         offset="0" />
+      <stop
+         id="stop4042"
+         style="stop-color:#fff8d3;stop-opacity:0.22222222"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       x1="366.51123"
+       y1="376.47424"
+       x2="389.37552"
+       y2="393.09207"
+       id="linearGradient4000"
+       xlink:href="#linearGradient4038"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.3772023,0,0,0.3772023,223.83605,61.846541)" />
+    <linearGradient
+       x1="96.779922"
+       y1="-51.879169"
+       x2="169.36485"
+       y2="-51.879169"
+       id="linearGradient4026"
+       xlink:href="#linearGradient4010"
+       gradientUnits="userSpaceOnUse" />
+    <filter
+       x="-0.1733433"
+       y="-0.16567574"
+       width="1.3466866"
+       height="1.3313515"
+       color-interpolation-filters="sRGB"
+       id="filter4176">
+      <feGaussianBlur
+         id="feGaussianBlur4178"
+         stdDeviation="6.0919464" />
+    </filter>
+    <linearGradient
+       id="linearGradient4978">
+      <stop
+         id="stop4980"
+         style="stop-color:#13571f;stop-opacity:1"
+         offset="0" />
+      <stop
+         id="stop4982"
+         style="stop-color:#1f980f;stop-opacity:0.74825174"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient4988">
+      <stop
+         id="stop4990"
+         style="stop-color:#fffb7f;stop-opacity:1"
+         offset="0" />
+      <stop
+         id="stop4992"
+         style="stop-color:#ffc650;stop-opacity:1"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       x1="276.0751"
+       y1="201.65891"
+       x2="344.64468"
+       y2="136.81516"
+       id="linearGradient3984"
+       xlink:href="#linearGradient4978"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-131.89432,-118.81036)" />
+    <radialGradient
+       cx="172.57909"
+       cy="259.37564"
+       r="8.0078125"
+       fx="172.57909"
+       fy="259.37564"
+       id="radialGradient3986"
+       xlink:href="#linearGradient4988"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.8273426,0.5616977,-0.4493132,0.6618079,217.11313,-63.730181)" />
+    <radialGradient
+       cx="381.51123"
+       cy="166.44798"
+       r="8.0078125"
+       fx="381.51123"
+       fy="166.44798"
+       id="radialGradient3988"
+       xlink:href="#linearGradient4988"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.8273426,0.5616977,-0.4493132,0.6618079,2.0740766,-119.58955)" />
+    <radialGradient
+       cx="232.01079"
+       cy="302.11456"
+       r="8.0078125"
+       fx="232.01079"
+       fy="302.11456"
+       id="radialGradient3990"
+       xlink:href="#linearGradient4988"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.8273426,0.5616977,-0.4493132,0.6618079,186.44907,-125.83955)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10618"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10610"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10606"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10602"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10598"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="1061"
+       cy="1258"
+       r="60"
+       fx="1061"
+       fy="1258"
+       id="radialGradient10594"
+       xlink:href="#linearGradient8498"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640152,0,0,0.06640152,188.35533,1552.3485)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10561"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="982.17133"
+       cy="936.7561"
+       r="50.704578"
+       fx="982.17133"
+       fy="936.7561"
+       id="radialGradient10557"
+       xlink:href="#linearGradient8393"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.06547551,188.35533,1553.216)" />
+    <radialGradient
+       cx="894.49005"
+       cy="980.59674"
+       r="65.760933"
+       fx="894.49005"
+       fy="980.59674"
+       id="radialGradient10542"
+       xlink:href="#linearGradient8393"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.05854757,188.35533,1560.0501)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10512"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="940.66901"
+       cy="348.61111"
+       r="48.724541"
+       fx="940.66901"
+       fy="348.61111"
+       id="radialGradient10510"
+       xlink:href="#linearGradient8317"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06631052,0.00347519,-0.00368238,0.07026413,207.39351,1613.2478)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10504"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="940.66901"
+       cy="348.61111"
+       r="48.724541"
+       fx="940.66901"
+       fy="348.61111"
+       id="radialGradient10502"
+       xlink:href="#linearGradient8317"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06631052,0.00347519,-0.00368238,0.07026413,201.5149,1591.4272)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10496"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="940.66901"
+       cy="348.61111"
+       r="48.724541"
+       fx="940.66901"
+       fy="348.61111"
+       id="radialGradient10494"
+       xlink:href="#linearGradient8317"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.07036057,194.15424,1572.8825)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10488"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="940.66901"
+       cy="348.61111"
+       r="48.724541"
+       fx="940.66901"
+       fy="348.61111"
+       id="radialGradient10475"
+       xlink:href="#linearGradient8317"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.07036057,188.35533,1550.9684)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10465"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10461"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="855.84027"
+       cy="1325.3032"
+       r="62.668983"
+       fx="855.84027"
+       fy="1325.3032"
+       id="radialGradient10456"
+       xlink:href="#linearGradient8463"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640152,0,0,0.06640152,188.35533,1552.3486)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10444"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10440"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="753.58105"
+       cy="1302.6436"
+       r="51.710651"
+       fx="753.58105"
+       fy="1302.6436"
+       id="radialGradient10432"
+       xlink:href="#linearGradient8463"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.06565539,188.35533,1553.3205)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10420"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10416"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10408"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="372.63382"
+       cy="417.65463"
+       r="51.35527"
+       fx="372.63382"
+       fy="417.65463"
+       id="radialGradient10406"
+       xlink:href="#linearGradient8317"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.06268304,206.03969,1619.3387)" />
+    <radialGradient
+       cx="683.27777"
+       cy="966.23383"
+       r="63.250004"
+       fx="683.27777"
+       fy="966.23383"
+       id="radialGradient10400"
+       xlink:href="#linearGradient8419"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.06213175,188.35533,1556.4741)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient10382"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="372.63382"
+       cy="417.65463"
+       r="51.35527"
+       fx="372.63382"
+       fy="417.65463"
+       id="radialGradient10380"
+       xlink:href="#linearGradient8317"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.06268304,200.19697,1597.511)" />
+    <radialGradient
+       cx="95.868057"
+       cy="148.1597"
+       r="15.6875"
+       fx="95.868057"
+       fy="148.1597"
+       id="radialGradient8548"
+       xlink:href="#linearGradient7261"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="95.868057"
+       cy="148.1597"
+       r="15.6875"
+       fx="95.868057"
+       fy="148.1597"
+       id="radialGradient8544"
+       xlink:href="#linearGradient7261"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="95.868057"
+       cy="148.1597"
+       r="15.6875"
+       fx="95.868057"
+       fy="148.1597"
+       id="radialGradient8540"
+       xlink:href="#linearGradient7261"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="95.868057"
+       cy="148.1597"
+       r="15.6875"
+       fx="95.868057"
+       fy="148.1597"
+       id="radialGradient8536"
+       xlink:href="#linearGradient7261"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="95.868057"
+       cy="148.1597"
+       r="15.6875"
+       fx="95.868057"
+       fy="148.1597"
+       id="radialGradient8532"
+       xlink:href="#linearGradient7261"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="95.868057"
+       cy="148.1597"
+       r="15.6875"
+       fx="95.868057"
+       fy="148.1597"
+       id="radialGradient8528"
+       xlink:href="#linearGradient7261"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8520"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8516"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="889.47321"
+       cy="609.10706"
+       r="50.211899"
+       fx="889.47321"
+       fy="609.10706"
+       id="radialGradient8512"
+       xlink:href="#linearGradient8463"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.0647716,188.35533,1553.3413)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8496"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8492"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="802.78552"
+       cy="651.83466"
+       r="61.304642"
+       fx="802.78552"
+       fy="651.83466"
+       id="radialGradient8487"
+       xlink:href="#linearGradient8463"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.06284152,188.35533,1554.6691)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8477"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8473"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="590.38013"
+       cy="640.33105"
+       r="64.180534"
+       fx="590.38013"
+       fy="640.33105"
+       id="radialGradient8461"
+       xlink:href="#linearGradient8498"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.06002563,188.35533,1556.4312)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8451"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="372.63382"
+       cy="417.65463"
+       r="51.35527"
+       fx="372.63382"
+       fy="417.65463"
+       id="radialGradient8449"
+       xlink:href="#linearGradient8317"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.06268304,194.16609,1575.8002)" />
+    <radialGradient
+       cx="95.868057"
+       cy="148.1597"
+       r="15.6875"
+       fx="95.868057"
+       fy="148.1597"
+       id="radialGradient8427"
+       xlink:href="#linearGradient7261"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="95.868057"
+       cy="148.1597"
+       r="15.6875"
+       fx="95.868057"
+       fy="148.1597"
+       id="radialGradient8417"
+       xlink:href="#linearGradient7261"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8401"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="372.63382"
+       cy="417.65463"
+       r="51.35527"
+       fx="372.63382"
+       fy="417.65463"
+       id="radialGradient8391"
+       xlink:href="#linearGradient8317"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.06268304,188.35533,1553.9016)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8373"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8361"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8341"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient8337"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="591.61267"
+       cy="339.18378"
+       r="60.804642"
+       fx="591.61267"
+       fy="339.18378"
+       id="radialGradient8333"
+       xlink:href="#linearGradient8393"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.06954213,188.35533,1551.2833)" />
+    <radialGradient
+       cx="491.77805"
+       cy="318.02539"
+       r="53.498638"
+       fx="491.77805"
+       fy="318.02539"
+       id="radialGradient8315"
+       xlink:href="#linearGradient8393"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.06410683,188.35533,1553.0783)" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient7344"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="735.85999"
+       cy="295.44791"
+       r="12.491899"
+       fx="735.85999"
+       fy="295.44791"
+       id="radialGradient7324"
+       xlink:href="#linearGradient7332"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="798.31946"
+       cy="271.33563"
+       r="57.520836"
+       fx="798.31946"
+       fy="271.33563"
+       id="radialGradient7286"
+       xlink:href="#linearGradient8419"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.06640153,0,0,0.07042585,188.35533,1551.2566)" />
+    <linearGradient
+       id="linearGradient7261">
+      <stop
+         id="stop7263"
+         style="stop-color:#ffff00;stop-opacity:0"
+         offset="0" />
+      <stop
+         id="stop7265"
+         style="stop-color:#ffff00;stop-opacity:0.85000002"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient7332">
+      <stop
+         id="stop7334"
+         style="stop-color:#ffffff;stop-opacity:1"
+         offset="0" />
+      <stop
+         id="stop7338"
+         style="stop-color:#ffffff;stop-opacity:0.69999999"
+         offset="0.5" />
+      <stop
+         id="stop7336"
+         style="stop-color:#ffffff;stop-opacity:0"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient8317">
+      <stop
+         id="stop8319"
+         style="stop-color:#ffa600;stop-opacity:0"
+         offset="0" />
+      <stop
+         id="stop8321"
+         style="stop-color:#ffa600;stop-opacity:0.7019608"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient8393">
+      <stop
+         id="stop8395"
+         style="stop-color:#00ff00;stop-opacity:0"
+         offset="0" />
+      <stop
+         id="stop8397"
+         style="stop-color:#00ff00;stop-opacity:0.60000002"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient8419">
+      <stop
+         id="stop8421"
+         style="stop-color:#cc33ff;stop-opacity:0"
+         offset="0" />
+      <stop
+         id="stop8423"
+         style="stop-color:#cc00ff;stop-opacity:0.60000002"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient8463">
+      <stop
+         id="stop8465"
+         style="stop-color:#3333ff;stop-opacity:0"
+         offset="0" />
+      <stop
+         id="stop8467"
+         style="stop-color:#3333ff;stop-opacity:0.60000002"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient8498">
+      <stop
+         id="stop8500"
+         style="stop-color:#ff0000;stop-opacity:0"
+         offset="0" />
+      <stop
+         id="stop8502"
+         style="stop-color:#ff3333;stop-opacity:0.60000002"
+         offset="1" />
+    </linearGradient>
+    <filter
+       color-interpolation-filters="sRGB"
+       id="filter4194">
+      <feGaussianBlur
+         id="feGaussianBlur4196"
+         stdDeviation="3.8989063" />
+    </filter>
+  </defs>
+  <path
+     d="m 0,-5e-6 500,0 L 500,300 0,300 0,-5e-6 z"
+     id="rect3546"
+     style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000080;stroke-width:0;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+  <path
+     d="m 392.80866,178.33213 c -0.87645,-0.0192 -17.99304,16.08899 -18.96561,16.20501 -29.47725,25.14981 -21.9375,24.90625 -21.9375,24.90625 11.02453,-4.61492 24.07646,-4.78159 31.53125,-4.40625 -0.51274,-0.64233 -6.73455,-2.76376 -7.75602,-3.37664 -3.98581,-2.39148 16.43436,-22.72973 16.43436,-26.87754 0,-2.82845 3.4359,-6.39076 0.69352,-6.45083 z"
+     transform="matrix(15.386566,-1.2588158,2.3795861,8.1395894,-5693.9777,-1163.8417)"
+     id="path2413"
+     style="fill:url(#linearGradient4000);fill-opacity:1;fill-rule:evenodd;stroke:none;filter:url(#filter4034)" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,313.1314,48.125452)"
+     id="path4194"
+     style="fill:#ffd63c;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 169.36486,-51.879169 a 36.292469,45.760071 0 1 1 -72.584941,0 36.292469,45.760071 0 1 1 72.584941,0 z"
+     transform="matrix(0.1722887,0.04355908,-0.0947593,0.2479034,210.84714,166.04675)"
+     id="path4008"
+     style="fill:url(#linearGradient4026);fill-opacity:1;fill-rule:evenodd;stroke:none;filter:url(#filter4176)" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,234.29338,80.411499)"
+     id="path4192"
+     style="fill:#ffd63c;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,248.55931,21.846113)"
+     id="path4196"
+     style="fill:#ffaaaa;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <rect
+     width="99"
+     height="99"
+     ry="0"
+     x="400.5"
+     y="200.5"
+     id="rect2430"
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+  <rect
+     width="99"
+     height="99"
+     ry="0"
+     x="250.5"
+     y="200.5"
+     id="rect3202"
+     style="fill:#847e5c;fill-opacity:1;fill-rule:evenodd;stroke:#ffffff;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+  <path
+     d="m 235,160 15,140"
+     id="path3204"
+     style="fill:none;stroke:#ffffff;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+  <path
+     d="m 235,160 15,40"
+     id="path3206"
+     style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+  <path
+     d="m 235,160 115,40"
+     id="path3208"
+     style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+  <path
+     d="M 235,160 350,300"
+     id="path3210"
+     style="fill:none;stroke:#ffffff;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:1, 6;stroke-dashoffset:0" />
+  <path
+     d="m 329.97121,-18.80574 c 0,-0.26042 0,-0.52083 0,0 z"
+     id="path5164"
+     style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Calibri;-inkscape-font-specification:Calibri" />
+  <text
+     x="119.03371"
+     y="112.44426"
+     id="text5170"
+     xml:space="preserve"
+     style="font-size:24px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri"><tspan
+       x="119.03371"
+       y="112.44426"
+       id="tspan5174" /></text>
+  <g
+     transform="matrix(0.3119649,0,0,0.3119649,283.41945,237.49594)"
+     id="g3903">
+    <path
+       d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+       transform="matrix(0.4753052,0,0,0.2112468,30.358002,13.427678)"
+       id="path4182"
+       style="fill:#b3b3b3;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+    <path
+       d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+       transform="matrix(0.4753052,0,0,0.2112468,171.37158,37.570702)"
+       id="path4184"
+       style="fill:#ffd63c;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+    <path
+       d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+       transform="matrix(0.4753052,0,0,0.2112468,106.15032,83.856751)"
+       id="path4186"
+       style="fill:#eae3da;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+    <path
+       d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+       transform="matrix(0.4753052,0,0,0.2112468,110.0062,41.747245)"
+       id="path4188"
+       style="fill:#b3b3b3;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+    <path
+       d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+       transform="matrix(0.4753052,0,0,0.2112468,5.4402354,57.991941)"
+       id="path4190"
+       style="fill:#7bb3ed;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+    <rect
+       width="321.28561"
+       height="128.25967"
+       rx="63.559528"
+       ry="61.239468"
+       x="-137.47081"
+       y="0.33130461"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,0,0)"
+       id="rect3208"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#e3cbfb;fill-opacity:1;fill-rule:evenodd;stroke:#7a5d12;stroke-width:12.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <rect
+       width="309.75235"
+       height="120.78001"
+       rx="61.277924"
+       ry="57.668186"
+       x="-132.89156"
+       y="4.4111385"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,0,0)"
+       id="rect3204"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:none;stroke:#eea031;stroke-width:9;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m -55.013437,40.39122 c -29.76098,17.96331 -41.14733,53.31403 -25.50813,79.22452 l 3.82582,6.33848 c 15.6392,25.91049 52.216727,32.29563 81.977707,14.33232 l 152.3231,-91.94006 c 29.76099,-17.9633 41.15411,-53.30285 25.51489,-79.21333 l -3.82582,-6.338481 C 163.65493,-63.115817 127.07066,-69.512154 97.30966,-51.548841 46.53615,-20.90242 -3.76204,9.82935 -55.000857,40.38363 c -0.0042,0.0025 -0.0084,0.005 -0.01258,0.0076 l 0,0 z m 0.64777,1.07319 C -3.11719,10.90436 47.18877,-19.83218 97.95743,-50.475651 c 29.12689,-17.580579 64.84551,-11.322963 80.12948,13.99899 l 3.82582,6.338471 c 15.28398,25.32194 4.17148,59.83092 -24.95542,77.4115 L 4.63421,139.21337 c -29.12689,17.58058 -64.838777,11.33414 -80.122747,-13.9878 l -3.82582,-6.33848 c -15.28396,-25.32195 -4.1782,-59.8421 24.94869,-77.42268 z"
+       id="rect2384"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#e28412;fill-opacity:1;fill-rule:evenodd;stroke:#7f490d;stroke-width:3;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 57.85454,35.43515 c 4.57025,4.89649 11.99957,3.89116 17.82996,2.34141 5.03401,0.24018 7.57245,-7.56684 2.63488,-9.73448 -4.14514,-1.65118 -7.62843,-5.96318 -12.46894,-5.30685 -2.81071,1.58843 4.0874,2.16172 5.82958,2.33587 3.60685,0.20471 7.20556,-0.21728 10.79774,-0.47937 3.60034,-4.78553 -3.8767,-7.36149 -6.76873,-9.80113 -3.42692,-1.97177 -4.60359,3.5073 -0.8937,3.82974 4.73039,4.25553 11.17957,7.81956 17.72934,6.26762 4.70516,-2.60225 1.57861,-8.77107 -1.27417,-11.59914 -1.53144,-1.92389 -4.79918,-7.35043 -6.07157,-6.24605 0.97017,4.15337 4.46847,8.56436 9.07654,8.42251 4.10217,-3.58168 -3.01176,-7.89246 -5.60651,-10.44677 -0.58552,0.25317 3.1718,4.75144 5.07819,5.90287 2.42636,1.68839 5.64832,3.28975 8.59506,2.50447 4.61634,-3.74265 -0.86411,-9.00446 -3.30589,-12.24696 -1.30808,-2.27186 -7.01265,-3.38303 -4.41775,0.71767 1.77763,3.86797 7.1029,8.04408 10.98137,4.36247 3.89143,-4.30918 1.44883,-11.02715 -2.41884,-14.47411 -1.22876,-3.02951 -5.57499,-1.29582 -2.35023,1.26133 2.35443,3.71458 9.26014,8.08614 12.39997,3.18605 1.65707,-4.75498 -2.29063,-8.90344 -5.21313,-12.16209 -2.61935,2.27102 1.09965,7.67361 3.29558,9.49453 3.93393,2.37699 5.99319,-2.18929 3.57227,-5.16386 0.0277,-3.13474 -5.79886,-8.4811 -6.60696,-3.59725 2.05731,4.7018 8.24119,5.54411 12.5425,7.0898 4.12119,1.16551 7.2795,-3.48004 3.27991,-5.95686 -3.26614,-3.65706 -5.80282,-8.57832 -10.77519,-10.15673 -5.88155,0.05489 -7.20444,7.23091 -6.43986,11.86808 0.25114,7.09207 0.23607,14.53109 3.48924,21.02814 3.68283,1.67543 -0.0947,-4.71012 -0.54393,-6.21313 -2.14866,-7.04019 -7.55043,-14.05442 -15.3614,-14.79331 -5.48085,-0.32421 -8.49123,6.03623 -6.32205,10.61939 2.07448,6.23763 6.65788,11.18148 10.48489,16.38558 3.75632,4.80113 6.81039,-3.1899 3.60765,-5.94932 C 99.4376,4.7545 95.41593,1.35199 90.75408,-0.15151 86.04165,-2.04366 78.87873,0.3001 80.01876,6.40525 c 1.36688,4.80154 5.35001,8.45499 8.18824,12.53092 3.5162,4.12727 7.6179,7.78069 12.24572,10.61991 3.38804,-5.09633 -4.54709,-7.53789 -7.69337,-9.92216 -6.64799,-3.6482 -14.48729,-2.74276 -21.74667,-3.73059 -4.64417,-0.83593 -11.28309,3.37139 -7.49884,8.41835 3.07596,3.92457 7.2655,7.38087 12.07161,8.91862 4.76985,1.37249 9.92973,0.96808 14.59477,-0.61859 6.11935,0.92787 4.62774,-8.98094 -0.98766,-6.98855 -12.83131,-2.88045 -26.24686,-0.93037 -38.6276,3.03158 -3.79379,2.40663 -1.46583,7.53604 1.50332,9.57037 7.31518,5.01433 17.16335,6.10952 25.4044,2.76068 5.54048,-1.16068 11.79115,-1.47582 16.12907,-5.57558 2.07071,-5.32853 -3.46284,-9.7869 -8.07131,-11.08498 -6.10618,-2.21348 -13.98912,-1.40853 -17.95956,4.26862 -3.8664,4.3775 -6.62055,9.62059 -10.62657,13.88431 -2.73896,5.39205 5.28366,11.21754 9.76188,7.42724 4.40776,-0.82513 8.66398,-9.35357 1.75376,-9.5175 -7.66783,-0.88864 -14.65082,3.92753 -19.00418,9.86855 -3.046,3.57477 -5.12529,8.6805 -3.0217,13.23225 0.99729,5.24892 8.68201,5.48104 11.19901,1.31159 6.03572,-4.77812 8.97637,-12.21448 11.77039,-19.13601 1.07581,-3.78035 0.89504,-7.91097 -0.53244,-11.57509 -3.56634,-3.3624 -7.16457,2.50006 -11.01649,1.33596 z"
+       id="path4962"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#e3cbfb;fill-opacity:1;fill-rule:evenodd;stroke:url(#linearGradient3984);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 196.09375,128.14343 a 8.0078125,7.421875 0 1 1 -16.01563,0 8.0078125,7.421875 0 1 1 16.01563,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-279.0157,63.93789)"
+       id="path4986"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:url(#radialGradient3986);fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 196.09375,128.14343 a 8.0078125,7.421875 0 1 1 -16.01563,0 8.0078125,7.421875 0 1 1 16.01563,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-66.047707,0.63937)"
+       id="path4998"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:url(#radialGradient3988);fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 196.09375,128.14343 a 8.0078125,7.421875 0 1 1 -16.01563,0 8.0078125,7.421875 0 1 1 16.01563,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-220.66801,101.26623)"
+       id="path5002"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:url(#radialGradient3990);fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m -36.128907,96.71647 c -1.37821,3.10999 -2.26755,6.6224 -4.80843,9.02998 -1.74991,2.15303 -4.0566,3.95991 -5.14223,6.58173 -0.41664,1.56638 -0.43398,3.32911 0.21578,4.83465 1.00773,1.60909 3.02132,2.19353 4.79694,2.33908 1.94696,-0.0884 3.38647,-1.58056 4.94383,-2.56808 2.75811,-2.09454 4.957327,-4.80842 7.482407,-7.16276 2.77486,-2.749 5.46959,-5.81408 6.67831,-9.61705 0.72634,-2.26111 -0.08067,-4.76557 -1.68376,-6.45877 -1.36191,-1.80689 -3.83438,-1.93286 -5.88971,-1.82534 -2.384237,0.19832 -4.221217,1.92286 -5.662297,3.68992 -0.32025,0.37726 -0.62951,0.76392 -0.93084,1.15664 z"
+       id="rect5006"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:none;stroke:#914d07;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:0.98604647;stroke-dasharray:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-258.57629,41.10685)"
+       id="path5020"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-228.24416,44.65054)"
+       id="path5032"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-261.83752,58.5393)"
+       id="path5034"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-226.8878,0.03039)"
+       id="path5036"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-229.23712,4.64226)"
+       id="path5038"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-231.5518,9.68949)"
+       id="path5040"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-234.31916,14.55369)"
+       id="path5042"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-263.52199,23.05479)"
+       id="path5044"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-258.11018,23.89469)"
+       id="path5046"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-252.81363,25.48855)"
+       id="path5048"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-194.6085,78.64411)"
+       id="path5050"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-189.23733,76.77094)"
+       id="path5052"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-183.37585,76.65502)"
+       id="path5054"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-149.30783,52.2138)"
+       id="path5056"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-127.40413,25.76134)"
+       id="path5058"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-120.14266,-15.12281)"
+       id="path5060"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-170.06236,-19.21189)"
+       id="path5062"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-148.02408,30.907)"
+       id="path5064"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-219.45843,22.92205)"
+       id="path5066"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-262.40327,123.55639)"
+       id="path5068"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-291.68354,121.72421)"
+       id="path5070"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-305.39775,103.53852)"
+       id="path5072"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-321.50293,105.95913)"
+       id="path5074"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-315.62912,85.0757)"
+       id="path5076"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-293.72276,85.08502)"
+       id="path5078"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-236.74076,74.4173)"
+       id="path5080"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-231.98349,74.73973)"
+       id="path5082"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-227.56064,75.26402)"
+       id="path5084"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-223.1378,75.78831)"
+       id="path5086"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-288.51315,53.65212)"
+       id="path5088"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-301.39595,45.91498)"
+       id="path5090"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-266.89924,69.80726)"
+       id="path5092"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-275.35053,91.33389)"
+       id="path5094"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-259.21405,113.53271)"
+       id="path5096"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-251.89861,93.14793)"
+       id="path5098"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-209.4116,98.52942)"
+       id="path5100"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-205.21726,63.14667)"
+       id="path5102"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-206.43706,32.40061)"
+       id="path5104"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-204.83687,4.05884)"
+       id="path5106"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-180.6015,-1.90024)"
+       id="path5108"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-152.03923,-43.778361)"
+       id="path5110"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-147.0861,-45.399201)"
+       id="path5112"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-141.66297,-46.619331)"
+       id="path5114"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-136.70684,-47.101321)"
+       id="path5116"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-100.89106,19.79626)"
+       id="path5118"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-101.74379,26.69867)"
+       id="path5120"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-104.87422,33.60707)"
+       id="path5122"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-98.230297,-12.83578)"
+       id="path5124"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-98.980427,-17.8582)"
+       id="path5126"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-97.336097,-23.07114)"
+       id="path5128"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-77.188477,-23.14093)"
+       id="path5130"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-79.305637,-32.129021)"
+       id="path5132"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-77.167337,-27.83041)"
+       id="path5134"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-95.955257,-39.303561)"
+       id="path5136"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-112.06776,-52.391551)"
+       id="path5138"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-111.9625,-37.854591)"
+       id="path5140"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-222.34404,27.40135)"
+       id="path5142"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-216.35365,18.99485)"
+       id="path5144"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-297.46475,88.71243)"
+       id="path5146"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-302.17989,91.67249)"
+       id="path5148"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-316.90687,108.6602)"
+       id="path5150"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-312.81246,111.66405)"
+       id="path5152"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-260.74162,118.56113)"
+       id="path5154"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-275.48044,118.33196)"
+       id="path5156"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 209.4843,134.43538 a 3.152761,2.6930828 0 1 1 -6.30552,0 3.152761,2.6930828 0 1 1 6.30552,0 z"
+       transform="matrix(0.8561356,-0.5167513,0.5167513,0.8561356,-241.83911,122.66486)"
+       id="path5158"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:100%;writing-mode:lr-tb;text-anchor:start;fill:#9d9d9d;fill-opacity:1;fill-rule:evenodd;stroke:none;font-family:Calibri;-inkscape-font-specification:Calibri" />
+    <path
+       d="m 140.90871,97.20988 c 0.13021,0 0.26042,0 0,0 z"
+       id="path5216"
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+  </g>
+  <path
+     d="m 310,240 90,-40"
+     id="path3992"
+     style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+  <path
+     d="m 310,240 90,60"
+     id="path3994"
+     style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+  <path
+     d="M 310,240 500,200"
+     id="path3996"
+     style="fill:none;stroke:#ff0000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:1, 6;stroke-dashoffset:0" />
+  <path
+     d="m 310,240 190,60"
+     id="path3998"
+     style="fill:none;stroke:#ff0000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:1, 6;stroke-dashoffset:0" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,410.74037,155.49532)"
+     id="path4000"
+     style="fill:#ffd63c;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,30.81622,24.849471)"
+     id="path4002"
+     style="fill:#ffd63c;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,306.37385,13.586897)"
+     id="path4004"
+     style="fill:#ffaaaa;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,134.4319,119.45509)"
+     id="path4006"
+     style="fill:#ffaaaa;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,111.15591,43.620426)"
+     id="path4009"
+     style="fill:#7faaff;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,211.76824,9.8327059)"
+     id="path4011"
+     style="fill:#7faaff;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,180.23303,54.132162)"
+     id="path4013"
+     style="fill:#7faaff;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,454.28899,158.49868)"
+     id="path4015"
+     style="fill:#7faaff;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,5.2877245,69.899764)"
+     id="path4017"
+     style="fill:#ffaaaa;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,105.90005,95.428261)"
+     id="path4019"
+     style="fill:#ffcb94;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,346.16828,184.77801)"
+     id="path4021"
+     style="fill:#ff7940;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,162.03942,109.78804)"
+     id="path4023"
+     style="fill:#c7cea1;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,183.98722,43.620426)"
+     id="path4025"
+     style="fill:#ffcb94;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,253.81518,60.138868)"
+     id="path4027"
+     style="fill:#ffcb94;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,9.0419163,36.862882)"
+     id="path4029"
+     style="fill:#ff7940;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,127.67435,54.132162)"
+     id="path4031"
+     style="fill:#ffcb94;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="m 62.065383,12.290127 a 2.1039114,4.7338004 0 1 1 -4.207823,0 2.1039114,4.7338004 0 1 1 4.207823,0 z"
+     transform="matrix(0.4753052,0,0,0.2112468,234.29338,51.879647)"
+     id="path4033"
+     style="fill:#ffcb94;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <g
+     transform="translate(408,199.99995)"
+     id="g5009">
+    <g
+       transform="translate(-197.14844,-1560.0921)"
+       id="layer4">
+      <path
+         d="m 237.35258,1571.7545 c 1e-5,-0.051 1e-5,-0.051 0,0 z"
+         id="path7257"
+         style="fill:none;stroke:#000000;stroke-width:0.06640152px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         d="m 238.23994,1567.8193 3.93521,-1.5046 3.00928,2.7778 -0.65587,4.1667 -4.05095,1.1574 c 0,0 -3.10796,-2.5849 -3.10796,-2.5849 l 0.87029,-4.0124 z"
+         id="path7259"
+         style="fill:url(#radialGradient7286);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,164.39148,1543.7119)"
+         id="path7302"
+         style="fill:url(#radialGradient7324);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.0725784,0,0,0.07690976,190.79531,1550.3672)"
+         id="path7342"
+         style="fill:url(#radialGradient7344);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 217.60007,1572.7702 c -0.0182,0 -0.0364,0 0,0 z"
+         id="path8266"
+         style="fill:none;stroke:#000000;stroke-width:0.06640152px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         d="m 224.52933,1572.2246 c 0,-0.018 0,-0.036 0,0 z"
+         id="path8274"
+         style="fill:none;stroke:#000000;stroke-width:0.06640152px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         d="m 224.47477,1572.1155 c 0.0145,-0.011 0,-0.036 0,0 z"
+         id="path8278"
+         style="fill:none;stroke:#000000;stroke-width:0.06640152px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         d="m 220.71006,1569.9876 c 0.0182,0 0.0364,0 0,0 z"
+         id="path8303"
+         style="fill:none;stroke:#000000;stroke-width:0.06640152px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         d="m 220.6555,1570.0422 c 0.0182,0 0.0364,0 0,0 z"
+         id="path8305"
+         style="fill:none;stroke:#000000;stroke-width:0.06640152px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         d="m 220.71006,1570.0695 3.81927,2.1006 -0.9821,3.9829 -4.2012,0.7093 -1.85508,-4.1466 3.21911,-2.6462 z"
+         id="path8307"
+         style="fill:url(#radialGradient8315);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 224.58389,1572.1701 c -0.0182,0 -0.0364,0 0,0 z"
+         id="path8323"
+         style="fill:none;stroke:#000000;stroke-width:0.06640152px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         d="m 224.52933,1572.061 4.03752,-1.4186 3.10999,2.9463 -0.76386,4.092 -4.09208,1.4186 -3.21911,-3.0008 0.92754,-4.0375 z"
+         id="path8325"
+         style="fill:url(#radialGradient8333);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,158.81886,1545.5238)"
+         id="path8335"
+         style="fill:url(#radialGradient8337);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,154.09573,1550.8471)"
+         id="path8339"
+         style="fill:url(#radialGradient8341);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,146.51174,1548.5555)"
+         id="path8359"
+         style="fill:url(#radialGradient8361);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,148.09401,1541.7663)"
+         id="path8371"
+         style="fill:url(#radialGradient8373);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 216.56341,1579.4813 c 0,-0.073 0,-0.073 0,0 z"
+         id="path8381"
+         style="fill:none;stroke:#000000;stroke-width:0.06640152px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         d="m 216.50885,1579.4813 -1.09122,3.8192 -4.36489,0 -1.09842,-4.0138 3.17175,-2.4244 3.38278,2.619 z"
+         id="path8383"
+         style="fill:url(#radialGradient8391);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,140.34634,1548.8829)"
+         id="path8399"
+         style="fill:url(#radialGradient8401);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 111.55556,148.1597 a 15.6875,15.6875 0 1 1 -31.375003,0 15.6875,15.6875 0 1 1 31.375003,0 z"
+         transform="matrix(0.1100261,0,0,0.1100261,193.29965,1552.4438)"
+         id="path8409"
+         style="fill:url(#radialGradient8417);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 111.55556,148.1597 a 15.6875,15.6875 0 1 1 -31.375003,0 15.6875,15.6875 0 1 1 31.375003,0 z"
+         transform="matrix(0.1100261,0,0,0.1100261,199.25811,1574.0875)"
+         id="path8425"
+         style="fill:url(#radialGradient8427);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 222.31961,1601.3799 -1.09122,3.8193 -4.36489,0 -1.23122,-4.0139 3.30454,-2.4244 3.38279,2.619 z"
+         id="path8445"
+         style="fill:url(#radialGradient8449);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,146.28989,1570.7815)"
+         id="path8447"
+         style="fill:url(#radialGradient8451);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 225.8388,1591.0482 4.36489,0.4911 1.58227,3.8738 -2.50981,3.2737 -4.20121,-0.4911 -1.74595,-3.7647 2.50981,-3.3828 z"
+         id="path8453"
+         style="fill:url(#radialGradient8461);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,152.33221,1569.983)"
+         id="path8471"
+         style="fill:url(#radialGradient8473);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,159.02879,1567.1296)"
+         id="path8475"
+         style="fill:url(#radialGradient8477);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 239.91556,1591.8121 4.31033,0.3819 1.47315,3.8738 -2.29157,3.3828 -4.2012,-0.491 -1.58228,-3.7102 2.29157,-3.4373 z"
+         id="path8479"
+         style="fill:url(#radialGradient8487);fill-opacity:1;fill-rule:evenodd;stroke:none;display:inline" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,164.82778,1567.0281)"
+         id="path8490"
+         style="fill:url(#radialGradient8492);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,170.57318,1571.4166)"
+         id="path8494"
+         style="fill:url(#radialGradient8496);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 244.11676,1592.194 2.89174,-2.6189 3.71015,1.8005 -0.81842,3.9829 -4.2012,0.6548 -1.58227,-3.8193 z"
+         id="path8504"
+         style="fill:url(#radialGradient8512);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,174.28333,1561.3228)"
+         id="path8514"
+         style="fill:url(#radialGradient8516);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,177.28419,1567.3791)"
+         id="path8518"
+         style="fill:url(#radialGradient8520);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 111.55556,148.1597 a 15.6875,15.6875 0 1 1 -31.375003,0 15.6875,15.6875 0 1 1 31.375003,0 z"
+         transform="matrix(0.1100261,0,0,0.1100261,248.70564,1570.928)"
+         id="path8526"
+         style="fill:url(#radialGradient8528);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 111.55556,148.1597 a 15.6875,15.6875 0 1 1 -31.375003,0 15.6875,15.6875 0 1 1 31.375003,0 z"
+         transform="matrix(0.1100261,0,0,0.1100261,254.65972,1592.6833)"
+         id="path8530"
+         style="fill:url(#radialGradient8532);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 111.55556,148.1597 a 15.6875,15.6875 0 1 1 -31.375003,0 15.6875,15.6875 0 1 1 31.375003,0 z"
+         transform="matrix(0.1100261,0,0,0.1100261,260.39116,1614.4427)"
+         id="path8534"
+         style="fill:url(#radialGradient8536);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 111.55556,148.1597 a 15.6875,15.6875 0 1 1 -31.375003,0 15.6875,15.6875 0 1 1 31.375003,0 z"
+         transform="matrix(0.1100261,0,0,0.1100261,266.45276,1636.3564)"
+         id="path8538"
+         style="fill:url(#radialGradient8540);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 111.55556,148.1597 a 15.6875,15.6875 0 1 1 -31.375003,0 15.6875,15.6875 0 1 1 31.375003,0 z"
+         transform="matrix(0.1100261,0,0,0.1100261,210.85378,1617.7265)"
+         id="path8542"
+         style="fill:url(#radialGradient8544);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 111.55556,148.1597 a 15.6875,15.6875 0 1 1 -31.375003,0 15.6875,15.6875 0 1 1 31.375003,0 z"
+         transform="matrix(0.1100261,0,0,0.1100261,205.07562,1596.2542)"
+         id="path8546"
+         style="fill:url(#radialGradient8548);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 228.35049,1623.0907 -1.09122,3.8193 -4.36489,0 -1.23123,-4.0139 3.30455,-2.4243 3.38279,2.6189 z"
+         id="path10376"
+         style="fill:url(#radialGradient10380);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,152.32077,1592.4923)"
+         id="path10378"
+         style="fill:url(#radialGradient10382);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 231.95131,1612.6113 4.08954,0.5401 1.85186,3.6266 -2.54631,3.6266 -4.08954,-0.5402 -1.69754,-3.7037 2.39199,-3.5494 z"
+         id="path10392"
+         style="fill:url(#radialGradient10400);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 234.19321,1644.9183 -1.09122,3.8193 -4.36489,0 -1.23123,-4.0138 3.30455,-2.4244 3.38279,2.6189 z"
+         id="path10402"
+         style="fill:url(#radialGradient10406);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,158.16349,1614.32)"
+         id="path10404"
+         style="fill:url(#radialGradient10408);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,158.53073,1591.5406)"
+         id="path10414"
+         style="fill:url(#radialGradient10416);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,164.69197,1588.722)"
+         id="path10418"
+         style="fill:url(#radialGradient10420);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 234.96059,1638.0744 3.24077,-2.6234 3.62657,1.929 -0.69445,4.0895 -4.08954,0.7716 -2.08335,-4.1667 z"
+         id="path10424"
+         style="fill:url(#radialGradient10432);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,165.63051,1607.4848)"
+         id="path10438"
+         style="fill:url(#radialGradient10440);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,164.16445,1613.6146)"
+         id="path10442"
+         style="fill:url(#radialGradient10444);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 241.05631,1641.5467 3.31793,2.9321 3.85805,-1.3117 1.08026,-4.3982 -3.31793,-2.5463 -4.16669,1.0802 -0.77162,4.2439 z"
+         id="path10448"
+         style="fill:url(#radialGradient10456);fill-opacity:1;fill-rule:evenodd;stroke:none;display:inline" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,171.57191,1615.8953)"
+         id="path10459"
+         style="fill:url(#radialGradient10461);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,176.43305,1610.5712)"
+         id="path10463"
+         style="fill:url(#radialGradient10465);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 247.615,1575.4968 2.31483,3.3951 4.08954,-1.466 -0.23149,-4.0896 -3.78089,-1.2345 -2.39199,3.395 z"
+         id="path10467"
+         style="fill:url(#radialGradient10475);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.0725784,0,0,0.07690976,196.6348,1555.7879)"
+         id="path10483"
+         style="fill:url(#radialGradient10488);fill-opacity:1;fill-rule:nonzero;stroke:none;display:inline" />
+      <path
+         d="m 253.41392,1597.411 2.31483,3.3951 4.08953,-1.4661 -0.23148,-4.0895 -3.78089,-1.2346 -2.39199,3.3951 z"
+         id="path10490"
+         style="fill:url(#radialGradient10494);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.0725784,0,0,0.07690976,202.43372,1577.7021)"
+         id="path10492"
+         style="fill:url(#radialGradient10496);fill-opacity:1;fill-rule:nonzero;stroke:none;display:inline" />
+      <path
+         d="m 259.27683,1619.0235 2.26678,3.5116 4.16066,-1.25 -0.0172,-4.0961 -3.71109,-1.4307 -2.6992,3.2652 z"
+         id="path10498"
+         style="fill:url(#radialGradient10502);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.07247893,0.00379846,-0.00402514,0.07680436,209.53079,1596.6735)"
+         id="path10500"
+         style="fill:url(#radialGradient10504);fill-opacity:1;fill-rule:nonzero;stroke:none;display:inline" />
+      <path
+         d="m 265.15545,1640.8441 2.26678,3.5116 4.16066,-1.2501 -0.0172,-4.096 -3.71109,-1.4308 -2.6992,3.2653 z"
+         id="path10506"
+         style="fill:url(#radialGradient10510);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.07247893,0.00379846,-0.00402514,0.07680436,215.4094,1618.4941)"
+         id="path10508"
+         style="fill:url(#radialGradient10512);fill-opacity:1;fill-rule:nonzero;stroke:none;display:inline" />
+      <path
+         d="m 246.01358,1613.6115 4.13186,0.2817 1.97202,3.8502 -2.53546,3.5684 -4.41358,-0.5634 -1.78421,-3.5685 2.62937,-3.5684 z"
+         id="path10526"
+         style="fill:url(#radialGradient10542);fill-opacity:1;fill-rule:evenodd;stroke:none;display:inline" />
+      <path
+         d="m 250.23935,1613.8932 c -1e-5,0.031 0,0.063 0,0 z"
+         id="path10547"
+         style="fill:none;stroke:#000000;stroke-width:0.06640152px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         d="m 250.23934,1613.7993 1.97202,4.038 3.94406,-0.5635 0.75124,-4.0379 -3.56842,-1.972 -3.0989,2.5354 z"
+         id="path10549"
+         style="fill:url(#radialGradient10557);fill-opacity:1;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,171.10726,1588.7847)"
+         id="path10559"
+         style="fill:url(#radialGradient10561);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 255.75288,1633.0928 4.05049,-1.1952 2.98806,2.656 -0.79681,4.1169 -3.85129,1.1952 -3.32007,-2.9216 0.92962,-3.8513 z"
+         id="path10583"
+         style="fill:url(#radialGradient10594);fill-opacity:1;fill-rule:evenodd;stroke:none;display:inline" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,180.46415,1583.2151)"
+         id="path10596"
+         style="fill:url(#radialGradient10598);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,183.20354,1588.7555)"
+         id="path10600"
+         style="fill:url(#radialGradient10602);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,176.55233,1592.7546)"
+         id="path10604"
+         style="fill:url(#radialGradient10606);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,188.9707,1610.205)"
+         id="path10608"
+         style="fill:url(#radialGradient10610);fill-opacity:1;fill-rule:nonzero;stroke:none" />
+      <path
+         d="m 748.35188,295.44791 a 12.491899,12.491899 0 1 1 -24.98379,0 12.491899,12.491899 0 1 1 24.98379,0 z"
+         transform="matrix(0.09883017,0,0,0.09544041,182.20947,1608.8903)"
+         id="path10616"
+         style="fill:url(#radialGradient10618);fill-opacity:1;fill-rule:nonzero;stroke:none;display:inline" />
+      <g
+         transform="matrix(0.06640152,0,0,0.06640152,188.44742,1551.4181)"
+         id="g3104"
+         style="display:inline">
+        <path
+           d="m 1147,942 18,49 m -151,240 -11,46 m 16,-38 -8,33 m 1,29 36,31 m 0,0 44,-14 m -18,-107 -60,20 m 31,101 -10,46 m 16,-46 -10,46 m 212,2 0,-62 m 0,0 -60,-19 m 0,0 -37,51 m 0,0 25,36 m 26,9 46,-15 m 0,-62 -14,-44 m -128,22 8,-44 m 0,0 -45,-41 m 36,41 -36,-32 m 44,102 38,28 m 97,30 47,42 m 0,0 -10,48 m 7,24 26,21 m 11,22 -10,36 m 23,-48 34,9 m -34,-3 34,9 m -35,-26 25,-25 m -209,-437 51,43 m 0,0 -10,45 m 6,25 23,20 m 11,23 -6,36 m 18,-48 36,7 m -36,-1 36,7 m -37,-24 25,-25 m -205,-437 48,42 m 0,0 -10,46 m 7,26 26,21 m 11,22 -8,36 m 21,-48 34,7 m -34,-1 34,7 m -36,-23 22,-25 m -439,-587 -9,47 m 9,26 34,28 m 0,0 45,-15 m 17,-18 9,-48 m 0,0 -46,-42 m -28,123 -9,47 m 15,-47 -9,47 m 68,-128 -37,-33 m 0,-9 -59,22 m -2,3 -37,-33 m 41,27 -37,-33 m 94,14 12,-61 m 34,175 35,26 m 97,29 -2,-61 m 0,0 -57,-20 m 0,0 -38,52 m 0,0 26,37 m 26,8 45,-16 m -2,-61 2,-37 m 0,98 47,44 m 0,0 -11,45 m 7,24 28,25 m 24,8 33,7 m -33,-1 33,7 m -35,-25 20,-23 m -33,47 -9,35 m 16,137 0,-61 m 0,0 -57,-21 m 0,0 -38,50 m 0,0 24,39 m 25,9 46,-16 m 0,-61 -15,-50 m -123,58 43,21 m -141,17 25,-36 m 75,-70 -40,-21 m 31,24 -28,-15 m -30,-5 -32,29 m 0,0 24,58 m -9,-3 -18,-46 m 27,49 48,-7 m 17,-17 10,-46 m -174,115 49,6 m -42,-13 35,4 m 33,-100 -64,-6 m -3,1 -21,-46 m 27,44 -21,-46 m 7,156 -24,36 m 35,-145 -22,35 m -8,31 19,43 m 398,335 3,-61 m 0,0 -60,-22 m 0,0 -38,52 m 0,0 25,37 m 26,8 44,-14 m -132,-54 37,23 m -199,-84 -28,36 m 29,-27 -20,26 m -14,29 21,45 m 0,0 48,7 m -41,-14 36,7 m 31,-6 28,-40 m -28,-59 -62,-4 m 163,-6 -42,-24 m 33,26 -31,-17 m -27,-5 -34,30 m 0,0 28,59 m -9,-3 -22,-47 m 31,50 47,-5 m 19,-19 7,-45 m -163,6 -22,-49 m 168,343 -36,-33"
+           id="line3316"
+           style="stroke:#000000;stroke-width:4.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+        <path
+           d="m 874,1228 -11,49 m 17,-49 -11,49 m -76,80 35,32 m 26,9 48,-17 m -44,9 36,-13 m 8,4 11,-52 m -11,-24 -36,-28 m 0,0 -61,18 m -63,71 51,-9 m 0,0 12,-62 m 5,8 -9,49 m 4,-57 -39,-20 m -27,0 -38,32 m 39,-25 -30,26 m -9,-1 21,41 m -3,30 -29,29 m -171,-269 13,45 m -3,27 -22,25 m 0,18 26,24 m 55,130 20,60 m 0,0 63,0 m 0,0 19,-60 m 0,0 -40,-28 m -24,0 -38,28 m 0,0 -47,-41 m 5,-65 -5,65 m 67,101 0,38 m -122,-247 -17,21 m 10,-36 -30,-5 m 30,-1 -30,-5 m 208,-199 50,6 m 3,-1 18,43 m -24,-41 18,43 m -223,-4 20,59 m 0,0 63,0 m 0,0 18,-61 m 0,0 -38,-28 m -24,0 -39,30 m 0,0 -46,-42 m 0,0 6,-61 m 281,-88 -24,40 m 30,-36 -24,40 m -102,44 19,41 m 80,-87 -64,-8 m 0,0 -35,54 m 37,-45 -28,43 m 5,69 -34,34 m 55,-155 -25,-56 m -221,-116 21,60 m 0,0 61,0 m 0,0 19,-60 m -80,60 15,43 m -4,28 -22,28 m 0,20 28,23 m -56,-33 -33,-5 m 33,-1 -33,-5 m 43,25 -18,23 m 181,-251 51,7 m 0,0 27,-36 m -24,35 18,43 m -24,-41 18,43 m -288,-276 18,50 m -4,19 -24,27 m -1,19 29,27 m -48,-24 -26,31 m 19,-42 -36,-6 m 36,0 -36,-6 m 261,-203 35,33 m 39,-114 -60,22 m -68,-25 -37,34 m 39,-27 -30,27 m -9,0 19,45 m 19,15 53,-10 m 0,0 14,-59 m 5,8 -11,46 m 6,-54 -45,-26 m 115,-48 -10,52 m -14,123 50,-18 m -48,10 40,-14 m 8,4 9,-51 m -11,-23 -34,-31 m 27,33 -27,-24 m -150,92 -30,31 m -102,-3 20,60 m 0,0 64,0 m 0,0 18,-57 m 0,0 -42,-31 m -22,0 -38,28 m 0,0 -47,-41 m -11,-155 -20,25 m -3,19 28,24 m 12,22 -6,65 m -52,-107 -18,25 m 12,-37 -33,-9 m 33,3 -33,-9 m 326,505 -38,-27 m -23,0 -40,27 m 0,0 -44,-42 m 3,-67 -3,67 m 161,-60 18,39 m -3,30 -31,33 M 647,647 627,605 m 11,39 -14,-30 m 3,-9 -64,-8 m 0,0 -37,51 m 38,-42 -29,41 m 92,-42 30,-44 m 62,369 19,43 m -3,26 -28,40 m 195,342 33,29"
+           id="line3474"
+           style="stroke:#000000;stroke-width:4.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+        <line
+           id="line3546"
+           style="stroke:#000000;stroke-width:2"
+           y2="214"
+           x2="630"
+           y1="214"
+           x1="630" />
+        <path
+           d="m 641.60211,222.90146 48.58606,-16.08965 m -29.36932,123.3694 49.68048,-19.43231 M 684,550 l 54,2 m -73,111 52,0 m -66.28815,108 40.26673,0 m 69.8974,107 40.67456,-2 m -32.18939,110.966 50.67285,1.068 m 70.73742,222.1946 36.24036,-18.0621 m 13.46802,121.2838 49.61383,-18.5439 m -14.39026,125.1419 49.45353,-21.2052"
+           id="line3548"
+           style="stroke:#7f7f7f;stroke-width:5;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:5, 5;stroke-dashoffset:0" />
+        <text
+           x="171"
+           y="254"
+           id="text3568"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3570"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="280"
+           y="311"
+           id="text3572"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3574"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="371"
+           y="392"
+           id="text3576"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3578"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="364"
+           y="549"
+           id="text3580"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3582"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="256"
+           y="584"
+           id="text3584"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3586"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="366"
+           y="638"
+           id="text3588"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3590"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="701"
+           y="212"
+           id="text3592"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3594"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="773"
+           y="419"
+           id="text3596"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3598"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="927"
+           y="422"
+           id="text3600"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3602"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1019"
+           y="507"
+           id="text3604"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3606"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1130"
+           y="561"
+           id="text3608"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3610"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1054"
+           y="609"
+           id="text3612"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3614"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1011"
+           y="752"
+           id="text3616"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3618"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="747"
+           y="560"
+           id="text3620"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3622"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="639"
+           y="779"
+           id="text3624"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3626"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="461"
+           y="723"
+           id="text3628"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3630"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="448"
+           y="878"
+           id="text3632"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3634"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="345"
+           y="917"
+           id="text3636"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3638"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="458"
+           y="971"
+           id="text3640"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3642"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="549"
+           y="1049"
+           id="text3644"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3646"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="751"
+           y="886"
+           id="text3648"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3650"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="731"
+           y="1106"
+           id="text3652"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3654"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1101"
+           y="1079"
+           id="text3656"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3658"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1142"
+           y="939"
+           id="text3660"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3662"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1218"
+           y="890"
+           id="text3664"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3666"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1106"
+           y="836"
+           id="text3668"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3670"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1306"
+           y="1218"
+           id="text3672"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3674"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1199"
+           y="1165"
+           id="text3676"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3678"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1234"
+           y="1269"
+           id="text3680"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3682"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1286"
+           y="1495"
+           id="text3684"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3686"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1394"
+           y="1550"
+           id="text3688"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3690"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1190"
+           y="1407"
+           id="text3692"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3694"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1034"
+           y="1403"
+           id="text3696"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3698"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="879"
+           y="1223"
+           id="text3700"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3702"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="637"
+           y="1378"
+           id="text3704"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3706"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="544"
+           y="1296"
+           id="text3708"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3710"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="436"
+           y="1241"
+           id="text3712"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3714"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="537"
+           y="1208"
+           id="text3716"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3718"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="487"
+           y="287"
+           id="text3720"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3722"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="464"
+           y="390"
+           id="text3724"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3726"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="650"
+           y="342"
+           id="text3728"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3730"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="577"
+           y="425"
+           id="text3732"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3734"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="842"
+           y="337"
+           id="text3736"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3738"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="826"
+           y="731"
+           id="text3740"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3742"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="924"
+           y="673"
+           id="text3744"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3746"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="884"
+           y="582"
+           id="text3748"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3750"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="651"
+           y="671"
+           id="text3752"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3754"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="551"
+           y="713"
+           id="text3756"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3758"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="829"
+           y="996"
+           id="text3760"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3762"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="644"
+           y="1041"
+           id="text3764"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3766"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="917"
+           y="1061"
+           id="text3768"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3770"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="1018"
+           y="1001"
+           id="text3772"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3774"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="975"
+           y="908"
+           id="text3776"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3778"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="1105"
+           y="1321"
+           id="text3780"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3782"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="999"
+           y="1300"
+           id="text3784"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3786"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="752"
+           y="1274"
+           id="text3788"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3790"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="729"
+           y="1374"
+           id="text3792"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3794"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="841"
+           y="1408"
+           id="text3796"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3798"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="278"
+           y="220"
+           id="text3800"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3802"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+          <tspan
+             dy="5"
+             id="tspan3804"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">_</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3806"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+        </text>
+        <text
+           x="1114"
+           y="500"
+           id="text3808"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3810"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+          <tspan
+             dy="5"
+             id="tspan3812"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">_</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3814"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+        </text>
+        <text
+           x="1202"
+           y="828"
+           id="text3816"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3818"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+          <tspan
+             dy="5"
+             id="tspan3820"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">_</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3822"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+        </text>
+        <text
+           x="1293"
+           y="1156"
+           id="text3824"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3826"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+          <tspan
+             dy="5"
+             id="tspan3828"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">_</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3830"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+        </text>
+        <text
+           x="1383"
+           y="1487"
+           id="text3832"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3834"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+          <tspan
+             dy="5"
+             id="tspan3836"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">_</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3838"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+        </text>
+        <text
+           x="190"
+           y="320"
+           id="text3840"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3842"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+          <tspan
+             dy="5"
+             id="tspan3844"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">_</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3846"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="453"
+           y="1301"
+           id="text3848"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3850"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+          <tspan
+             dy="5"
+             id="tspan3852"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">_</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3854"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="1314"
+           y="1598"
+           id="text3856"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3858"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+          <tspan
+             dy="5"
+             id="tspan3860"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">_</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3862"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="367"
+           y="978"
+           id="text3864"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3866"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+          <tspan
+             dy="5"
+             id="tspan3868"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">_</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3870"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="274"
+           y="647"
+           id="text3872"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3874"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+          <tspan
+             dy="5"
+             id="tspan3876"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">_</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3878"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">O</tspan>
+        </text>
+        <text
+           x="232"
+           y="269"
+           id="text3880"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3882"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">P</tspan>
+        </text>
+        <text
+           x="322"
+           y="596"
+           id="text3884"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3886"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">P</tspan>
+        </text>
+        <text
+           x="1069"
+           y="548"
+           id="text3888"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3890"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">P</tspan>
+        </text>
+        <text
+           x="1156"
+           y="877"
+           id="text3892"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3894"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">P</tspan>
+        </text>
+        <text
+           x="1242"
+           y="1205"
+           id="text3896"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3898"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">P</tspan>
+        </text>
+        <text
+           x="1334"
+           y="1534"
+           id="text3900"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3902"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">P</tspan>
+        </text>
+        <text
+           x="496"
+           y="1254"
+           id="text3904"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3906"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">P</tspan>
+        </text>
+        <text
+           x="408"
+           y="930"
+           id="text3908"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3910"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">P</tspan>
+        </text>
+        <text
+           x="608"
+           y="236"
+           id="text3912"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3914"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">NH</tspan>
+          <tspan
+             dy="5"
+             id="tspan3916"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">2</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3918"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+        </text>
+        <text
+           x="600"
+           y="1529"
+           id="text3920"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3922"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">OH</tspan>
+        </text>
+        <text
+           x="979"
+           y="290"
+           id="text3924"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3926"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">OH</tspan>
+        </text>
+        <text
+           x="925"
+           y="1326"
+           id="text3928"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3930"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">NH</tspan>
+        </text>
+        <text
+           x="955"
+           y="1193"
+           id="text3932"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3934"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">H</tspan>
+          <tspan
+             dy="5"
+             id="tspan3936"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">2</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3938"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="731"
+           y="316"
+           id="text3940"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">HN</text>
+        <text
+           x="661"
+           y="558"
+           id="text3944"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3946"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">NH</tspan>
+          <tspan
+             dy="5"
+             id="tspan3948"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">2</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3950"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+        </text>
+        <text
+           x="713"
+           y="778"
+           id="text3952"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3954"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">H</tspan>
+          <tspan
+             dy="5"
+             id="tspan3956"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">2</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3958"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="734"
+           y="668"
+           id="text3960"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3962"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">HN</tspan>
+        </text>
+        <text
+           x="830"
+           y="884"
+           id="text3964"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3966"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">H</tspan>
+          <tspan
+             dy="5"
+             id="tspan3968"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">2</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3970"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">N</tspan>
+        </text>
+        <text
+           x="748"
+           y="996"
+           id="text3972"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3974"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">NH</tspan>
+        </text>
+        <text
+           x="954"
+           y="1433"
+           id="text3976"
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;fill:#000000;font-family:Arial Rounded MT Bold">
+          <tspan
+             id="tspan3978"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">NH</tspan>
+          <tspan
+             dy="5"
+             id="tspan3980"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold">2</tspan>
+          <tspan
+             dy="-5"
+             id="tspan3982"
+             style="font-size:28px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial Rounded MT Bold" />
+        </text>
+      </g>
+      <text
+         x="120"
+         y="236.00005"
+         id="text17996"
+         xml:space="preserve"
+         style="font-size:22.5px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial Rounded MT Bold"><tspan
+           x="120"
+           y="236.00005"
+           id="tspan17998" /></text>
+    </g>
+    <g
+       transform="translate(-197.14844,-1560.0921)"
+       id="layer3"
+       style="display:inline" />
+  </g>
+  <path
+     d="M 13.90625,123.59375 C 9.2505437,123.56485 4.6076548,123.71634 0,124.03125 L 0,300 201.53125,300 C 195.29374,221.10423 141.21247,151.39851 61.46875,130.03125 45.589352,125.77638 29.634385,123.6914 13.90625,123.59375 z"
+     id="path1917"
+     style="fill:#0000b1;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+  <path
+     d="M 12.21875,123.65625 C 8.1438871,123.67984 4.0657461,123.84071 0,124.125 l 0,33.78125 c 7.4477783,-0.76381 14.979763,-1.00584 22.4375,-1 21.40874,-1.20862 42.994095,-5.67816 61.75,-16.40625 7.562398,-3.41824 -11.324297,-5.74309 -14.4375,-8.0625 -18.589215,-6.02105 -38.058099,-8.89396 -57.53125,-8.78125 z M 117.90625,198.25 C 109.41737,200.05861 105.08123,209.4879 101.5,216.65625 97.657666,230.33533 90.531056,243.11521 80.03125,252.8125 68.839417,266.01544 66.247887,283.61228 62.09375,300 l 116.1875,0 c 0.21763,-0.33199 0.42847,-0.65999 0.6875,-1 1.4054,-10.58011 -7.35608,-18.60924 -9.34375,-28.53125 -3.42854,-8.61065 -2.9803,-19.24424 -9.25,-26.4375 -7.44266,-7.05656 -4.94798,-19.69108 -12.875,-26.6875 C 139.22407,208.6723 126.51614,206.28573 117.90625,198.25 z M 15.59375,299.4375 c -0.742934,0.0376 -1.629368,0.21335 -2.6875,0.5625 l 4.90625,0 c -0.495806,-0.38746 -1.23127,-0.61247 -2.21875,-0.5625 z"
+     id="path1934"
+     style="fill:#6f4600;fill-opacity:1;fill-rule:evenodd;stroke:none;display:inline" />
+  <g
+     transform="translate(-2.8949955e-4,0)"
+     id="g3400">
+    <path
+       d="m 61.566616,156.1334 c -45.500513,1.63108 26.843462,-50.74569 27.646649,70.36861 0.22703,34.23432 35.977245,59.83755 38.899065,46.17129 10.25821,-47.98085 61.03484,16.58771 45.36175,32.00332 -28.90322,28.42837 -130.365085,-31.15088 -137.423092,-34.0057 -7.013815,-2.83695 28.437944,-27.98526 13.780052,-45.86195 -20.080559,-24.49015 74.56026,-62.91224 95.57139,-1.16047"
+       id="path3549"
+       style="opacity:0.9;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#ffffff;stroke-width:5;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dashoffset:0;filter:url(#filter3660)" />
+    <path
+       d="m 94.823649,245.32572 c -45.50051,1.63108 -117.023191,-132.72557 -116.220011,-11.61128 0.22703,34.23432 -13.853661,-58.30993 -10.931841,-71.97619 10.25821,-47.98085 134.977483,49.54041 119.304391,64.95602 -28.90322,28.42837 -130.36509,-31.15088 -137.42309,-34.0057 -7.01382,-2.83695 120.86624,118.29257 106.20835,100.41588 -20.08056,-24.49015 -17.86804,-209.190068 3.14309,-147.4383"
+       id="path3664"
+       style="opacity:0.9;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#ffffff;stroke-width:5;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dashoffset:0;filter:url(#filter3660)" />
+  </g>
+  <path
+     d="m 11.376963,123.43554 c -106.27073,0 -192.839773,83.06205 -196.406253,186.84375 5.182,-100.65729 89.701885,-180.71875 193.2187532,-180.71875 106.8561168,0 193.4687468,85.31805 193.4687468,190.53125 0,101.51724 -80.62936,184.4835 -182.281247,190.1875 104.825967,-4.13276 188.531247,-89.11554 188.531247,-193.34375 0,-106.86672 -87.99579,-193.5 -196.531247,-193.5 z"
+     id="path4176"
+     style="opacity:0.5;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;filter:url(#filter4194)" />
+</svg>

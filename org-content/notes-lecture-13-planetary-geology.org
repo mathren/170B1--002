@@ -479,6 +479,7 @@ most likely form.
 #+CAPTION: Optical/UV composite image of Jupiter showing aurorae (/Hubble Space Telescope/).
 [[./images/jupiter_aurorae.jpg]]
 
+
 * What if there is no "surface"?
 
 
