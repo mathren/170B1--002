@@ -500,8 +500,31 @@ This question was asked (in the form of "But where is everybody?") by
 technically there are many /non-paradoxical/ solutions.
 
 ** Life is rare
+This does not seem like a satisfying solution: wherever we look on
+Earth, no matter how extreme the conditions, we tend to find life. As
+far as we can tell, it's not that rare.
 
 ** Great firewall
+Maybe sentient civilizations self-destroy too quickly to have more
+than one active at a given time in the Galaxy. This seemed plausible
+during the cold war under (the still very present and unmitigated)
+nuclear threat.
+
+Human beings have been detectable generously (neglecting interstellar
+attenuation of the signals we sent) for 100-150 years, and for roughly
+half this very short time, we also have had the means of wiping
+ourselves out of existence. Maybe this is common?
+
+This raises another question though, if one assumes the "great
+firewall" solution to the Fermi paradox, where is humanity w.r.t. this
+firewall? We could:
+- be very lucky and have passed it without annihilating ourselves. In
+  this universe, we are the only sentient intelligent species, not
+  because life is rare, but because intelligence self-destroys at
+  least its ability to broadcast.
+- be very young and still behind the great firewall, which in this
+  scenario is still coming for "us" (global warming, still existing
+  nuclear threat, etc.)
 
 * How will extraterrestrial life be found (if it is)?
 Because of the difficulty of detecting unambiguous biosignatures, any
