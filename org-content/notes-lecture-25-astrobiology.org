@@ -143,7 +143,6 @@ Therefore, spectroscopy of planets atmosphere (through /transmission
 spectroscopy/ now possible with /JWST/) to detect O_{2} lines is a prime
 tool for astrobiology.
 
-
 ** Extremophiles
 Wherever we look for life on Earth, we tend to find it. The most
 extreme biological systems are called /extremophiles/ and they often
@@ -271,7 +270,8 @@ forms at least theoretically, which may still transition from
 self-replicating chemicals to biological systems without requiring the
 same conditions.
 
-* Life in the Solar system
+
+* Life in the Solar system: still looking for it!
 
 ** Habitable zone - flawed and indicative only
 Despite the variety and complexity of life where we know it,
@@ -319,6 +319,7 @@ temperature) have their nominal habitable zones at different
 distances: when looking for exoplanets that can host life, we need to
 know which star they orbit first!
 
+
 ** Life /not/ on planets
 But who said life should be on a /planet/? We only know of it on a
 planet (the Earth), but in the right conditions life could in
@@ -361,9 +362,34 @@ a promising location for life to develop. Tectonic activity may be a
 key ingredient to kick start the formation of the molecular building
 blocks of life.
 
-* Search for Extraterrestrial Intelligence (SETI)
+
+
+* Search for Extraterrestrial life and Search for Extraterrestrial Intelligence (SETI)
+
+We have seen that since the 1990s we have discovered a wide [[file:notes-lecture-25-exoplanets.org::*From individual planets to populations][variety of
+exoplanet architectures]], and we have just started scratching the
+surface of the possible variety of exoplanet surface and atmospheric
+conditions.
+
+We already know of several planets in the nominal habitable zone
+(which does /not/ imply they host life, maybe not even that they could),
+but we don't yet have solid evidence of incontrovertible biosignatures
+of any kind.
+
+Nevertheless, if life is common as it appear to be on Earth (in time
+and variety of environments), it may be common in the Universe. And if
+the evolution of "intelligent" life (quotations here to emphasize that
+defining intelligence is far from trivial) was possible on Earth, it
+may be possible elsewhere too.
 
 - Top Hat: Q3
+
+On Earth, if we define "intelligence" to include human societies
+
+#+CAPTION: Sketch of the 5 human-made spacecrafts that have left or are about to leave the solar system (by some definition of the solar system edge).
+[[./images/spacecraft_outside_ss.jpg]]
+
+
 
 ** Civilization classes
 
@@ -394,7 +420,6 @@ Secondly, and more importantly, simpler explanations of the light
 curve of this star exist and fit better the data without extraordinary
 hypothesis: the dimming appears to be due to the tidal disruption of a
 minor body generating dusty clouds of material orbiting the star. This was also confirmed
-
 
 * Fermi paradox
 
