@@ -7,6 +7,7 @@
 *Reading*: Chapter 24, [[https://science.nasa.gov/universe/search-for-life/life-on-other-planets-what-is-life-and-what-does-it-need/][NASA astrobiology page]], [[https://www.science.org/doi/10.1126/science.131.3414.1667][Freeman Dyson original
 (tongue-in-cheek) article on alien super-structures]], [[https://www.britannica.com/science/Fermi-paradox][Fermi paradox]]
 
+- Top Hat: Q1
 
 * Astrobiology
 
@@ -39,6 +40,8 @@ exoplanets. As often in astrophysics, comparative studies (in this
 case of Earth with other hypothetical planets) are important.
 
 * Definition of life
+
+- Top Hat: Q2
 
 NASA’s less-than-formal, non-binding but still helpful working
 definition of life [sic.] was developed in the 1990s by working groups
@@ -346,6 +349,8 @@ blocks of life.
 
 
 * SETI
+
+- Top Hat: Q3
 
 ** Civilization classes
 
