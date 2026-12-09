@@ -269,7 +269,6 @@ forms at least theoretically, which may still transition from
 self-replicating chemicals to biological systems without requiring the
 same conditions.
 
-
 * Life in the Solar system: still looking for it!
 
 ** Habitable zone - flawed and indicative only
@@ -360,7 +359,6 @@ This moon shows tectonic activity, a surface ocean, and could also be
 a promising location for life to develop. Tectonic activity may be a
 key ingredient to kick start the formation of the molecular building
 blocks of life.
-
 
 
 * Search for Extraterrestrial life and Search for Extraterrestrial Intelligence (SETI)
@@ -466,7 +464,7 @@ the context of astrobiology many pieces remain beyond reach
 presently). If each piece is independent from the others, we can
 obtain the number of presently detectable civilizations as:
 
-#+CAPTION: NASA infographic on the Drake equation.
+#+CAPTION: NASA infographic on the Drake equation, from [[https://science.nasa.gov/universe/exoplanets/are-we-alone-in-the-universe-revisiting-the-drake-equation/][here]].
 [[./images/drake_eq.jpg]]
 
 Note how the factors in the Drake equation as represented above are
