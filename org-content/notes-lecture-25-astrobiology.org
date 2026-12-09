@@ -5,7 +5,8 @@
 #+NEXT_PAGE: study_guide_final.org
 
 *Reading*: Chapter 24, [[https://science.nasa.gov/universe/search-for-life/life-on-other-planets-what-is-life-and-what-does-it-need/][NASA astrobiology page]], [[https://www.science.org/doi/10.1126/science.131.3414.1667][Freeman Dyson original
-(tongue-in-cheek) article on alien super-structures]], [[https://www.britannica.com/science/Fermi-paradox][Fermi paradox]]
+(tongue-in-cheek) article on alien super-structures]], [[https://www.britannica.com/science/Fermi-paradox][Fermi paradox]],
+[[https://scixplorer.org/abs/1964SvA.....8..217K/abstract?fromADS=true&ads_compat=1][Kardashev 1964]]
 
 - Top Hat: Q1
 
@@ -409,12 +410,24 @@ This is primarily but not exclusively done with radio-telescopes:
 radio wavelengths are the longest, and hardest for matter in the
 universe to stop!
 
-
-
-
 ** Civilization classes
 
-** Dyson spheres
+In 1964, Kardashev in an inspiring paper defined civilization /classes/
+based on the ability of harvesting certain energy sources, which can
+be used to sort what kind of signals to look for.
+
+- *Type I*: technological level close-to (but beyond) humans, capable of
+  harvesting 100% of the energy available on the host planet. This
+  means no emission (not even in IR) from the planet - we are not even
+  there yet.
+- *Type II*: technological level already beyond our immagination,
+  capable of harvesting all the energy of the host star
+- *Type III*: capable of harvesting all the energy of the host galaxy.
+
+/All/ these types are hypothetical, but each type could be revealed by
+the disappearance of energy sources at a given scale.
+
+*** Type II signature: Dyson spheres
 
 [[https://en.wikipedia.org/wiki/Freeman_Dyson][Freeman Dyson]] (who late in his career had quite controversial and
 minoritarian positions on, for instance, the anthropic causes of
@@ -442,6 +455,25 @@ curve of this star exist and fit better the data without extraordinary
 hypothesis: the dimming appears to be due to the tidal disruption of a
 minor body generating dusty clouds of material orbiting the star. This was also confirmed
 
+* So, how many alien civilizations are out there? Drake equation
+
+[[https://en.wikipedia.org/wiki/Frank_Drake][Frank Drake]], in the context of a scientific meeting, came up with a
+simple order-of-magnitude strategy to estimate how many alien
+civilizations may exist and be detectable.
+
+The key approach is to break down the problem in smaller and
+independent pieces that are more tractable individually (although in
+the context of astrobiology many pieces remain beyond reach
+presently). If each piece is independent from the others, we can
+obtain the number of presently detectable civilizations as:
+
+#+CAPTION: NASA infographic on the Drake equation.
+[[./images/drake_eq.jpg]]
+
+
+
+
+
 * Fermi paradox
 
 Given the vast number of stars and potentially habitable planets in
@@ -455,8 +487,6 @@ technically there are many /non-paradoxical/ solutions.
 ** Life is rare
 
 ** Great firewall
-
-* Drake equation
 
 * How will extraterrestrial life be found (if it is)?
 Because of the difficulty of detecting unambiguous biosignatures, any
