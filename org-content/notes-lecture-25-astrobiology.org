@@ -404,6 +404,7 @@ detection. We have already encountered signals sent /by humans/, maybe
 other civilizations do to!
 
 #+CAPTION: Graphic message encoded in binary sent from Arecibo by humans.
+#+ATTR_HTML: :width 20%
 [[./images/arecibo_message.svg]]
 
 This is primarily but not exclusively done with radio-telescopes:
