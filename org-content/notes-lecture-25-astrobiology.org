@@ -107,11 +107,12 @@ neutrons.
 In nature, $^{12}\mathrm{C}$ is much more abundant than $^{13}\mathrm{C}$,
 and the ratio of the two in inorganic material is roughly set by their
 availability on Earth. But biological systems tend to prefer using
-$^{12}\mathrm{C}$, so while they are alive they actively maintain a
-slightly higher ratio than inorganic material due to this preference.
-When a system dies, it stops curating it's carbon intake and
-preferring the lighter more stable: from this point onwards, the ratio
-changes in time /only/ because $^{13}\mathrm{C}$ decays in time.
+$^{12}\mathrm{C}$ (slightly less massive), so while they are alive they
+actively maintain a slightly lower ratio of $^{13}\mathrm{C}$ than
+inorganic material due to this preference. When a system dies, it
+stops curating it's carbon intake and preferring the lighter more
+stable: from this point onwards, the ratio changes in time /only/
+because $^{13}\mathrm{C}$ decays in time.
 
 Therefore, knowing the biological ratio preferred (i.e., the initial
 value) and the decay rate of $^{13}\mathrm{C}$ we can design a clock.
