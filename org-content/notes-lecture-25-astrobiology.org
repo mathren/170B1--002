@@ -227,7 +227,7 @@ first, the details are now yet known. The formation of these molecules
 may be triggered by energy injection (e.g., lightning), and this can
 be attempted in a laboratory setting:
 
-#+CAPTION: Sketch of the possible steps from the formation of life's building blocks, enclosure into a system separate from the environment, and ultimately evolution into a cell.
+#+CAPTION: Sketch of the possible steps from the formation of life's building blocks, enclosure into a system separate from the environment, and ultimately evolution into a cell. Note the potential importance of clay as a catalyst.
 [[file:images/evol.png]]
 
 *N.B.:* In vitro experiments since the 1950s trying to reproduce the
@@ -256,7 +256,7 @@ same conditions.
 
 * Life in the Solar system
 
-** Habitable zone
+** Habitable zone - flawed and indicative only
 Despite the variety and complexity of life where we know it,
 astrophysicists have long defined a simplistic concept of /habitable
 zone/ as the region around a star where the surface temperature on a
@@ -312,15 +312,37 @@ conditions for biology to emerge (whatever these are).
 
 Prime candidates are the moons of Saturn Titan and Enceladus
 
-#+CAPTION: Titan poster by NASA.
+*** Titan
+#+CAPTION: Titan, credits: NASA.
 #+ATTR_HTML: :width 50%
 [[./images/titan.jpg]]
 
-#+CAPTION: Enceladus poster by NASA.
+
+This moon is large enough to have an atmosphere, but way too cold to
+have /liquid/ surface water. Nevertheless, there are other chemicals in
+liquid phase (ethane and methane), which could in principle sustain
+non-carbon-based life.
+
+The orbit of titan may suggest a liquid interior (sloshing with tides,
+like on Jupiter's moon Io), which, under the icy crust, could also
+host life.
+
+Finally, there are volcanoes on Titan, which like volcanic vents on
+the Earth's ocean floor, could host many forms of extremophiles.
+
+All of this is at this point speculative and requires confirmation
+through planned future probes to see if Titan hosts life.
+
+
+*** Enceladus
+#+CAPTION: Enceladus, credits: NASA.
 #+ATTR_HTML: :width 50%
 [[./images/enceladus.jpg]]
 
-
+This moon shows tectonic activity, a surface ocean, and could also be
+a promising location for life to develop. Tectonic activity may be a
+key ingredient to kick start the formation of the molecular building
+blocks of life.
 
 
 * SETI
